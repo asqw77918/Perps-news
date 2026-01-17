@@ -5,7 +5,6 @@ config({ path: resolve(process.cwd(), '.env.local') })
 
 import { CCTVCollector } from '../lib/collectors/cctv'
 import { FedCollector } from '../lib/collectors/fed'
-import { XinhuaCollector } from '../lib/collectors/xinhua'
 import { NewsAnalyzer } from '../lib/analyzers/newsAnalyzer'
 import { SummaryAnalyzer } from '../lib/analyzers/summaryAnalyzer'
 import { FileStore } from '../lib/storage/fileStore'
@@ -28,9 +27,10 @@ const summaryAnalyzer = new SummaryAnalyzer()
 const sinaFinance = new SinaFinanceClient()
 
 const collectors = [
-  new CCTVCollector(),        // 中国新闻网 - 稳定 ✅
+  new CCTVCollector(),        // 中国新闻网 - 稳定 ✅ (2026年最新数据)
   new FedCollector(),         // 美联储 - 官方源 ✅
-  new XinhuaCollector(),      // 新华网财经 - 官方RSS ✅
+  // new SinaCollector(),     // ❌ RSS源已失效（2018年停更）
+  // new XinhuaCollector(),   // ❌ RSS源已失效（2022年旧数据）
 ]
 
 // 需要获取的指数
