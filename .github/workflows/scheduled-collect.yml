@@ -1,11 +1,12 @@
 name: Scheduled News Collection
 
 on:
-  schedule:
-    # 每天早上10点（UTC 2:00 = 北京时间 10:00）
-    - cron: '0 2 * * *'
-    # 每天晚上10点（UTC 14:00 = 北京时间 22:00）
-    - cron: '0 14 * * *'
+  # 已禁用自动任务调度 - 项目停止更新
+  # schedule:
+  #   # 每天早上10点（UTC 2:00 = 北京时间 10:00）
+  #   - cron: '0 2 * * *'
+  #   # 每天晚上10点（UTC 14:00 = 北京时间 22:00）
+  #   - cron: '0 14 * * *'
   workflow_dispatch: # 允许手动触发
 
 permissions:
