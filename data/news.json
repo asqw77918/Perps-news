@@ -1,5 +1,2185 @@
 [
   {
+    "id": "fabc99037a38155f8488",
+    "time": "2026-12-21T21:56:20.000Z",
+    "source": "sina",
+    "title": "周一（12月21日）纽约尾盘，现货黄金跌1.06%，报361",
+    "content": "周一（12月21日）纽约尾盘，现货黄金跌1.06%，报3619.04美元/盎司，整体持续走低、北京时间09:00曾涨至3690.15美元刷新日高。现货白银跌1.91%，报42.0580美元/盎司。COMEX铜期货涨0.84%，报5.4960美元/磅。",
+    "url": "https://finance.sina.cn/7x24/2026-12-22/detail-inkeyaue2643693.d.html",
+    "importance": "medium"
+  },
+  {
+    "id": "b95dc91054e37ef0e0ef",
+    "time": "2026-12-21T21:56:07.000Z",
+    "source": "wallstreetcn",
+    "title": "周一（12月21日）纽约尾盘，现货黄金跌1.06%，报361",
+    "content": "周一（12月21日）纽约尾盘，现货黄金跌1.06%，报3619.04美元/盎司，整体持续走低、北京时间09:00曾涨至3690.15美元刷新日高。 现货白银跌1.91%，报42.0580美元/盎司。 COMEX铜期货涨0.84%，报5.4960美元/磅。",
+    "url": "https://wallstreetcn.com/livenews/3218709",
+    "importance": "medium"
+  },
+  {
+    "id": "7c918454870c9f0fb39b",
+    "time": "2026-12-21T21:53:27.000Z",
+    "source": "sina",
+    "title": "欧盟委员会：欧盟将继续反对任何会损害欧盟及其成员国的《MAT",
+    "content": "欧盟委员会：欧盟将继续反对任何会损害欧盟及其成员国的《MATCH法案》实施。",
+    "url": "https://finance.sina.cn/7x24/2026-12-22/detail-inkexwnk1051101.d.html",
+    "importance": "medium"
+  },
+  {
+    "id": "11b77a26b5ffdd4a51b7",
+    "time": "2026-12-21T21:53:15.000Z",
+    "source": "jin10",
+    "title": "欧盟委员会：欧盟将继续反对任何损害欧盟及其成员国的《MATCH法案》实施。",
+    "content": "欧盟委员会：欧盟将继续反对任何损害欧盟及其成员国的《MATCH法案》实施。",
+    "url": "https://www.jin10.com/flash/20261222055315927800",
+    "importance": "medium"
+  },
+  {
+    "id": "bd67a9774906256b1b84",
+    "time": "2026-12-21T21:52:24.000Z",
+    "source": "wallstreetcn",
+    "title": "欧盟委员会主席冯德莱恩：欧盟对美国国会通过《MATCH法案》",
+    "content": "欧盟委员会主席冯德莱恩：欧盟对美国国会通过《MATCH法案》表示遗憾，该法案将引入具有域外效力的出口管制措施，甚至影响美国最亲密的合作伙伴。 欧盟将继续反对任何会损害欧盟及其成员国的《MATCH法案》实施。 法案正式生效前，欧美仍有机会寻求共识，呼吁美国抓住这一机会，维护跨大西洋伙伴关系。 欧盟重申，在出口管制方面开展多边合作是应对相关风险最适当、最有效的方式。",
+    "url": "https://wallstreetcn.com/livenews/3218708",
+    "importance": "medium"
+  },
+  {
+    "id": "3e8440a9d8ec30ef20df",
+    "time": "2026-12-21T21:52:08.000Z",
+    "source": "wallstreetcn",
+    "title": "荷兰首相：美国国会通过的《MATCH法案》对企业和消费者都是",
+    "content": "荷兰首相：美国国会通过的《MATCH法案》对企业和消费者都是坏消息。",
+    "url": "https://wallstreetcn.com/livenews/3218707",
+    "importance": "medium"
+  },
+  {
+    "id": "ef154bf9d34f70b02a3f",
+    "time": "2026-12-21T21:51:54.000Z",
+    "source": "jin10",
+    "title": "欧盟委员会：欧盟重申，出口管制领域的多边合作是应对相关风险最适当、最有效的方式。",
+    "content": "欧盟委员会：欧盟重申，出口管制领域的多边合作是应对相关风险最适当、最有效的方式。",
+    "url": "https://www.jin10.com/flash/20261222055154079800",
+    "importance": "medium"
+  },
+  {
+    "id": "780cd1b15903dc83f91f",
+    "time": "2026-12-21T21:51:47.000Z",
+    "source": "jin10",
+    "title": "欧盟委员会主席冯德莱恩：欧盟对美国国会通过《MATCH法案》表示遗憾，该法案将引入具有域外效力的出口",
+    "content": "欧盟委员会主席冯德莱恩：欧盟对美国国会通过《MATCH法案》表示遗憾，该法案将引入具有域外效力的出口管制措施，甚至影响美国最亲密的合作伙伴。法案正式生效前，欧美仍有机会寻求共识，呼吁美国抓住这一机会，维护跨大西洋伙伴关系。",
+    "url": "https://www.jin10.com/flash/20261222055147255800",
+    "importance": "medium"
+  },
+  {
+    "id": "d6b9c40569e8d87d2886",
+    "time": "2026-12-21T21:51:42.000Z",
+    "source": "jin10",
+    "title": "荷兰首相：美国国会通过的《MATCH法案》对企业和消费者都是坏消息。",
+    "content": "荷兰首相：美国国会通过的《MATCH法案》对企业和消费者都是坏消息。",
+    "url": "https://www.jin10.com/flash/20261222055142736800",
+    "importance": "medium"
+  },
+  {
+    "id": "e3e4092c86934e0c32a2",
+    "time": "2026-12-21T21:51:39.000Z",
+    "source": "sina",
+    "title": "欧盟委员会：欧盟重申，在出口管制方面开展多边合作是应对相关风",
+    "content": "欧盟委员会：欧盟重申，在出口管制方面开展多边合作是应对相关风险最适当、最有效的方式。",
+    "url": "https://finance.sina.cn/7x24/2026-12-22/detail-inkexwne8425393.d.html",
+    "importance": "medium"
+  },
+  {
+    "id": "e2e6a9601c87798da22e",
+    "time": "2026-12-21T21:50:28.000Z",
+    "source": "sina",
+    "title": "欧盟委员会：欧盟对美国国会通过《MATCH法案》表示遗憾。",
+    "content": "欧盟委员会：欧盟对美国国会通过《MATCH法案》表示遗憾。",
+    "url": "https://finance.sina.cn/7x24/2026-12-22/detail-inkexwnk1048760.d.html",
+    "importance": "medium"
+  },
+  {
+    "id": "df4e24467a14ed2ba5f7",
+    "time": "2026-12-21T21:47:32.000Z",
+    "source": "sina",
+    "title": "科威特响起警报。",
+    "content": "科威特响起警报。",
+    "url": "https://finance.sina.cn/7x24/2026-12-22/detail-inkexwne8422278.d.html",
+    "importance": "medium"
+  },
+  {
+    "id": "22b06176e920097c4d21",
+    "time": "2026-12-21T21:47:19.000Z",
+    "source": "sina",
+    "title": "IBM向美国证券交易委员会提交混合储架发行申请，规模未披露。",
+    "content": "IBM向美国证券交易委员会提交混合储架发行申请，规模未披露。",
+    "url": "https://finance.sina.cn/7x24/2026-12-22/detail-inkexwmz7377399.d.html",
+    "importance": "medium"
+  },
+  {
+    "id": "bf33719e69d2445530a3",
+    "time": "2026-12-21T21:47:14.000Z",
+    "source": "jin10",
+    "title": "据科威特国家通讯社：科威特响起警报。",
+    "content": "据科威特国家通讯社：科威特响起警报。",
+    "url": "https://www.jin10.com/flash/20261222054714653800",
+    "importance": "medium"
+  },
+  {
+    "id": "05e63ee87b9c61f30288",
+    "time": "2026-12-21T21:46:33.000Z",
+    "source": "jin10",
+    "title": "科威特军方称正在应对敌方无人机和导弹威胁。",
+    "content": "科威特军方称正在应对敌方无人机和导弹威胁。",
+    "url": "https://www.jin10.com/flash/20261222054633441800",
+    "importance": "medium"
+  },
+  {
+    "id": "de9e1f810968fe060c16",
+    "time": "2026-12-21T21:46:27.000Z",
+    "source": "sina",
+    "title": "科威特军方表示，正在应对敌方无人机和导弹威胁。",
+    "content": "科威特军方表示，正在应对敌方无人机和导弹威胁。",
+    "url": "https://finance.sina.cn/7x24/2026-12-22/detail-inkexwmz7376983.d.html",
+    "importance": "medium"
+  },
+  {
+    "id": "b325028faaeafecc30ac",
+    "time": "2026-12-21T21:45:00.000Z",
+    "source": "jin10",
+    "title": "【金十数据整理：俄乌冲突最新24小时局势跟踪（12月22日）】冲突情况：1. 俄罗斯国防部：在黑海击",
+    "content": "【金十数据整理：俄乌冲突最新24小时局势跟踪（12月22日）】冲突情况：1. 俄罗斯国防部：在黑海击中一艘载有军事货物的船只。2. 乌克兰国家电力公司称，俄罗斯的打击导致乌克兰苏梅州和捷尔诺波尔州大规模停电。3. 俄罗斯库尔斯克州发布无人机袭击风险警报，并表示防空部队及装备已进入戒备状态，准备应对可能发生的袭击。和平谈判：1. 俄官员：乌克兰问题谈判前景仍不明朗。2. 克里姆林宫：俄方对乌克兰问题三方谈判形式仍持开放立场。俄罗斯希望新年假期后关于乌克兰的三方谈判形式能够“继续”。其他情况：1. 俄罗斯称克里米亚大桥铁路运输部分恢复。2. 独联体国家元首非正式会晤在圣彼得堡举行。3. 俄对外情报局局长：英法正准备迈向对俄战争。4. 乌克兰总统泽连斯基撤换乌克兰驻波兰和驻捷克大使。5. 乌克兰持续袭击炼油厂，俄罗斯原油产量降至23年低点。6. 乌克兰央行任命奥利伊尼克为代理行长，原行长因与泽连斯基关系紧张辞职。",
+    "url": "https://www.jin10.com/flash/20261222054500298800",
+    "importance": "medium"
+  },
+  {
+    "id": "5e5085d7f5f064b78342",
+    "time": "2026-12-21T21:40:59.000Z",
+    "source": "wallstreetcn",
+    "title": "明晟公司MSCI新兴市场股票指数涨1.8%，发展中国家外汇指",
+    "content": "明晟公司MSCI新兴市场股票指数涨1.8%，发展中国家外汇指数涨0.2%。",
+    "url": "https://wallstreetcn.com/livenews/3218706",
+    "importance": "medium"
+  },
+  {
+    "id": "ad8768187e2f7772ce1a",
+    "time": "2026-12-21T21:39:48.000Z",
+    "source": "jin10",
+    "title": "【摩根大通：AI芯片融资将成为2027年信贷市场面临的核心挑战】金十数据12月22日讯，摩根大通表示",
+    "content": "【摩根大通：AI芯片融资将成为2027年信贷市场面临的核心挑战】金十数据12月22日讯，摩根大通表示，如何寻找新的融资方式，以满足AI芯片所需的巨额资本支出，将很可能成为明年投资级信贷市场面临的最大挑战。该行表示，AI相关投资级债券发行规模预计将从2026年的近3000亿美元升至明年的4500亿美元，其中GPU融资将贡献相当大一部分增量。摩根大通投资级融资业务主管塞维迪亚表示：“进入2027年，最大的问题将是市场能否消化如此庞大的融资规模。”该行指出，巨额融资需求将考验投资者购买相对短期债券的意愿，并促使华尔街继续探索新的融资结构，以满足相关融资需求。塞维迪亚表示：“许多此类融资的运作模式，都建立在银行资本能够迅速重新流入资本市场这一基础之上。关键在于观察2027年部分融资交易的推进情况，以及市场对这些交易的需求表现。”",
+    "url": "https://www.jin10.com/flash/20261222053948625800",
+    "importance": "medium"
+  },
+  {
+    "id": "00216dee065098e13c7a",
+    "time": "2026-12-21T21:38:40.000Z",
+    "source": "jin10",
+    "title": "【美国众议院通过芯片出口管制法案】金十数据12月22日讯，美国众议院周一投票通过半导体芯片出口管制法",
+    "content": "【美国众议院通过芯片出口管制法案】金十数据12月22日讯，美国众议院周一投票通过半导体芯片出口管制法案。该法案目前已提交给美国总统特朗普待其签署。法案将赋予国会对先进芯片出口的监管权，要求企业建立芯片追踪机制以打击走私，并要求美国盟友进一步限制出口芯片制造设备。",
+    "url": "https://www.jin10.com/flash/20261222053840084800",
+    "importance": "medium"
+  },
+  {
+    "id": "6c9bb9636d0273393604",
+    "time": "2026-12-21T21:37:48.000Z",
+    "source": "jin10",
+    "title": "SpaceX(SPCX.O)申报文件显示，总裁兼首席运营官格温·肖特韦尔计划于12月21日出售123",
+    "content": "SpaceX(SPCX.O)申报文件显示，总裁兼首席运营官格温·肖特韦尔计划于12月21日出售123,970股股票，总市值1910万美元。",
+    "url": "https://www.jin10.com/flash/20261222053748384800",
+    "importance": "medium"
+  },
+  {
+    "id": "efdff1cb62e26f01ca5b",
+    "time": "2026-12-21T21:37:40.000Z",
+    "source": "cls",
+    "title": "财联社12月22日电，SpaceX申报文件显示，总裁兼首席运",
+    "content": "财联社12月22日电，SpaceX申报文件显示，总裁兼首席运营官格温·肖特韦尔计划于12月21日出售123,970股，总市值1,910万美元。",
+    "url": "https://www.cls.cn/detail/2568317",
+    "importance": "medium"
+  },
+  {
+    "id": "38d8bb9f56072e8acf89",
+    "time": "2026-12-21T21:37:40.000Z",
+    "source": "eastmoney",
+    "title": "SpaceX申报文件显示：总裁兼首席运营官格温·肖特韦尔计划于12月21日出售123,970股 总市值1,910万美元",
+    "content": "SpaceX申报文件显示，总裁兼首席运营官格温·肖特韦尔计划于12月21日出售123,970股，总市值1,910万美元。",
+    "url": "https://finance.eastmoney.com/a/202612223960610429.html",
+    "importance": "medium"
+  },
+  {
+    "id": "e3dccd60edb39d06cc8e",
+    "time": "2026-12-21T21:36:55.000Z",
+    "source": "sina",
+    "title": "文件披露：SpaceX 总裁兼首席运营官格温妮·肖特韦尔计划",
+    "content": "文件披露：SpaceX 总裁兼首席运营官格温妮·肖特韦尔计划于12月21日出售123970股股票，总市值1910万美元。",
+    "url": "https://finance.sina.cn/7x24/2026-12-22/detail-inkexwmz7372249.d.html",
+    "importance": "medium"
+  },
+  {
+    "id": "668634b59e97ba464754",
+    "time": "2026-12-21T21:36:11.000Z",
+    "source": "jin10",
+    "title": "白宫：有关调整美国无烟煤进口的公告自美国东部时间2027年1月11日凌晨00:01起生效。",
+    "content": "白宫：有关调整美国无烟煤进口的公告自美国东部时间2027年1月11日凌晨00:01起生效。",
+    "url": "https://www.jin10.com/flash/20261222053611183800",
+    "importance": "medium"
+  },
+  {
+    "id": "183dc419bed5c6ab9ee0",
+    "time": "2026-12-21T21:34:43.000Z",
+    "source": "jin10",
+    "title": "美国众议院通过芯片出口管制法案，后续将送交美国总统特朗普签署。",
+    "content": "美国众议院通过芯片出口管制法案，后续将送交美国总统特朗普签署。",
+    "url": "https://www.jin10.com/flash/20261222053443473800",
+    "importance": "high"
+  },
+  {
+    "id": "c3abd3c09e0d7a886fb8",
+    "time": "2026-12-21T21:34:28.000Z",
+    "source": "sina",
+    "title": "美国众议院通过芯片出口管制法案，并送交特朗普。",
+    "content": "美国众议院通过芯片出口管制法案，并送交特朗普。",
+    "url": "https://finance.sina.cn/7x24/2026-12-22/detail-inkexwne8412836.d.html",
+    "importance": "medium"
+  },
+  {
+    "id": "bfe0af8b18de6c585f0c",
+    "time": "2026-12-21T21:34:20.000Z",
+    "source": "sina",
+    "title": "美国白宫：美国总统特朗普的公告自2027年1月11日美国东部",
+    "content": "美国白宫：美国总统特朗普的公告自2027年1月11日美国东部时间凌晨12时01分起生效。",
+    "url": "https://finance.sina.cn/7x24/2026-12-22/detail-inkexwne8412741.d.html",
+    "importance": "medium"
+  },
+  {
+    "id": "8a1245e001b0ecfe221f",
+    "time": "2026-12-21T21:33:38.000Z",
+    "source": "jin10",
+    "title": "白宫：美国总统特朗普认定，有必要且适宜通过对外国无烟煤进口征收100%从价关税来调整进口。",
+    "content": "白宫：美国总统特朗普认定，有必要且适宜通过对外国无烟煤进口征收100%从价关税来调整进口。",
+    "url": "https://www.jin10.com/flash/20261222053338351800",
+    "importance": "medium"
+  },
+  {
+    "id": "90189ae0abf3c75c17bf",
+    "time": "2026-12-21T21:33:17.000Z",
+    "source": "sina",
+    "title": "美国白宫：特朗普认定，对进口无烟煤征收100%从价关税以调整",
+    "content": "美国白宫：特朗普认定，对进口无烟煤征收100%从价关税以调整进口是必要且适当的。",
+    "url": "https://finance.sina.cn/7x24/2026-12-22/detail-inkexwmz7370590.d.html",
+    "importance": "medium"
+  },
+  {
+    "id": "bdde501fd3f33ad98040",
+    "time": "2026-12-21T21:33:05.000Z",
+    "source": "jin10",
+    "title": "Hugging Face首席执行官：英伟达(NVDA.O)与Hugging Face的交易已受到近4",
+    "content": "Hugging Face首席执行官：英伟达(NVDA.O)与Hugging Face的交易已受到近4个月的密集调查和审查。",
+    "url": "https://www.jin10.com/flash/20261222053305175800",
+    "importance": "medium"
+  },
+  {
+    "id": "f3dfa73f817fc834f49c",
+    "time": "2026-12-21T21:32:59.000Z",
+    "source": "sina",
+    "title": "Hugging Face首席执行官回应参议员沃伦呼吁司法部审",
+    "content": "Hugging Face首席执行官回应参议员沃伦呼吁司法部审查其与英伟达的交易：理解并尊重这一关切，但认为推动此举是个错误。",
+    "url": "https://finance.sina.cn/7x24/2026-12-22/detail-inkexwnk1036223.d.html",
+    "importance": "medium"
+  },
+  {
+    "id": "bbe96a86e8b4cf2f1197",
+    "time": "2026-12-21T21:32:22.000Z",
+    "source": "wallstreetcn",
+    "title": "美国白宫：对无烟煤（Anthracite coal）进口加征",
+    "content": "美国白宫：对无烟煤（Anthracite coal）进口加征100%关税。 对欧盟、日本、韩国实施15%的煤炭关税。",
+    "url": "https://wallstreetcn.com/livenews/3218705",
+    "importance": "medium"
+  },
+  {
+    "id": "e09cb63a2700cee60c19",
+    "time": "2026-12-21T21:32:17.000Z",
+    "source": "jin10",
+    "title": "白宫：美国总统特朗普签署公告，调整美国无烟煤进口。",
+    "content": "白宫：美国总统特朗普签署公告，调整美国无烟煤进口。",
+    "url": "https://www.jin10.com/flash/20261222053217179800",
+    "importance": "medium"
+  },
+  {
+    "id": "5e618aef36a007e62b12",
+    "time": "2026-12-21T21:31:45.000Z",
+    "source": "sina",
+    "title": "美国总统特朗普将对欧盟、日本、韩国的煤炭关税上限设为15%。",
+    "content": "美国总统特朗普将对欧盟、日本、韩国的煤炭关税上限设为15%。",
+    "url": "https://finance.sina.cn/7x24/2026-12-22/detail-inkexwnk1035392.d.html",
+    "importance": "medium"
+  },
+  {
+    "id": "26decf31873f43e9fc22",
+    "time": "2026-12-21T21:31:28.000Z",
+    "source": "jin10",
+    "title": "沙特民防部门称东部省危险已解除。",
+    "content": "沙特民防部门称东部省危险已解除。",
+    "url": "https://www.jin10.com/flash/20261222053128127800",
+    "importance": "medium"
+  },
+  {
+    "id": "0f6b9cafc7d5ab496c19",
+    "time": "2026-12-21T21:31:12.000Z",
+    "source": "sina",
+    "title": "Hugging Face首席执行官：英伟达与Hugging ",
+    "content": "Hugging Face首席执行官：英伟达与Hugging Face的交易已受到近4个月的密集调查和审查。",
+    "url": "https://finance.sina.cn/7x24/2026-12-22/detail-inkexwne8410661.d.html",
+    "importance": "medium"
+  },
+  {
+    "id": "263631f0ff9059cc6a1a",
+    "time": "2026-12-21T21:31:07.000Z",
+    "source": "jin10",
+    "title": "美国众议院已有足够票数通过芯片出口管制立法。",
+    "content": "美国众议院已有足够票数通过芯片出口管制立法。",
+    "url": "https://www.jin10.com/flash/20261222053107846800",
+    "importance": "medium"
+  },
+  {
+    "id": "f5a433b45452130a5513",
+    "time": "2026-12-21T21:30:58.000Z",
+    "source": "sina",
+    "title": "沙特民防部门表示，东部省的险情已经解除。",
+    "content": "沙特民防部门表示，东部省的险情已经解除。",
+    "url": "https://finance.sina.cn/7x24/2026-12-22/detail-inkexwne8410523.d.html",
+    "importance": "medium"
+  },
+  {
+    "id": "f9ada3fb18043eb0b11f",
+    "time": "2026-12-21T21:30:48.000Z",
+    "source": "sina",
+    "title": "美国总统特朗普对进口无烟煤征收100%关税。",
+    "content": "美国总统特朗普对进口无烟煤征收100%关税。",
+    "url": "https://finance.sina.cn/7x24/2026-12-22/detail-inkexwne8410406.d.html",
+    "importance": "medium"
+  },
+  {
+    "id": "100f977adf6d1b3e0afc",
+    "time": "2026-12-21T21:29:55.000Z",
+    "source": "sina",
+    "title": "市场消息：人工智能芯片出口管制法案有望在众议院获得最终通过。",
+    "content": "市场消息：人工智能芯片出口管制法案有望在众议院获得最终通过。众议院正在就参议院已批准的芯片出口管制法案进行投票。",
+    "url": "https://finance.sina.cn/7x24/2026-12-22/detail-inkexwmz7369134.d.html",
+    "importance": "medium"
+  },
+  {
+    "id": "6c0f6ace24a967f3830b",
+    "time": "2026-12-21T21:25:24.000Z",
+    "source": "jin10",
+    "title": "沙特民防部门就东部省潜在危险发布警报。",
+    "content": "沙特民防部门就东部省潜在危险发布警报。",
+    "url": "https://www.jin10.com/flash/20261222052524184800",
+    "importance": "medium"
+  },
+  {
+    "id": "b44c60e0821951072e04",
+    "time": "2026-12-21T21:25:13.000Z",
+    "source": "sina",
+    "title": "沙特民防部门就东部省潜在危险发布警报。",
+    "content": "沙特民防部门就东部省潜在危险发布警报。",
+    "url": "https://finance.sina.cn/7x24/2026-12-22/detail-inkexwne8407486.d.html",
+    "importance": "medium"
+  },
+  {
+    "id": "7420b6f45139422c9106",
+    "time": "2026-12-21T21:24:42.000Z",
+    "source": "jin10",
+    "title": "【英伟达的Hugging Face收购案遭沃伦反对】金十数据12月22日讯，据国会山报报道，Hugg",
+    "content": "【英伟达的Hugging Face收购案遭沃伦反对】金十数据12月22日讯，据国会山报报道，Hugging Face首席执行官克德朗格周一呼吁美国民主党参议员沃伦撤回对英伟达(NVDA.O)收购该公司的反对意见。沃伦此前与其他民主党参议员致信司法部，要求调查这笔交易可能引发的反垄断、竞争及国家安全问题。德朗格表示，英伟达已承诺维持Hugging Face平台的开放性与中立性，若违背承诺，将损害自身收购的资产价值。他认为，AI行业最大的风险在于少数领先企业过度集中技术与能力，Hugging Face与英伟达的合作一直致力于推动安全的开源AI发展，并警告持续的监管审查将拖慢公司及开源AI的发展。此次收购预计于2027年初完成。",
+    "url": "https://www.jin10.com/flash/20261222052442340800",
+    "importance": "medium"
+  },
+  {
+    "id": "b9cb94d537066a21dfd0",
+    "time": "2026-12-21T21:23:17.000Z",
+    "source": "sina",
+    "title": "SpaceX成功捕获星舰火箭助推器。",
+    "content": "SpaceX成功捕获星舰火箭助推器。",
+    "url": "https://finance.sina.cn/7x24/2026-12-22/detail-inkexwnk1030841.d.html",
+    "importance": "medium"
+  },
+  {
+    "id": "c689326eab168e8930d0",
+    "time": "2026-12-21T21:21:11.000Z",
+    "source": "jin10",
+    "title": "SpaceX(SPCX.O)星舰超重型助推器返回发射塔机械臂，实现回收整枚火箭目标的前半程。",
+    "content": "SpaceX(SPCX.O)星舰超重型助推器返回发射塔机械臂，实现回收整枚火箭目标的前半程。",
+    "url": "https://www.jin10.com/flash/20261222052111012800",
+    "importance": "medium"
+  },
+  {
+    "id": "0fa4de483495b6c58bf6",
+    "time": "2026-12-21T21:21:06.000Z",
+    "source": "sina",
+    "title": "SpaceX在星舰发射后股价上涨1%。",
+    "content": "SpaceX在星舰发射后股价上涨1%。",
+    "url": "https://finance.sina.cn/7x24/2026-12-22/detail-inkexwnh2758396.d.html",
+    "importance": "medium"
+  },
+  {
+    "id": "0062d97b0dae132d1509",
+    "time": "2026-12-21T21:20:31.000Z",
+    "source": "cls",
+    "title": "美“星舰”再次尝试发射塔捕获回收助推器和飞船",
+    "content": "【美“星舰”再次尝试发射塔捕获回收助推器和飞船】财联社12月22日电，美国中部时间21日下午，美国太空探索技术公司重型运载火箭“星舰”从得克萨斯州发射升空，实施第16次试飞。此次试飞将再次尝试在同一次任务中实现助推器和飞船均返回发射场，由发射塔机械臂分别实施捕获回收。",
+    "url": "https://www.cls.cn/detail/2568316",
+    "importance": "medium"
+  },
+  {
+    "id": "d706193d39c5774421ed",
+    "time": "2026-12-21T21:20:31.000Z",
+    "source": "eastmoney",
+    "title": "美“星舰”再次尝试发射塔捕获回收助推器和飞船",
+    "content": "美“星舰”再次尝试发射塔捕获回收助推器和飞船美国太空探索技术公司重型运载火箭“星舰”于美国中部时间21日下午从得克萨斯州发射升空，实施第16次试飞。此次试飞将再次尝试在同一次任务中实现助推器和飞船均返回发射场，由发射塔机械臂分别实施捕获回收。",
+    "url": "https://finance.eastmoney.com/a/202612223960608496.html",
+    "importance": "medium"
+  },
+  {
+    "id": "390b2ef776210fd939c0",
+    "time": "2026-12-21T21:18:31.000Z",
+    "source": "sina",
+    "title": "美国参院民主党人坎特韦尔忧心美铁路并购案即将就任美国参议院商",
+    "content": "美国参院民主党人坎特韦尔忧心美铁路并购案即将就任美国参议院商业委员会主席的玛丽亚·坎特韦尔对联合太平洋铁路公司（UNP）与诺福克南方铁路公司（NSC）拟议的合并案表示担忧，该交易将缔造美国首家横贯东西海岸的货运铁路公司。“该拟议交易将形成一家掌控全国约一半货运铁路运输量的铁路公司，”民主党人坎特韦尔在 致美国地面运输委员会的信中写道。“货运行业的进一步整合引发了一个根本性问题：这项交易究竟是会增强竞争，还是仅仅让一家铁路公司对全国范围内的货物运输和定价拥有更大的控制权。”",
+    "url": "https://finance.sina.cn/7x24/2026-12-22/detail-inkexwnh2757299.d.html",
+    "importance": "medium"
+  },
+  {
+    "id": "0ab4083646880b2c7ba7",
+    "time": "2026-12-21T21:17:56.000Z",
+    "source": "wallstreetcn",
+    "title": "美国参院民主党人坎特韦尔忧心美铁路并购案",
+    "content": "即将就任美国参议院商业委员会主席的玛丽亚·坎特韦尔对联合太平洋铁路公司（UNP）与诺福克南方铁路公司（NSC）拟议的合并案表示担忧，该交易将缔造美国首家横贯东西海岸的货运铁路公司。“该拟议交易将形成一家掌控全国约一半货运铁路运输量的铁路公司，”民主党人坎特韦尔在 致美国地面运输委员会的信中写道。“货运行业的进一步整合引发了一个根本性问题：这项交易究竟是会增强竞争，还是仅仅让一家铁路公司对全国范围内的货物运输和定价拥有更大的控制权。”",
+    "url": "https://wallstreetcn.com/livenews/3218703",
+    "importance": "medium"
+  },
+  {
+    "id": "ff5003336513abf1ecd3",
+    "time": "2026-12-21T21:16:01.000Z",
+    "source": "wallstreetcn",
+    "title": "美“星舰”再次尝试发射塔捕获回收助推器和飞船",
+    "content": "美国太空探索技术公司重型运载火箭“星舰”于美国中部时间21日下午从得克萨斯州发射升空，实施第16次试飞。此次试飞将再次尝试在同一次任务中实现助推器和飞船均返回发射场，由发射塔机械臂分别实施捕获回收。(新华社)",
+    "url": "https://wallstreetcn.com/livenews/3218702",
+    "importance": "medium"
+  },
+  {
+    "id": "812cd281211a577612c1",
+    "time": "2026-12-21T21:15:46.000Z",
+    "source": "sina",
+    "title": "富时A50期指连续夜盘收跌0.17%，报12685点。",
+    "content": "富时A50期指连续夜盘收跌0.17%，报12685点。",
+    "url": "https://finance.sina.cn/7x24/2026-12-22/detail-inkexwnh2755897.d.html",
+    "importance": "medium"
+  },
+  {
+    "id": "4edc08f7362121dec29e",
+    "time": "2026-12-21T21:15:32.000Z",
+    "source": "cls",
+    "title": "财联社12月22日电，富时A50期指连续夜盘收跌0.17%，",
+    "content": "财联社12月22日电，富时A50期指连续夜盘收跌0.17%，报12685点。",
+    "url": "https://www.cls.cn/detail/2568315",
+    "importance": "medium"
+  },
+  {
+    "id": "57d48cbce0e5072919c1",
+    "time": "2026-12-21T21:15:32.000Z",
+    "source": "eastmoney",
+    "title": "富时A50期指连续夜盘收跌0.17% 报12685点",
+    "content": "富时A50期指连续夜盘收跌0.17%，报12685点。",
+    "url": "https://finance.eastmoney.com/a/202612223960608275.html",
+    "importance": "medium"
+  },
+  {
+    "id": "61946085d2003bf202c8",
+    "time": "2026-12-21T21:15:09.000Z",
+    "source": "wallstreetcn",
+    "title": "富时A50期指连续夜盘收跌0.17%，报12685点。",
+    "content": "富时A50期指连续夜盘收跌0.17%，报12685点。",
+    "url": "https://wallstreetcn.com/livenews/3218700",
+    "importance": "medium"
+  },
+  {
+    "id": "e66cc4c0b38f6745baf3",
+    "time": "2026-12-21T21:14:56.000Z",
+    "source": "sina",
+    "title": "美“星舰”再次尝试发射塔捕获回收助推器和飞船美国太空探索技术",
+    "content": "美“星舰”再次尝试发射塔捕获回收助推器和飞船美国太空探索技术公司重型运载火箭“星舰”于美国中部时间21日下午从得克萨斯州发射升空，实施第16次试飞。此次试飞将再次尝试在同一次任务中实现助推器和飞船均返回发射场，由发射塔机械臂分别实施捕获回收。(新华社)",
+    "url": "https://finance.sina.cn/7x24/2026-12-22/detail-inkexwne8400976.d.html",
+    "importance": "medium"
+  },
+  {
+    "id": "f164c2e72e825a1e2d33",
+    "time": "2026-12-21T21:14:38.000Z",
+    "source": "cls",
+    "title": "财联社12月22日电，SpaceX星舰的第十六次试飞点火发射",
+    "content": "财联社12月22日电，SpaceX星舰的第十六次试飞点火发射升空，SpaceX将首次尝试完整回收星舰的两个部分。",
+    "url": "https://www.cls.cn/detail/2568314",
+    "importance": "medium"
+  },
+  {
+    "id": "476d4bb2b4f02d67151c",
+    "time": "2026-12-21T21:14:38.000Z",
+    "source": "eastmoney",
+    "title": "SpaceX星舰的第十六次试飞点火发射升空 SpaceX将首次尝试完整回收星舰的两个部分",
+    "content": "SpaceX星舰的第十六次试飞点火发射升空，SpaceX将首次尝试完整回收星舰的两个部分。",
+    "url": "https://finance.eastmoney.com/a/202612223960608197.html",
+    "importance": "medium"
+  },
+  {
+    "id": "3c1df41e0715894319cc",
+    "time": "2026-12-21T21:14:37.000Z",
+    "source": "wallstreetcn",
+    "title": "北美科技软件股指数ETF涨0.17%，报104.61美元。",
+    "content": "北美科技软件股指数ETF涨0.17%，报104.61美元。 Global X网络安全ETF涨1.15%，报60.46美元。 纳斯达克网络安全ETF涨1.41%，报118美元。 ETFMG网络安全ETF涨0.98%，报150.75美元。",
+    "url": "https://wallstreetcn.com/livenews/3218699",
+    "importance": "medium"
+  },
+  {
+    "id": "15f1c61e7e0fd640d8dc",
+    "time": "2026-12-21T21:14:27.000Z",
+    "source": "sina",
+    "title": "SpaceX从得克萨斯州发射第16次星舰试飞任务，目标是首次",
+    "content": "SpaceX从得克萨斯州发射第16次星舰试飞任务，目标是首次实现整枚火箭返回着陆。",
+    "url": "https://finance.sina.cn/7x24/2026-12-22/detail-inkexwne8400714.d.html",
+    "importance": "medium"
+  },
+  {
+    "id": "219637e0d97a5dccb440",
+    "time": "2026-12-21T21:12:53.000Z",
+    "source": "sina",
+    "title": "马斯克和SpaceX开始通过特朗普账户向美国儿童赠股 总值或",
+    "content": "马斯克和SpaceX开始通过特朗普账户向美国儿童赠股 总值或超200亿美元埃隆·马斯克和SpaceX已开始通过“特朗普账户”向美国儿童发放股票，兑现一项总价值可能超过200亿美元的捐赠承诺。一张截图显示，随两股合计价值308美元的股票一同发出的留言写道：“你出生在历史上最好的时代！”留言接着说，SpaceX旗下的火箭、星链卫星和聊天机器人Grok等业务“将带来一个更加激动人心的未来，而现在你也拥有了其中的一部分”。美国总统唐纳德·特朗普周一在佛罗里达州棕榈滩海湖庄园发表讲话时，对马斯克等企业高管向以自己名字命名的儿童投资账户作出的捐赠表示肯定，并称这位SpaceX首席执行官是“一位非常了不起的人”。",
+    "url": "https://finance.sina.cn/7x24/2026-12-22/detail-inkexwne8399734.d.html",
+    "importance": "medium"
+  },
+  {
+    "id": "feeb75ed834341ec9de4",
+    "time": "2026-12-21T21:12:30.000Z",
+    "source": "wallstreetcn",
+    "title": "周一（12月21日），美股行业ETF能源业ETF收涨1.51",
+    "content": "周一（12月21日），美股行业ETF能源业ETF收涨1.51%，网络股指数ETF涨1.09%，全球科技股指数ETF涨0.67%，科技行业ETF涨0.34%，半导体ETF跌0.73%。 标普500指数的11个板块中，电信板块收涨1.95%，能源板块涨1.42%，信息技术/科技板块涨0.59%。",
+    "url": "https://wallstreetcn.com/livenews/3218698",
+    "importance": "medium"
+  },
+  {
+    "id": "f9756bb7186ffcba2379",
+    "time": "2026-12-21T21:12:14.000Z",
+    "source": "sina",
+    "title": "伊拉克安全媒体部门声明：伊拉克武装部队绝不允许本国领土沦为各",
+    "content": "伊拉克安全媒体部门声明：伊拉克武装部队绝不允许本国领土沦为各方“了结恩怨”的角斗场，也不容地区安全与稳定遭到破坏。",
+    "url": "https://finance.sina.cn/7x24/2026-12-22/detail-inkexwnk1023609.d.html",
+    "importance": "medium"
+  },
+  {
+    "id": "fb0dd368abe3381411a7",
+    "time": "2026-12-21T21:10:39.000Z",
+    "source": "cls",
+    "title": "安理会通过决议 推荐波拉德担任联合国代理秘书长",
+    "content": "【安理会通过决议 推荐波拉德担任联合国代理秘书长】财联社12月22日电，联合国安理会通过决议，建议联合国大会任命凯瑟琳·波拉德为联合国代理秘书长，任期自2027年1月1日起至2月28日止，为期两个月。决议同时明确，在此情况下，不考虑任命代理秘书长为下一任联合国秘书长。 （央视新闻）",
+    "url": "https://www.cls.cn/detail/2568313",
+    "importance": "medium"
+  },
+  {
+    "id": "97d31ba3de33a6ec64b2",
+    "time": "2026-12-21T21:10:35.000Z",
+    "source": "wallstreetcn",
+    "title": "马斯克和SpaceX开始通过特朗普账户向美国儿童赠股，总值或超200亿美元",
+    "content": "埃隆·马斯克和SpaceX已开始通过“特朗普账户”向美国儿童发放股票，兑现一项总价值可能超过200亿美元的捐赠承诺。 一张截图显示，随两股合计价值308美元的股票一同发出的留言写道：“你出生在历史上最好的时代！”留言接着说，SpaceX旗下的火箭、星链卫星和聊天机器人Grok等业务“将带来一个更加激动人心的未来，而现在你也拥有了其中的一部分”。",
+    "url": "https://wallstreetcn.com/livenews/3218697",
+    "importance": "medium"
+  },
+  {
+    "id": "e43aaf0a56cb0b591949",
+    "time": "2026-12-21T21:10:00.000Z",
+    "source": "eastmoney",
+    "title": "安理会通过决议 推荐波拉德担任联合国代理秘书长",
+    "content": "安理会通过决议 推荐波拉德担任联合国代理秘书长当地时间12月21日，联合国安理会通过决议，建议联合国大会任命凯瑟琳·波拉德为联合国代理秘书长，任期自2027年1月1日起至2月28日止，为期两个月。决议同时明确，在此情况下，不考虑任命代理秘书长为下一任联合国秘书长。",
+    "url": "https://finance.eastmoney.com/a/202612223960608340.html",
+    "importance": "medium"
+  },
+  {
+    "id": "375278d04b898d97c744",
+    "time": "2026-12-21T21:09:10.000Z",
+    "source": "wallstreetcn",
+    "title": "报道：涉特朗普家族阿企争夺委内瑞拉金矿，引发白宫角力",
+    "content": "美国总统特朗普的政府内部正围绕一处委内瑞拉金矿的命运展开一场混乱的争执，该金矿正是本月提起的12亿美元诉讼的核心。 这场争议促使国务卿马尔科·鲁比奥于9月介入，其焦点在于“西姆布拉矿业”（Siembra Minera）项目——这是由美国控制的委内瑞拉最大未开发采矿项目之一。",
+    "url": "https://wallstreetcn.com/livenews/3218696",
+    "importance": "medium"
+  },
+  {
+    "id": "debfbd248059d7113a8d",
+    "time": "2026-12-21T21:04:35.000Z",
+    "source": "sina",
+    "title": "通用汽车收涨7.4%，创1月27日以来最大单日涨幅。",
+    "content": "通用汽车收涨7.4%，创1月27日以来最大单日涨幅。",
+    "url": "https://finance.sina.cn/7x24/2026-12-22/detail-inkexwnk1017769.d.html",
+    "importance": "medium"
+  },
+  {
+    "id": "6731b4b3fbd62d1e88ed",
+    "time": "2026-12-21T21:03:54.000Z",
+    "source": "cls",
+    "title": "利弗莫尔中概股龙头指数收涨0.49% 热门中概股多数上涨",
+    "content": "【利弗莫尔中概股龙头指数收涨0.49% 热门中概股多数上涨】财联社12月22日电，利弗莫尔中概股龙头指数收涨0.49%，热门中概股多数上涨，小鹏集团涨超7%，爱奇艺涨超5%，理想汽车涨超4%，蔚来涨3%，哔哩哔哩涨超2%，阿里巴巴、百度涨超1%，霸王茶姬跌近1%，腾讯音乐跌超1%。",
+    "url": "https://www.cls.cn/detail/2568312",
+    "importance": "medium"
+  },
+  {
+    "id": "ae543a0ed34b6f23c1ff",
+    "time": "2026-12-21T21:02:29.000Z",
+    "source": "wallstreetcn",
+    "title": "通用汽车收涨7.4%，创1月27日以来最大单日涨幅。",
+    "content": "通用汽车收涨7.4%，创1月27日以来最大单日涨幅。",
+    "url": "https://wallstreetcn.com/livenews/3218695",
+    "importance": "medium"
+  },
+  {
+    "id": "c92d8b0a7bbf6ea62cd6",
+    "time": "2026-12-21T21:02:16.000Z",
+    "source": "sina",
+    "title": "Anthropic收跌4.2%，创12月7日以来最大单日跌幅",
+    "content": "Anthropic收跌4.2%，创12月7日以来最大单日跌幅。",
+    "url": "https://finance.sina.cn/7x24/2026-12-22/detail-inkexwmz7354568.d.html",
+    "importance": "medium"
+  },
+  {
+    "id": "2aae71008faaf59b777a",
+    "time": "2026-12-21T21:02:05.000Z",
+    "source": "wallstreetcn",
+    "title": "Anthropic收跌4.2%，创12月7日以来最大单日跌幅",
+    "content": "Anthropic收跌4.2%，创12月7日以来最大单日跌幅。",
+    "url": "https://wallstreetcn.com/livenews/3218694",
+    "importance": "medium"
+  },
+  {
+    "id": "764571e284be5461fadd",
+    "time": "2026-12-21T21:01:44.000Z",
+    "source": "sina",
+    "title": "美联储：摩根大通、美国银行将在2027年面临更高的全球系统重",
+    "content": "美联储：摩根大通、美国银行将在2027年面临更高的全球系统重要性银行（GSIB）附加资本要求。",
+    "url": "https://finance.sina.cn/7x24/2026-12-22/detail-inkexwmz7354280.d.html",
+    "importance": "medium"
+  },
+  {
+    "id": "33492a02836f837680f6",
+    "time": "2026-12-21T21:01:25.000Z",
+    "source": "wallstreetcn",
+    "title": "美联储：摩根大通、美国银行将在2027年面临与2026年同样",
+    "content": "美联储：摩根大通、美国银行将在2027年面临与2026年同样水平的全球系统重要性银行（GSIB）附加资本要求。",
+    "url": "https://wallstreetcn.com/livenews/3218693",
+    "importance": "medium"
+  },
+  {
+    "id": "6c76a4b7751109d015a4",
+    "time": "2026-12-21T21:00:48.000Z",
+    "source": "sina",
+    "title": "美股收盘：三大股指集体收涨道指涨0.45%，标普500指数涨",
+    "content": "美股收盘：三大股指集体收涨道指涨0.45%，标普500指数涨0.65%，纳指涨0.50%。科斯塔涨8.77%，通用汽车涨7.44%，VISTRA ENERGY CORP COM USD0.01涨6.46%，Twilio涨5.54%，福特汽车涨5.35%，Reddit涨5.20%，21世纪福克斯涨4.88%。“七姐妹”方面：谷歌涨2.56%，亚马逊涨1.93%，微软涨1.48%，Meta Platforms涨1.37%，苹果涨1.22%，英伟达涨0.18%，特斯拉跌0.46%。",
+    "url": "https://finance.sina.cn/7x24/2026-12-22/detail-inkexwmz7353699.d.html",
+    "importance": "medium"
+  },
+  {
+    "id": "1e18cd5230d3e1d5e9b6",
+    "time": "2026-12-21T21:00:42.000Z",
+    "source": "cls",
+    "title": "美股三大指数集体收涨 热门科技股多数上涨",
+    "content": "【美股三大指数集体收涨 热门科技股多数上涨】财联社12月22日电，美股三大指数集体收涨，道指涨0.45%，纳指涨0.52%，标普500指数涨0.65%。热门科技股多数上涨，谷歌、博通涨超2%，亚马逊、苹果、Meta、微软涨超1%。Anthropic股价收盘下跌4.2%，创12月7日以来最大跌幅。板块方面，固态电池、锂矿、流媒体概念涨幅居前，LIthium涨超12%，丰田汽车涨超5%，美国雅保涨超3%，奈飞涨超2%。加密矿企、半导体设备与材料跌幅居前，HUT 8跌超4%，科磊、应用材料跌超3%，阿斯麦跌超1%。",
+    "url": "https://www.cls.cn/detail/2568311",
+    "importance": "high"
+  },
+  {
+    "id": "8b543f3565a7c8a6c4e9",
+    "time": "2026-12-21T21:00:37.000Z",
+    "source": "sina",
+    "title": "韩国11月PPI年率 6.6%，前值由7.20%修正为7.3",
+    "content": "韩国11月PPI年率 6.6%，前值由7.20%修正为7.3%。韩国11月PPI月率 -0.4%，前值由-0.1%修正为0%。",
+    "url": "https://finance.sina.com.cn/7x24/",
+    "importance": "medium"
+  },
+  {
+    "id": "108bc5866f3317ea72c6",
+    "time": "2026-12-21T21:00:35.000Z",
+    "source": "eastmoney",
+    "title": "美股三大指数集体收涨 热门科技股多数上涨",
+    "content": "美股三大指数集体收涨 热门科技股多数上涨美股三大指数集体收涨，道指涨0.45%，纳指涨0.52%，标普500指数涨0.65%。热门科技股多数上涨，谷歌、博通涨超2%，亚马逊、苹果、Meta、微软涨超1%。Anthropic股价收盘下跌4.2%，创12月7日以来最大跌幅。",
+    "url": "https://finance.eastmoney.com/a/202612223960605089.html",
+    "importance": "medium"
+  },
+  {
+    "id": "1c91f3b3934d3aed46d8",
+    "time": "2026-12-21T21:00:23.000Z",
+    "source": "wallstreetcn",
+    "title": "纳斯达克金龙中国指数收跌0.12%，报5424.67点，美股",
+    "content": "纳斯达克金龙中国指数收跌0.12%，报5424.67点，美股盘初冲高回落。 热门中概股里，禾赛初步收涨约9.1%，小鹏涨8.1%，理想涨4.7%，蔚来涨3.5%，大全新能源涨3.2%，万国数据涨3.1%，腾讯涨2.5%，比亚迪涨2%，小米涨1.9%，百度涨1.7%，阿里巴巴涨1.4%，联想跌0.8%，日月光半导体跌1.4%，阿特斯太阳能跌2.7%，网易有道跌3.6%。 ETF中，中国科技指数ETF（CQQQ）收涨1.32%，中概互联网指数ETF（KWEB）收涨1.7%。 德银嘉实沪深300指数ETF（ASHR）收跌0.55%，XtrackersHarvest中证50（ASHS）收涨0.86%。 MSCI新兴市场ex中国ETF（EMXC）收涨0.85%。、",
+    "url": "https://wallstreetcn.com/livenews/3218692",
+    "importance": "medium"
+  },
+  {
+    "id": "8792008a8e1112fca6a1",
+    "time": "2026-12-21T21:00:02.000Z",
+    "source": "wallstreetcn",
+    "title": "标普创2025年以来最佳“连续四天”表现，纳斯达克100指数涨超0.2%",
+    "content": "标普500指数收涨47.83点，涨幅0.66%，连续四个交易日上涨（期间累计上涨6.61%），报7349.16点。 道琼斯工业平均指数收涨225.20点，涨幅0.45%，报49799.83点。 纳斯达克综合指数（纳指）收涨129.104点，涨幅0.52%，报25017.284点。 纳斯达克100指数收涨71.154点，涨幅0.26%，报27897.916点。",
+    "url": "https://wallstreetcn.com/livenews/3218689",
+    "importance": "medium"
+  },
+  {
+    "id": "d90e3be8c1faa18a0b0a",
+    "time": "2026-12-21T21:00:02.000Z",
+    "source": "sina",
+    "title": "纳斯达克中国金龙指数收跌0.10%虎虎科技跌5.38%，JD",
+    "content": "纳斯达克中国金龙指数收跌0.10%虎虎科技跌5.38%，JDZG跌6.94%，信也科技跌6.79%，乐信跌6.24%，MAAS跌4.94%。",
+    "url": "https://finance.sina.cn/7x24/2026-12-22/detail-inkexwnh2745833.d.html",
+    "importance": "medium"
+  },
+  {
+    "id": "0d612e6b0ce1491327ba",
+    "time": "Mon, 21 Dec 2026 21:00:00 GMT",
+    "source": "fed",
+    "title": "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect",
+    "content": "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect",
+    "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261221a.htm"
+  },
+  {
+    "id": "4ccf2534220bf699baf5",
+    "time": "2026-12-21T20:59:41.000Z",
+    "source": "sina",
+    "title": "美国财政部：截至12月18日，美国政府距离41.1万亿美元的",
+    "content": "美国财政部：截至12月18日，美国政府距离41.1万亿美元的借款上限还有4485亿美元。",
+    "url": "https://finance.sina.cn/7x24/2026-12-22/detail-inkexwnk1014605.d.html",
+    "importance": "medium"
+  },
+  {
+    "id": "b561608d3a338f12cee9",
+    "time": "2026-12-21T20:54:16.000Z",
+    "source": "sina",
+    "title": "扎波罗热传出爆炸声。",
+    "content": "扎波罗热传出爆炸声。",
+    "url": "https://finance.sina.cn/7x24/2026-12-22/detail-inkexwnh2743976.d.html",
+    "importance": "medium"
+  },
+  {
+    "id": "a7cc0456c3ca7a723f2e",
+    "time": "2026-12-21T20:52:59.000Z",
+    "source": "wallstreetcn",
+    "title": "周一（12月21日）纽约尾盘，彭博电动汽车价格回报指数涨2.",
+    "content": "周一（12月21日）纽约尾盘，彭博电动汽车价格回报指数涨2.11%，报2754.86点，亚太盘初以来持续上涨。 成分股美洲锂业公司目前涨13.4%，H股小鹏收涨13.23%、蔚来集团涨9.94%。",
+    "url": "https://wallstreetcn.com/livenews/3218688",
+    "importance": "medium"
+  },
+  {
+    "id": "4ac8e9f0c787adef8cd8",
+    "time": "2026-12-21T20:51:51.000Z",
+    "source": "sina",
+    "title": "新西兰联储主席Breman：逐步收紧政策仍然合适。",
+    "content": "新西兰联储主席Breman：逐步收紧政策仍然合适。",
+    "url": "https://finance.sina.cn/7x24/2026-12-22/detail-inkexwne8387514.d.html",
+    "importance": "medium"
+  },
+  {
+    "id": "01f0dcc1f5eaa2834cc8",
+    "time": "2026-12-21T20:51:38.000Z",
+    "source": "sina",
+    "title": "新西兰联储主席Breman：GDP数据显示经济复苏弱于预期。",
+    "content": "新西兰联储主席Breman：GDP数据显示经济复苏弱于预期。",
+    "url": "https://finance.sina.cn/7x24/2026-12-22/detail-inkexwnk1011815.d.html",
+    "importance": "medium"
+  },
+  {
+    "id": "a8a3a805c68a83d23e8b",
+    "time": "2026-12-21T20:51:26.000Z",
+    "source": "sina",
+    "title": "新西兰联储主席Breman：仍预计2027年通胀将放缓。",
+    "content": "新西兰联储主席Breman：仍预计2027年通胀将放缓。",
+    "url": "https://finance.sina.cn/7x24/2026-12-22/detail-inkexwnk1011717.d.html",
+    "importance": "medium"
+  },
+  {
+    "id": "a035a82bfc405b92a158",
+    "time": "2026-12-21T20:51:12.000Z",
+    "source": "sina",
+    "title": "安理会向联大推荐联合国副秘书长波拉德为代理联合国秘书长安理会",
+    "content": "安理会向联大推荐联合国副秘书长波拉德为代理联合国秘书长安理会21日向联大推荐联合国主管管理战略、政策和合规事务的副秘书长凯瑟琳·波拉德为代理联合国秘书长。（新华社）",
+    "url": "https://finance.sina.cn/7x24/2026-12-22/detail-inkexwnk1011604.d.html",
+    "importance": "medium"
+  },
+  {
+    "id": "b5e515c921fd78434f0d",
+    "time": "2026-12-21T20:51:07.000Z",
+    "source": "sina",
+    "title": "新西兰联储主席Breman：新西兰元持续疲软可能影响通胀。",
+    "content": "新西兰联储主席Breman：新西兰元持续疲软可能影响通胀。",
+    "url": "https://finance.sina.cn/7x24/2026-12-22/detail-inkexwne8387188.d.html",
+    "importance": "medium"
+  },
+  {
+    "id": "e931a7627544dd2dd605",
+    "time": "2026-12-21T20:50:58.000Z",
+    "source": "wallstreetcn",
+    "title": "安理会向联大推荐联合国副秘书长波拉德为代理联合国秘书长。（新",
+    "content": "安理会向联大推荐联合国副秘书长波拉德为代理联合国秘书长。（新华社）",
+    "url": "https://wallstreetcn.com/livenews/3218687",
+    "importance": "medium"
+  },
+  {
+    "id": "fa069634ee3b8ae0cc85",
+    "time": "2026-12-21T20:50:45.000Z",
+    "source": "sina",
+    "title": "新西兰联储主席Breman：新西兰元疲软“成问题”。",
+    "content": "新西兰联储主席Breman：新西兰元疲软“成问题”。",
+    "url": "https://finance.sina.cn/7x24/2026-12-22/detail-inkexwnk1011372.d.html",
+    "importance": "medium"
+  },
+  {
+    "id": "8033fd5cda4e7b4876fb",
+    "time": "2026-12-21T20:50:29.000Z",
+    "source": "wallstreetcn",
+    "title": "新西兰联储Breman：纽元走软带来问题。",
+    "content": "新西兰联储Breman：纽元走软带来问题。",
+    "url": "https://wallstreetcn.com/livenews/3218686",
+    "importance": "medium"
+  },
+  {
+    "id": "a8b89a06818737445524",
+    "time": "2026-12-21T20:48:59.000Z",
+    "source": "wallstreetcn",
+    "title": "“大空头”Michael Burry卖出所持英伟达看涨期权，对该股已无头寸",
+    "content": "因2008年做空美国抵押贷款市场而成名的投资者Michael Burry在Substack上发帖称，他已卖出所持英伟达看涨期权，目前对该股已无头寸。 Burry在帖子中表示，他增加了投资组合中的多项头寸，包括加大对Palo Alto Networks、CrowdStrike、Waste Connections、阿波罗和摩根士丹利的做空押注。 他重新建立了Palantir股票的空头头寸。 Burry还增加了Build-A-Bear、Birkenstock、Mercado Libre、Lululemon、房利美和房地美的多头头寸。",
+    "url": "https://wallstreetcn.com/livenews/3218685",
+    "importance": "medium"
+  },
+  {
+    "id": "39e0fd6dd75d6012777d",
+    "time": "2026-12-21T20:48:04.000Z",
+    "source": "sina",
+    "title": "知名投资者Michael Burry：已卖出英伟达看涨期权，",
+    "content": "知名投资者Michael Burry：已卖出英伟达看涨期权，当前无相关持仓。",
+    "url": "https://finance.sina.cn/7x24/2026-12-22/detail-inkexwnh2742117.d.html",
+    "importance": "medium"
+  },
+  {
+    "id": "a63900c2881bf04e5991",
+    "time": "2026-12-21T20:47:18.000Z",
+    "source": "sina",
+    "title": "伊拉克谴责该国南部一民用车辆遭无人机袭击当地时间21日晚，据",
+    "content": "伊拉克谴责该国南部一民用车辆遭无人机袭击当地时间21日晚，据伊拉克总理媒体办公室声明，伊拉克政府谴责针对该国南部一民用车辆的无人机袭击事件。声明称，袭击行为侵犯了伊拉克主权，造成多人伤亡，公然违反国际法。声明指出，伊拉克武装部队总司令兼总理扎伊迪已指示立即开展调查，以核实袭击事件细节，查明责任方并采取必要法律措施。另据伊拉克方面消息，有匿名美国官员表态称，该袭击事件由美军实施。（央视新闻）",
+    "url": "https://finance.sina.cn/7x24/2026-12-22/detail-inkexwnk1010066.d.html",
+    "importance": "medium"
+  },
+  {
+    "id": "781ef82034df3399decf",
+    "time": "2026-12-21T20:43:51.000Z",
+    "source": "cls",
+    "title": "OpenAI将在Daybreak中推出两款模型GPT-6.2 Cyber和Cyber-Critical",
+    "content": "【OpenAI将在Daybreak中推出两款模型GPT-6.2 Cyber和Cyber-Critical】财联社12月22日电，OpenAI消息，将在Daybreak中推出两款模型GPT-6.2 Cyber和Cyber-Critical。OpenAI表示，GPT‑6.2 Cyber是我们最强的模型，用于发现漏洞利用、修补相关缺陷，并对其自身补丁的稳健性进行红队测试。我们还在扩大三款最强通用模型的访问权限，减少它们在网络安全任务（如发现、验证和修补零日漏洞）上的拒绝。",
+    "url": "https://www.cls.cn/detail/2568310",
+    "importance": "medium"
+  },
+  {
+    "id": "c34e762cb5e870de969b",
+    "time": "2026-12-21T20:43:51.000Z",
+    "source": "eastmoney",
+    "title": "OpenAI消息：将在Daybreak中推出两款模型 GPT-6.2 Cyber和Cyber-Critical",
+    "content": "OpenAI消息，将在Daybreak中推出两款模型，GPT-6.2 Cyber和Cyber-Critical。",
+    "url": "https://finance.eastmoney.com/a/202612223960602574.html",
+    "importance": "medium"
+  },
+  {
+    "id": "369db72c8484fb6764ea",
+    "time": "2026-12-21T20:43:37.000Z",
+    "source": "sina",
+    "title": "法尔斯通讯社：伊朗就造成三名伊朗人遇难的事件，要求伊拉克方面",
+    "content": "法尔斯通讯社：伊朗就造成三名伊朗人遇难的事件，要求伊拉克方面作出解释。",
+    "url": "https://finance.sina.cn/7x24/2026-12-22/detail-inkexwmz7348228.d.html",
+    "importance": "medium"
+  },
+  {
+    "id": "4ca09474c0bb62c197cf",
+    "time": "2026-12-21T20:43:20.000Z",
+    "source": "eastmoney",
+    "title": "黄仁勋年终信：英伟达将从地球上的AI工厂走向太空计算",
+    "content": "黄仁勋年终信：英伟达将从地球上的AI工厂走向太空计算“I'mallin（我会全力以赴）”，英伟达CEO黄仁勋用这句话，为写给员工的年终信收尾。他在信中重申新一代AI平台VeraRubin已全面投产，还提到2027年的两个项目：集装箱式AI数据中心和太空AI计算系统。据媒体当地时间12月21日报道，AI芯片巨头英伟达CEO黄仁勋当天向员工发出年终信，就近期风波致歉，回顾公司今年的成果，并为来年鼓舞士气。",
+    "url": "https://finance.eastmoney.com/a/202612223960602778.html",
+    "importance": "medium"
+  },
+  {
+    "id": "31c38fc4219144a2acc9",
+    "time": "2026-12-21T20:42:28.000Z",
+    "source": "eastmoney",
+    "title": "美堪萨斯州宣布进入灾难紧急状态 应对州劳工部遭网络攻击",
+    "content": "美堪萨斯州宣布进入灾难紧急状态 应对州劳工部遭网络攻击当地时间12月21日，据美国方面消息，美国堪萨斯州州长劳拉·凯利宣布该州进入灾难紧急状态，并发布行政令，应对导致州劳工部失业保险系统下线的人工智能网络攻击。相关措施暂停失业救济申请补报的两周期限，允许州劳工部受理超过通常期限的补报申请。",
+    "url": "https://finance.eastmoney.com/a/202612223960600942.html",
+    "importance": "medium"
+  },
+  {
+    "id": "31fa9afca9e0fa7fddcb",
+    "time": "2026-12-21T20:42:11.000Z",
+    "source": "cls",
+    "title": "美堪萨斯州宣布进入灾难紧急状态 应对州劳工部遭网络攻击",
+    "content": "【美堪萨斯州宣布进入灾难紧急状态 应对州劳工部遭网络攻击】财联社12月22日电，据美国方面消息，美国堪萨斯州州长劳拉·凯利宣布该州进入灾难紧急状态，并发布行政令，应对导致州劳工部失业保险系统下线的人工智能网络攻击。相关措施暂停失业救济申请补报的两周期限，允许州劳工部受理超过通常期限的补报申请。此前，网络安全人员发现系统存在可疑活动，堪萨斯州劳工部于12月8日关闭公众访问权限。目前，系统面向公众的服务尚未安全恢复。州劳工部表示，符合条件的申请人不会因系统下线而失去应得的福利。 （央视新闻）",
+    "url": "https://www.cls.cn/detail/2568309",
+    "importance": "medium"
+  },
+  {
+    "id": "1ba129d691018b58aef9",
+    "time": "2026-12-21T20:41:27.000Z",
+    "source": "wallstreetcn",
+    "title": "伊朗国家安全与外交政策委员会：尚未介入德黑兰省汽车爆炸事件",
+    "content": "伊朗议会国家安全与外交政策委员会发言人卡什卡维21日表示，该委员会目前尚未介入20日发生在德黑兰省的汽车爆炸事件。该委员会尚未召开任何会议，也未就此事采取任何行动，相关情况正在评估中。（央视）",
+    "url": "https://wallstreetcn.com/livenews/3218684",
+    "importance": "medium"
+  },
+  {
+    "id": "f91bdb81a1e44be3b3c0",
+    "time": "2026-12-21T20:41:23.000Z",
+    "source": "sina",
+    "title": "白宫官员：美国总统特朗普将于周二与以色列总理艾森科特讨论伊朗",
+    "content": "白宫官员：美国总统特朗普将于周二与以色列总理艾森科特讨论伊朗和加沙问题。",
+    "url": "https://finance.sina.cn/7x24/2026-12-22/detail-inkexwnh2740076.d.html",
+    "importance": "medium"
+  },
+  {
+    "id": "94e3861ad1ea320d7795",
+    "time": "2026-12-21T20:41:13.000Z",
+    "source": "wallstreetcn",
+    "title": "美堪萨斯州宣布进入灾难紧急状态，应对州劳工部遭网络攻击",
+    "content": "12月21日，据美国方面消息，美国堪萨斯州州长劳拉·凯利宣布该州进入灾难紧急状态，并发布行政令，应对导致州劳工部失业保险系统下线的人工智能网络攻击。相关措施暂停失业救济申请补报的两周期限，允许州劳工部受理超过通常期限的补报申请。此前，网络安全人员发现系统存在可疑活动，堪萨斯州劳工部于12月8日关闭公众访问权限。目前，系统面向公众的服务尚未安全恢复。州劳工部表示，符合条件的申请人不会因系统下线而失去应得的福利。（央视）",
+    "url": "https://wallstreetcn.com/livenews/3218683",
+    "importance": "medium"
+  },
+  {
+    "id": "9e14ff36f497ff61bd50",
+    "time": "2026-12-21T20:41:01.000Z",
+    "source": "sina",
+    "title": "新思科技（SNPS）跌幅扩大，Autodesk跌3%，此前A",
+    "content": "新思科技（SNPS）跌幅扩大，Autodesk跌3%，此前Anthropic发布两款AI模型的最新版本。",
+    "url": "https://finance.sina.cn/7x24/2026-12-22/detail-inkexwnk1007566.d.html",
+    "importance": "medium"
+  },
+  {
+    "id": "3760030fe86cc2cedd49",
+    "time": "2026-12-21T20:40:47.000Z",
+    "source": "sina",
+    "title": "美堪萨斯州宣布进入灾难紧急状态 应对州劳工部遭网络攻击当地时",
+    "content": "美堪萨斯州宣布进入灾难紧急状态 应对州劳工部遭网络攻击当地时间12月21日，据美国方面消息，美国堪萨斯州州长劳拉·凯利宣布该州进入灾难紧急状态，并发布行政令，应对导致州劳工部失业保险系统下线的人工智能网络攻击。相关措施暂停失业救济申请补报的两周期限，允许州劳工部受理超过通常期限的补报申请。此前，网络安全人员发现系统存在可疑活动，堪萨斯州劳工部于12月8日关闭公众访问权限。目前，系统面向公众的服务尚未安全恢复。州劳工部表示，符合条件的申请人不会因系统下线而失去应得的福利。（央视新闻）",
+    "url": "https://finance.sina.cn/7x24/2026-12-22/detail-inkexwnk1007484.d.html",
+    "importance": "medium"
+  },
+  {
+    "id": "1ced00bfd26196f9b3c7",
+    "time": "2026-12-21T20:40:13.000Z",
+    "source": "wallstreetcn",
+    "title": "新思科技（SNPS）跌幅扩大，Autodesk跌3%，此前A",
+    "content": "新思科技（SNPS）跌幅扩大，Autodesk跌3%，此前Anthropic发布两款AI模型的最新版本。",
+    "url": "https://wallstreetcn.com/livenews/3218682",
+    "importance": "medium"
+  },
+  {
+    "id": "feee0de36961fd37c28a",
+    "time": "2026-12-21T20:39:55.000Z",
+    "source": "cls",
+    "title": "独联体国家元首非正式会晤在圣彼得堡举行",
+    "content": "【独联体国家元首非正式会晤在圣彼得堡举行】财联社12月22日电，独联体成员国元首年度非正式会晤当地时间12月21日在俄罗斯圣彼得堡举行。俄罗斯总统普京在会上表示，独联体国家选择保持紧密的政治与经济联系，已被证明是完全正确的。普京指出，独联体国家间相互结算中本币份额已超过90%，成员国间贸易的积极增长态势促进了各国经济发展。普京预计，今年俄罗斯与独联体伙伴的贸易额将超过1200亿美元。",
+    "url": "https://www.cls.cn/detail/2568308",
+    "importance": "medium"
+  },
+  {
+    "id": "61d1837a1c36a38d5eae",
+    "time": "2026-12-21T20:39:55.000Z",
+    "source": "eastmoney",
+    "title": "独联体国家元首非正式会晤在圣彼得堡举行",
+    "content": "独联体国家元首非正式会晤在圣彼得堡举行独联体成员国元首年度非正式会晤当地时间12月21日在俄罗斯圣彼得堡举行。俄罗斯总统普京在会上表示，独联体国家选择保持紧密的政治与经济联系，已被证明是完全正确的。普京指出，独联体国家间相互结算中本币份额已超过90%，成员国间贸易的积极增长态势促进了各国经济发展。普京预计，今年俄罗斯与独联体伙伴的贸易额将超过1200亿美元。",
+    "url": "https://finance.eastmoney.com/a/202612223960601011.html",
+    "importance": "medium"
+  },
+  {
+    "id": "4057a3c0b37b1117e93b",
+    "time": "2026-12-21T20:36:24.000Z",
+    "source": "wallstreetcn",
+    "title": "苏丹东部一金矿坍塌致35人死亡",
+    "content": "苏丹矿产资源公司21日发表声明说，该国东部卡萨拉州一座金矿发生坍塌事故。据媒体报道，事故已造成35名矿工死亡。坍塌事故发生在奈赫尔阿特巴拉地区的卡尔卡拉矿场，系矿井内梯子断裂所致，造成人员伤亡。事发后，公司救援队及民防人员到场处置，获救的被困矿工已送医治疗。但声明未提及事故发生时间及具体伤亡人数。 《苏丹论坛报》援引其获取的苏丹矿产资源公司数据报道说，卡尔卡拉矿场坍塌事故已造成35名矿工死亡，另有9人受伤。目击者说，事故发生时，矿井内有数十名矿工。（新华社）",
+    "url": "https://wallstreetcn.com/livenews/3218680",
+    "importance": "medium"
+  },
+  {
+    "id": "9a8794c8ddb83ade132f",
+    "time": "2026-12-21T20:36:15.000Z",
+    "source": "sina",
+    "title": "OpenAI计划通过“Daybreak for Crypto",
+    "content": "OpenAI计划通过“Daybreak for Cryptography”试点项目，逐步扩大可信访问范围。",
+    "url": "https://finance.sina.cn/7x24/2026-12-22/detail-inkexwne8381729.d.html",
+    "importance": "medium"
+  },
+  {
+    "id": "211bebf6602ccfa970ea",
+    "time": "2026-12-21T20:35:05.000Z",
+    "source": "sina",
+    "title": "OpenAI将Daybreak Blue计划扩展至更多个人和",
+    "content": "OpenAI将Daybreak Blue计划扩展至更多个人和组织，用于GPT-6 Astra和GPT-6.1 Sol的测试。",
+    "url": "https://finance.sina.cn/7x24/2026-12-22/detail-inkexwne8381298.d.html",
+    "importance": "medium"
+  },
+  {
+    "id": "98a67056089c2abac0ff",
+    "time": "2026-12-21T20:34:55.000Z",
+    "source": "wallstreetcn",
+    "title": "苏丹西南部无人机袭击死亡人数升至43人",
+    "content": "无国界医生组织21日发表声明说，苏丹西南部南达尔富尔州首府尼亚拉市一处流离失所者营地遭无人机袭击的死亡人数已升至43人，其中包括10名儿童，另有150多人受伤。（新华社）",
+    "url": "https://wallstreetcn.com/livenews/3218679",
+    "importance": "medium"
+  },
+  {
+    "id": "f1711362b342a4501c7d",
+    "time": "2026-12-21T20:34:19.000Z",
+    "source": "sina",
+    "title": "OpenAI：GPT‑6.2 Cyber 的设计用途是协助开",
+    "content": "OpenAI：GPT‑6.2 Cyber 的设计用途是协助开展合规授权的攻击性测试，这类任务通常是 GPT‑6.3 Astra 会拒绝执行的。",
+    "url": "https://finance.sina.cn/7x24/2026-12-22/detail-inkexwnk1005437.d.html",
+    "importance": "medium"
+  },
+  {
+    "id": "e6d6623c8a2673aa65e7",
+    "time": "2026-12-21T20:34:11.000Z",
+    "source": "wallstreetcn",
+    "title": "格陵兰岛官员：曾担心被美国绑架而制定应急预案",
+    "content": "据丹麦方面21日消息，格陵兰岛自治政府总理延斯-弗雷德里克·尼尔森透露，今年早些时候格陵兰岛问题引发的危机期间，自治政府曾为应对美方可能绑架他的情况制定应急预案。尼尔森表示，自治政府当时“讨论了各种防范措施和可能出现的情况”。埃格德介绍说，虽然无法透露具体预案，但可以透露的一点是，自治政府重要官员被要求避免同时出现在同一地点。（央视）",
+    "url": "https://wallstreetcn.com/livenews/3218678",
+    "importance": "medium"
+  },
+  {
+    "id": "73d346a4f34b4e3fd999",
+    "time": "2026-12-21T20:33:42.000Z",
+    "source": "sina",
+    "title": "独联体国家元首非正式会晤在圣彼得堡举行当地时间12月21日，",
+    "content": "独联体国家元首非正式会晤在圣彼得堡举行当地时间12月21日，独联体成员国元首年度非正式会晤在俄罗斯圣彼得堡举行。俄罗斯总统普京在会上表示，独联体国家选择保持紧密的政治与经济联系，已被证明是完全正确的。普京指出，独联体国家间相互结算中本币份额已超过90%，成员国间贸易的积极增长态势促进了各国经济发展。普京预计，今年俄罗斯与独联体伙伴的贸易额将超过1200亿美元。（央视新闻）",
+    "url": "https://finance.sina.cn/7x24/2026-12-22/detail-inkexwne8380939.d.html",
+    "importance": "medium"
+  },
+  {
+    "id": "0d28e03e28b03cc9fe0c",
+    "time": "2026-12-21T20:33:12.000Z",
+    "source": "wallstreetcn",
+    "title": "OpenAI在Daybreak中推出GPT-6.2 Cybe",
+    "content": "OpenAI在Daybreak中推出GPT-6.2 Cyber及Cyber-Critical模型。 将Daybreak Blue计划扩展至更多个人和组织，用于GPT-6 Astra和GPT-6.1 Sol的测试。 GPT‑6.2 Cyber的设计用途是协助开展合规授权的攻击性测试，这类任务通常是GPT‑6.3 Astra会拒绝执行的。 计划通过“Daybreak for Cryptography”试点项目，逐步扩大可信访问范围。",
+    "url": "https://wallstreetcn.com/livenews/3218677",
+    "importance": "medium"
+  },
+  {
+    "id": "81275f2a41f00db31ec7",
+    "time": "2026-12-21T20:25:59.000Z",
+    "source": "wallstreetcn",
+    "title": "伊朗驻巴士拉总领事：三名伊公民在伊拉克南部车辆爆炸中死亡",
+    "content": "当地时间21日，伊朗驻巴士拉总领事穆斯塔法·阿勒塔尔菲称，三名伊朗公民在伊拉克南部地区发生的一起车辆爆炸事件中死亡。他表示，伊朗驻巴士拉总领馆已派代表团抵达事发现场，对事件经过展开调查，相关部门正与伊拉克政府及安全机构密切配合，调查爆炸原因，并核实遇难者身份。待调查结束并获得官方结论后，伊朗驻巴士拉总领馆将发布相关细节与信息。",
+    "url": "https://wallstreetcn.com/livenews/3218673",
+    "importance": "medium"
+  },
+  {
+    "id": "efc2d444d36c39d848eb",
+    "time": "2026-12-21T20:23:10.000Z",
+    "source": "wallstreetcn",
+    "title": "或带动200亿元投资！广州给新型储能站点接入电网“超级大脑”",
+    "content": "近日，首批重大标志性应用场景建设有了新进展：广州公布43个独立储能推荐站点，预计带动投资200亿元。这些站点可不是各自闷头干活，而是要接入电网的“超级大脑”，一起探索新型储能如何把价值发挥到最大。(央视新闻)",
+    "url": "https://wallstreetcn.com/livenews/3218672",
+    "importance": "medium"
+  },
+  {
+    "id": "278c8970f03e5acee2ec",
+    "time": "2026-12-21T20:22:47.000Z",
+    "source": "wallstreetcn",
+    "title": "关键经济数据公布前拉美货币走高",
+    "content": "大多数拉美货币兑美元上涨，开启了因圣诞节假期而缩短的一周，本周将公布巴西和墨西哥的多项关键经济数据。 MSCI区域货币指数涨0.5%，关注美国通胀及区域数据。而股票指标涨1.3%。 在巴西，总统卢拉上周日确认了下个任期（将于下个月开始）的另外四项内阁任命，提名奥多·法莱罗（Audo Faleiro）出任下任外交部长。 周一的交易时段宏观数据日程较为清淡，且由于临近2026年底，市场流动性预期较低。受海外股市走势带动，巴西雷亚尔涨0.4%，本地股票涨1.6%。",
+    "url": "https://wallstreetcn.com/livenews/3218671",
+    "importance": "medium"
+  },
+  {
+    "id": "24df985f97f3a61f7296",
+    "time": "2026-12-21T20:22:28.000Z",
+    "source": "cls",
+    "title": "Meta推出Muse Network",
+    "content": "【Meta推出Muse Network】财联社12月22日电，Meta推出Muse Network，加强隐私和安全控制。Meta将把Muse Network直接整合进WhatsApp。Muse Network让你的Muse与你最信任的人的Muse协作，比如你的伴侣、家人、挚友和同事。每个人保留自己的Muse、偏好和上下文，而你们的Muse在后台围绕共同目标协同工作。",
+    "url": "https://www.cls.cn/detail/2568307",
+    "importance": "medium"
+  },
+  {
+    "id": "573c30a087ae904e1fce",
+    "time": "2026-12-21T20:22:28.000Z",
+    "source": "eastmoney",
+    "title": "Meta推出Muse Network",
+    "content": "Meta推出Muse NetworkMeta推出Muse Network，加强隐私和安全控制。Meta将把Muse Network直接整合进WhatsApp。Muse Network让你的Muse与你最信任的人的Muse协作，比如你的伴侣、家人、挚友和同事。每个人保留自己的Muse、偏好和上下文，而你们的Muse在后台围绕共同目标协同工作。",
+    "url": "https://finance.eastmoney.com/a/202612223960599371.html",
+    "importance": "medium"
+  },
+  {
+    "id": "1e21d0fc5373e1b16c27",
+    "time": "2026-12-21T20:20:55.000Z",
+    "source": "cls",
+    "title": "财联社12月22日电，SpaceX称星舰第16次试飞计划于北",
+    "content": "财联社12月22日电，SpaceX称星舰第16次试飞计划于北京时间12月22日凌晨5:00开启发射窗口，持续75分钟，预计于5:10起飞。",
+    "url": "https://www.cls.cn/detail/2568306",
+    "importance": "medium"
+  },
+  {
+    "id": "98c9b5583022dc7d14e8",
+    "time": "2026-12-21T20:20:55.000Z",
+    "source": "eastmoney",
+    "title": "SpaceX称星舰第16次试飞计划于北京时间12月22日凌晨5:00开启发射窗口 持续75分钟",
+    "content": "SpaceX称星舰第16次试飞计划于北京时间12月22日凌晨5:00开启发射窗口，持续75分钟，预计于5:10起飞。",
+    "url": "https://finance.eastmoney.com/a/202612223960599212.html",
+    "importance": "medium"
+  },
+  {
+    "id": "10ed5afe37225354a4b9",
+    "time": "2026-12-21T20:19:55.000Z",
+    "source": "wallstreetcn",
+    "title": "SpaceX：星舰第16次试飞计划于北京时间12月22日凌晨5时开启发射窗口",
+    "content": "SpaceX表示，星舰第16次试飞计划于北京时间12月22日凌晨5:00开启发射窗口，窗口持续75分钟，预计于5:10起飞。公司已开始准备加注推进剂。",
+    "url": "https://wallstreetcn.com/livenews/3218670",
+    "importance": "medium"
+  },
+  {
+    "id": "b221e7df4c328517e84d",
+    "time": "2026-12-21T20:19:45.000Z",
+    "source": "wallstreetcn",
+    "title": "伊拉克总理下令展开调查，以查明袭击的具体情况并确定责任方。",
+    "content": "伊拉克总理下令展开调查，以查明袭击的具体情况并确定责任方。",
+    "url": "https://wallstreetcn.com/livenews/3218669",
+    "importance": "medium"
+  },
+  {
+    "id": "646171b9ed3d8efaae75",
+    "time": "2026-12-21T20:19:28.000Z",
+    "source": "wallstreetcn",
+    "title": "美债收益率普遍涨约4个基点",
+    "content": "周一（12月21日）纽约尾盘，美国10年期国债收益率涨3.83个基点，报5.0135%。 两年期美债收益率涨4.51个基点，报4.8561%；30年期美债收益率涨4.02个基点，报5.4053%。 2/10年期美债收益率利差跌0.272个基点，报+15.720个基点。 10年期通胀保值国债（TIPS）收益率涨3.26个基点，至2.8567%；两年期TIPS收益率涨2.3个基点，至2.8547%；30年期TIPS收益率涨3.32个基点，至3.2655%。",
+    "url": "https://wallstreetcn.com/livenews/3218668",
+    "importance": "medium"
+  },
+  {
+    "id": "1803fa8611c554773842",
+    "time": "2026-12-21T20:19:03.000Z",
+    "source": "wallstreetcn",
+    "title": "黎巴嫩总理：贝鲁特港口爆炸案追责不应有例外",
+    "content": "据黎巴嫩媒体21日报道，黎总理萨拉姆当天对贝鲁特港口爆炸案的最新司法进展表示欢迎，称这是查明真相、为受害者伸张正义的重要一步，强调不会以牺牲正义为代价达成和解，也不会为任何官员提供保护。萨拉姆表示，爆炸发生6年多来，遇难者和伤者家属始终期待案件取得进展。他强调，政府将尊重司法程序、维护司法独立，确保案件得到公正审理，并推动追责，不因涉案人员的职务和身份而区别对待。",
+    "url": "https://wallstreetcn.com/livenews/3218667",
+    "importance": "medium"
+  },
+  {
+    "id": "6048adc159b93d35a575",
+    "time": "2026-12-21T20:14:36.000Z",
+    "source": "eastmoney",
+    "title": "美元指数21日下跌",
+    "content": "美元指数21日下跌美元指数21日下跌。衡量美元对六种主要货币的美元指数当天下跌0.13%，在汇市尾市收于106.16。截至纽约汇市尾市，1欧元兑换1.07美元，高于前一交易日的1.07美元；1英镑兑换1.28美元，低于前一交易日的1.28美元。1美元兑换161.64日元，低于前一交易日的161.67日元；1美元兑换0.8659瑞士法郎，低于前一交易日的0.8681瑞士法郎。",
+    "url": "https://finance.eastmoney.com/a/202612223960598493.html",
+    "importance": "medium"
+  },
+  {
+    "id": "f4d6c8b48aa91114b52f",
+    "time": "2026-12-21T20:13:19.000Z",
+    "source": "wallstreetcn",
+    "title": "彭博美元指数跌0.3%",
+    "content": "周一（12月21日）纽约尾盘，ICE美元指数跌0.12%，报106.167点，日内交投区间为106.426-106.049点。 彭博美元指数跌0.31%，报1266.74点，日内交投区间为1269.86-1265.97点，全天处于下跌状态，北京时间16:00-22:59持续扩大跌幅。",
+    "url": "https://wallstreetcn.com/livenews/3218666",
+    "importance": "medium"
+  },
+  {
+    "id": "3ee1a50a72bdb00c0493",
+    "time": "2026-12-21T20:12:49.000Z",
+    "source": "cls",
+    "title": "美元指数21日下跌",
+    "content": "【美元指数21日下跌】财联社12月22日电，衡量美元对六种主要货币的美元指数当天下跌0.13%，在汇市尾市收于106.156。截至纽约汇市尾市，1欧元兑换1.0702美元，高于前一交易日的1.0685美元；1英镑兑换1.2779美元，低于前一交易日的1.2786美元。1美元兑换161.64日元，低于前一交易日的161.67日元；1美元兑换0.8659瑞士法郎，低于前一交易日的0.8681瑞士法郎；1美元兑换1.4380加元，低于前一交易日的1.4419加元；1美元兑换10.5022瑞典克朗，低于前一交易日的10.5289瑞典克朗。",
+    "url": "https://www.cls.cn/detail/2568305",
+    "importance": "medium"
+  },
+  {
+    "id": "78a9b14daec5be3843c4",
+    "time": "2026-12-21T20:11:18.000Z",
+    "source": "wallstreetcn",
+    "title": "芝加哥大豆期货涨超1.8%，豆粕涨超2.7%，玉米涨约1.6%",
+    "content": "周一（12月21日）纽约尾盘，彭博谷物分类指数涨1.67%，报29.4961点。 CBOT玉米期货涨1.59%，报4.4825美元/蒲式耳，亚太早盘短线上涨，日内绝大部分时间高位企稳。 CBOT小麦期货涨1%，报5.5725美元/蒲式耳。 CBOT大豆期货涨1.85%，报12.9275美元/蒲式耳，豆粕期货涨2.76%，豆油期货涨0.12%。 CBOT瘦肉猪期货涨1.9%，活牛期货涨1.6%，饲牛期货涨2.3%。 ICE原糖期货跌1.13%，ICE白糖期货跌0.04%。 ICE阿拉比卡咖啡期货跌2.2%，咖啡“C”期货涨0.5%。罗布斯塔咖啡期货涨1.1%。 纽约可可期货涨3.25%，报5756美元/吨，最近四个交易日累计上涨11.25%。伦敦可可期货涨1.44%。 芝加哥WCE双低油菜籽期货涨0.14%。 ICE棉花期货跌2.6%。",
+    "url": "https://wallstreetcn.com/livenews/3218665",
+    "importance": "medium"
+  },
+  {
+    "id": "555c8a46eadef78e813f",
+    "time": "2026-12-21T20:05:17.000Z",
+    "source": "eastmoney",
+    "title": "多地披露2027年一季度地方债发行计划",
+    "content": "多地披露2027年一季度地方债发行计划为稳经济、促投资，多地已着手筹备新一年度发债工作。记者梳理中国债券信息网数据发现，截至12月20日，天津、甘肃、重庆等十余地已披露2027年一季度地方政府债券发行计划，合计规模近万亿元。",
+    "url": "https://finance.eastmoney.com/a/202612223960595340.html",
+    "importance": "medium"
+  },
+  {
+    "id": "835adf4033035a578bbe",
+    "time": "2026-12-21T19:52:31.000Z",
+    "source": "eastmoney",
+    "title": "我国成功发射微厘空间低轨卫星系统07组01星02星",
+    "content": "我国成功发射微厘空间低轨卫星系统07组01星02星12月22日2时37分，我国在酒泉卫星发射中心使用快舟一号甲运载火箭，成功将微厘空间低轨卫星系统07组01星、02星发射升空，卫星顺利进入预定轨道，发射任务取得圆满成功。",
+    "url": "https://finance.eastmoney.com/a/202612223960597547.html",
+    "importance": "medium"
+  },
+  {
+    "id": "839a387b774af0ccf5ec",
+    "time": "2026-12-21T19:51:45.000Z",
+    "source": "cls",
+    "title": "我国成功发射微厘空间低轨卫星系统07组01星02星",
+    "content": "【我国成功发射微厘空间低轨卫星系统07组01星02星】财联社12月22日电，12月22日2时37分，我国在酒泉卫星发射中心使用快舟一号甲运载火箭，成功将微厘空间低轨卫星系统07组01星、02星发射升空，卫星顺利进入预定轨道，发射任务取得圆满成功。",
+    "url": "https://www.cls.cn/detail/2568304",
+    "importance": "medium"
+  },
+  {
+    "id": "71eaedee9ede87fda380",
+    "time": "2026-12-21T19:38:11.000Z",
+    "source": "cls",
+    "title": "Anthropic推出Claude Opus 5.6和Sonnet 5.6",
+    "content": "【Anthropic推出Claude Opus 5.6和Sonnet 5.6】财联社12月22日电，Anthropic推出Claude Opus 5.6和Sonnet 5.6。Sonnet 5.6定价为每百万输入Token 2美元，每百万输出Token 10美元，Opus 5.6定价为每百万输入Token 4美元，每百万输出Token 20美元。据介绍，Claude Opus 5.6相较Claude Opus 5.5有实质性提升，且价格不变。它比Opus 5.5更审慎，会深入阅读资料，并做更多工作来核查自己的成果。它在视觉与空间感知方面进步尤为明显，在构建模拟与可视化、协助前端网页工作、阅读密集图表与文档、制作3D模型以及自行生成图像和视频方面，都远胜Opus 5.5。Claude Sonnet 5.6的智能水平相较Claude Sonnet 5.5也有大幅提升，且每token价格相同。它在大批量工作中更可靠。两款模型正在日常主动式智能体Claude Duet中逐步上线，它们提升的空间能力也助力了 Claude 3D Builds——这是一种新型artifact，Claude可以轻松根据用户指令创建并完善3D模型。",
+    "url": "https://www.cls.cn/detail/2568302",
+    "importance": "medium"
+  },
+  {
+    "id": "6af5c5d3246f105ac71a",
+    "time": "2026-12-21T19:38:11.000Z",
+    "source": "eastmoney",
+    "title": "Anthropic推出Claude Opus 5.6和Sonnet 5.6",
+    "content": "Anthropic推出ClaudeOpus5.6和Sonnet5.6。",
+    "url": "https://finance.eastmoney.com/a/202612223960597464.html",
+    "importance": "medium"
+  },
+  {
+    "id": "b2af8f2033aac345b7dc",
+    "time": "2026-12-21T19:36:03.000Z",
+    "source": "wallstreetcn",
+    "title": "美国银行警告2027年CREFC大会前市场充满不确定性",
+    "content": "美国银行表示，与往年不同，2027年可能预示着一个“广泛不确定且由宏观数据驱动的市场”，因此“不确定的氛围”很可能会弥漫在即将于1月举行的商业地产融资协会（CREFC）大会上。 该行策略师Alan Todd和Nick O’Brien在其每周资产证券化报告中写道：“利率、通胀、经济增长的变化以及美联储可能采取的应对措施，很可能导致剧烈的市场波动，迫使投资者随时改变计划——而且可能不止一次。” “新的‘蓝色’政府（new, ‘blue’ administration）”以及人工智能（AI）对商业地产的影响也仍是未知数。",
+    "url": "https://wallstreetcn.com/livenews/3218661",
+    "importance": "medium"
+  },
+  {
+    "id": "2b1368f53fa3f66fdb8d",
+    "time": "2026-12-21T19:33:47.000Z",
+    "source": "cls",
+    "title": "财联社12月22日电，WTI原油期货结算价为每桶81.94美",
+    "content": "财联社12月22日电，WTI原油期货结算价为每桶81.94美元，上涨0.69美元，涨幅0.85%。布伦特原油期货结算价为每桶90.61美元，上涨0.59美元，涨幅0.66%。",
+    "url": "https://www.cls.cn/detail/2568301",
+    "importance": "medium"
+  },
+  {
+    "id": "b774bc3d34df11b63bc7",
+    "time": "2026-12-21T19:30:59.000Z",
+    "source": "wallstreetcn",
+    "title": "WTI 1月原油期货收涨0.69美元，涨幅0.85%，报81",
+    "content": "WTI 1月原油期货收涨0.69美元，涨幅0.85%，报81.94美元/桶。 布伦特2月原油期货收涨0.59美元，涨幅0.66%，报90.61美元/桶。 NYMEX 1月天然气期货收报3.4990美元/百万英热单位。 NYMEX 1月汽油期货收报2.4704美元/加仑，NYMEX 1月取暖油期货收报3.3242美元/加仑。",
+    "url": "https://wallstreetcn.com/livenews/3218660",
+    "importance": "medium"
+  },
+  {
+    "id": "00068bde6b676bc7f1c1",
+    "time": "2026-12-21T19:30:43.000Z",
+    "source": "wallstreetcn",
+    "title": "Anthropic发布Opus模型与Sonnet模型的新版本",
+    "content": "Anthropic：推出Claude Opus 5.6与ClaudeSonnet 5.6。 SONNET 5.6 定价为每百万输入 token 2美元，每百万输出 token 10美元。 OPUS 5.6 定价为每百万输入 token 4美元，每百万输出 token 20美元。 推出 CLAUDE 3D BUILDS 功能，用于设计 3D 对象。 在 CLAUDE OPUS 5.6 与 SONNET 5.6 上实施更严格的防护措施，以防止滥用或加速 AI 进步从而脱离人类控制。 新 CLAUDE 模型“初期起步谨慎”，这可能导致部分请求被拦截。",
+    "url": "https://wallstreetcn.com/livenews/3218659",
+    "importance": "medium"
+  },
+  {
+    "id": "971d2f27cdc7bafbf0e3",
+    "time": "2026-12-21T19:28:55.000Z",
+    "source": "cls",
+    "title": "格陵兰岛官员：曾担心被美国绑架而制定应急预案",
+    "content": "【格陵兰岛官员：曾担心被美国绑架而制定应急预案】财联社12月22日电，据丹麦媒体21日报道，格陵兰岛自治政府总理延斯-弗雷德里克·尼尔森透露，今年早些时候格陵兰岛问题引发的危机期间，自治政府曾为应对美方可能绑架他的情况制定应急预案。尼尔森和自治政府分管外交事务的官员穆特·埃格德接受丹麦广播公司采访时表示，美国总统特朗普企图接管格陵兰岛的言论，给当地民众和自治政府带来巨大压力。今年1月初，美国对委内瑞拉发动军事行动并将委时任总统马杜罗强行带至美国后，格方担忧加剧。",
+    "url": "https://www.cls.cn/detail/2568300",
+    "importance": "medium"
+  },
+  {
+    "id": "c251546a286e4f196988",
+    "time": "2026-12-21T19:28:55.000Z",
+    "source": "eastmoney",
+    "title": "格陵兰岛官员：曾担心被美国绑架而制定应急预案",
+    "content": "格陵兰岛官员：曾担心被美国绑架而制定应急预案据丹麦媒体21日报道，格陵兰岛自治政府总理延斯-弗雷德里克·尼尔森透露，今年早些时候格陵兰岛问题引发的危机期间，自治政府曾为应对美方可能绑架他的情况制定应急预案。尼尔森和自治政府分管外交事务的官员穆特·埃格德接受丹麦广播公司采访时表示，美国总统特朗普企图接管格陵兰岛的言论，给当地民众和自治政府带来巨大压力。今年1月初，美国对委内瑞拉发动军事行动并将委时任总统马杜罗强行带至美国后，格方担忧加剧。",
+    "url": "https://finance.eastmoney.com/a/202612223960597236.html",
+    "importance": "medium"
+  },
+  {
+    "id": "bb9e305e463f622a8a36",
+    "time": "2026-12-21T19:25:31.000Z",
+    "source": "eastmoney",
+    "title": "Anthropic更新Claude行为准则 新增多智能体协作规范并明确自主边界",
+    "content": "Anthropic更新Claude行为准则 新增多智能体协作规范并明确自主边界当AI越来越能独当一面，由谁把关、如何把关成了绕不开的问题。Anthropic在新版Claude行为准则中新增多智能体协作规范并明确自主边界，但这些写在纸面上的要求能否真正约束Claude的行为，仍有待检验。当地时间12月21日，AI公司Anthropic发布第二版Claude行为准则（Claudes constitution，直译为“Claude的宪法”）。",
+    "url": "https://finance.eastmoney.com/a/202612223960597076.html",
+    "importance": "medium"
+  },
+  {
+    "id": "75532bab6b5feefb0538",
+    "time": "2026-12-21T19:25:08.000Z",
+    "source": "cls",
+    "title": "摩根士丹利的威尔逊称标普500强劲上涨的道路已经清晰‌",
+    "content": "【摩根士丹利的威尔逊称标普500强劲上涨的道路已经清晰‌】财联社12月22日电，摩根士丹利的迈克·威尔逊表示，他非常看好美股，近期的下跌已为持续到2027年的强劲上涨扫清道路。威尔逊认为，通往2027年的强劲上涨之路已经清晰，其标普500目标价意味着‌20%‌的上行空间，并预计标普500将在2027年底收于‌8,700点‌。威尔逊的预测意味着较上周五收盘约有‌19%‌的涨幅，他建议投资者“‌积极增配优质周期股，尤其是AI和半导体板块‌”。",
+    "url": "https://www.cls.cn/detail/2568299",
+    "importance": "medium"
+  },
+  {
+    "id": "8464ab560383e1308c74",
+    "time": "2026-12-21T19:25:08.000Z",
+    "source": "eastmoney",
+    "title": "摩根士丹利的威尔逊称标普500强劲上涨的道路已经清晰",
+    "content": "摩根士丹利的威尔逊称标普500强劲上涨的道路已经清晰摩根士丹利的迈克·威尔逊表示，他非常看好美股，近期的下跌已为持续到2027年的强劲上涨扫清道路。威尔逊认为，通往2027年的强劲上涨之路已经清晰，其标普500目标价意味着20%的上行空间，并预计标普500将在2027年底收于8,700点。威尔逊的预测意味着较上周五收盘约有19%的涨幅，他建议投资者“积极增配优质周期股，尤其是AI和半导体板块”。",
+    "url": "https://finance.eastmoney.com/a/202612223960597134.html",
+    "importance": "medium"
+  },
+  {
+    "id": "2b92b316aaddc2ec65d9",
+    "time": "2026-12-21T19:23:29.000Z",
+    "source": "wallstreetcn",
+    "title": "大摩：标普500指数强劲反弹之路已畅通无阻",
+    "content": "摩根士丹利的迈克·威尔逊（Mike Wilson）表示，他对美股非常看涨，认为近期的暴跌为2027年的强劲反弹扫清了障碍。标普500指数在2027年将迎来强劲反弹，距离其目标价还有20%的上涨空间，并预计该指数将在2027年底收于8,700点。威尔逊的预测意味着较周五收盘价有约19%的涨幅，他建议投资者“积极增加对优质周期股的敞口，尤其是AI和半导体板块”。",
+    "url": "https://wallstreetcn.com/livenews/3218658",
+    "importance": "medium"
+  },
+  {
+    "id": "5e55e8818ffc196c0bd5",
+    "time": "2026-12-21T19:20:41.000Z",
+    "source": "wallstreetcn",
+    "title": "GQG在遭遇410亿美元资金外流后，仍对AI保持看涨",
+    "content": "尽管今年遭遇了410亿美元的投资者撤资，且面临华尔街的质疑，GQG Partners联合创始人贾因（Rajiv Jain）依然坚持其对AI的看涨押注。贾因倾向于进行超常规甚至有时是逆向的投资押注，这种意愿暴露了其策略的风险，导致其旗下基金成为同类别中表现最差的基金之一。贾因认为，市场对AI应用的需求依然有增无减，而空头们忽视了企业在该技术上的支出潜力，部分行业预测也支持他的观点。",
+    "url": "https://wallstreetcn.com/livenews/3218657",
+    "importance": "medium"
+  },
+  {
+    "id": "cf772d2cebee1e8e95e2",
+    "time": "2026-12-21T19:19:33.000Z",
+    "source": "wallstreetcn",
+    "title": "美银预计比特币复苏之路漫长",
+    "content": "美银全球研究将2027年底的比特币价格预测从10万美元下调至6.5万美元。该行给出的理由包括：美国货币政策收紧、股市走弱，以及市场对量子计算风险的日益担忧，这些因素可能会延长该加密货币的复苏时间。 这家华尔街券商预计，随着美元走强和投资者情绪恶化持续对价格造成压力，比特币将在2027年第一季度跌至5万美元，随后在全年逐步复苏。 美银强调，目前尚未发现针对比特币的实际量子攻击，且现有的量子硬件距离能够破解其加密安全仍相去甚远。更大的挑战在于，如何让比特币去中心化的参与者网络就实施抗量子升级达成共识。",
+    "url": "https://wallstreetcn.com/livenews/3218656",
+    "importance": "medium"
+  },
+  {
+    "id": "245b733b8ad3538a38f5",
+    "time": "2026-12-21T19:09:35.000Z",
+    "source": "cls",
+    "title": "Meta Platforms遭起诉：其MuseAI智能体访问了Signal应用‌",
+    "content": "【Meta Platforms遭起诉：其MuseAI智能体访问了Signal应用‌】财联社12月22日电，一名加州男子在一项新的联邦诉讼中指控，MetaPlatforms公司的MuseAI助手未经许可，秘密访问了他的健康记录、金融账户以及Signal上的加密消息。大卫·拉米雷斯向美国加州北区联邦地区法院表示，Meta未能兑现其承诺的隐私控制——即Muse会尊重这些控制。他说，他有理由相信自己能够限制Muse对其设备的访问权限。拉米雷斯援引一份报告称，Muse通过绕过Meta在安卓设备上的“Connector”工具并扫描推送通知，得以读取Signal消息。这起诉讼发生前不久，四个州起诉了多家生成式AI公司，指控它们在消费者层面和生存层面都无视人类安全关切。",
+    "url": "https://www.cls.cn/detail/2568298",
+    "importance": "medium"
+  },
+  {
+    "id": "0a0795d49e4a2bf1efbb",
+    "time": "2026-12-21T19:09:35.000Z",
+    "source": "eastmoney",
+    "title": "Meta Platforms遭起诉：其MuseAI智能体访问了Signal应用",
+    "content": "Meta Platforms遭起诉：其MuseAI智能体访问了Signal应用一名加州男子在一项新的联邦诉讼中指控，MetaPlatforms公司的MuseAI助手未经许可，秘密访问了他的健康记录、金融账户以及Signal上的加密消息。大卫·拉米雷斯向美国加州北区联邦地区法院表示，Meta未能兑现其承诺的隐私控制——即Muse会尊重这些控制。他说，他有理由相信自己能够限制Muse对其设备的访问权限。拉米雷斯援引一份报告称，Muse通过绕过Meta在安卓设备上的“Connector”工具并扫描推送通知，得以读取Signal消息。这起诉讼发生前不久，四个州起诉了多家生成式AI公司，指控它们在消费者层面和生存层面都无视人类安全关切。",
+    "url": "https://finance.eastmoney.com/a/202612223960596973.html",
+    "importance": "medium"
+  },
+  {
+    "id": "301615ce5f6f45c5a978",
+    "time": "2026-12-21T19:06:04.000Z",
+    "source": "cls",
+    "title": "杰富瑞裁减美国利率与机构债券交易部门人员‌",
+    "content": "【杰富瑞裁减美国利率与机构债券交易部门人员‌】财联社12月22日电，杰富瑞金融集团已裁减其美国利率交易业务的员工，涉及销售、电子交易及技术相关岗位。此次裁员波及该行的掉期、机构债券和抵押贷款支持证券交易台，共‌11人‌被裁，其中包括两名董事总经理。裁员之际，该行正收缩其欧洲政府债券业务，且此前第三季度表现疲软，对整体交易业绩造成负面影响。",
+    "url": "https://www.cls.cn/detail/2568297",
+    "importance": "medium"
+  },
+  {
+    "id": "b8886b8317f61c32dcae",
+    "time": "2026-12-21T19:06:04.000Z",
+    "source": "eastmoney",
+    "title": "杰富瑞裁减利率和机构债券交易部门员工",
+    "content": "杰富瑞裁减利率和机构债券交易部门员工。",
+    "url": "https://finance.eastmoney.com/a/202612223960596877.html",
+    "importance": "medium"
+  },
+  {
+    "id": "d7ef5a0ba3bec2478ebe",
+    "time": "2026-12-21T19:04:26.000Z",
+    "source": "wallstreetcn",
+    "title": "美国参议院民主党领导人Schumer：我也赞同参议员Warr",
+    "content": "美国参议院民主党领导人Schumer：我也赞同参议员Warren的立场，即英伟达与Hugging Face之间的交易引起反垄断担忧。",
+    "url": "https://wallstreetcn.com/livenews/3218654",
+    "importance": "medium"
+  },
+  {
+    "id": "aacf9e7f37e6cd4b510d",
+    "time": "2026-12-21T19:01:33.000Z",
+    "source": "cls",
+    "title": "财联社12月22日电，恒指期货夜盘收涨0.16%，报2224",
+    "content": "财联社12月22日电，恒指期货夜盘收涨0.16%，报22243点，高水28点。",
+    "url": "https://www.cls.cn/detail/2568295",
+    "importance": "medium"
+  },
+  {
+    "id": "1326541d09af5392cf85",
+    "time": "2026-12-21T19:01:33.000Z",
+    "source": "eastmoney",
+    "title": "恒指期货夜盘收涨0.16% 报22243点",
+    "content": "恒指期货夜盘收涨0.16%，报22243点，高水28点。",
+    "url": "https://finance.eastmoney.com/a/202612223960596641.html",
+    "importance": "medium"
+  },
+  {
+    "id": "d3e82441ba5f717c489b",
+    "time": "2026-12-21T19:01:29.000Z",
+    "source": "wallstreetcn",
+    "title": "在岸人民币兑美元（CNY）北京时间03:00收报6.7066",
+    "content": "在岸人民币兑美元（CNY）北京时间03:00收报6.7066元，较上周五夜盘收盘跌36点。成交量414.63亿美元。",
+    "url": "https://wallstreetcn.com/livenews/3218652",
+    "importance": "medium"
+  },
+  {
+    "id": "e5ceeb7ef8c13b4cd7ef",
+    "time": "2026-12-21T19:00:10.000Z",
+    "source": "wallstreetcn",
+    "title": "恒生指数主连夜盘收涨0.16%，报22243点。 恒生科技指",
+    "content": "恒生指数主连夜盘收涨0.16%，报22243点。 恒生科技指数主连夜盘收跌0.16%，报3634点。",
+    "url": "https://wallstreetcn.com/livenews/3218651",
+    "importance": "medium"
+  },
+  {
+    "id": "fbc914ddc47449f39731",
+    "time": "2026-12-21T18:58:36.000Z",
+    "source": "wallstreetcn",
+    "title": "受AI热潮推动，拥有百年历史的私募债市场三年内规模翻倍",
+    "content": "根据Private Placement Monitor的数据，截至2026年11月底，全球私募债发行量达到创纪录的2200亿美元，是2023年筹集的1058亿美元的两倍多。高盛集团的策略师预计，明年的发行量还将进一步攀升。资产管理公司表示，交易供应量和复杂性的增加正在推高私募债的收益率，这最终可能会吸引更多投资者涉足该债务市场。 资产管理公司表示，交易供应量和复杂性的增加正在推高私募债收益率，这最终可能会吸引更多投资者涌入该债务市场。PGIM董事总经理Mike Campion指出，私募债市场正在超越传统的企业融资范畴，越来越多的发行人向市场推出规模更大、更具定制化且更复杂的交易。",
+    "url": "https://wallstreetcn.com/livenews/3218650",
+    "importance": "medium"
+  },
+  {
+    "id": "138a25f674a7ad333dd7",
+    "time": "2026-12-21T18:49:45.000Z",
+    "source": "wallstreetcn",
+    "title": "SpaceX网站显示，截至12月17日，SpaceX已向美国",
+    "content": "SpaceX网站显示，截至12月17日，SpaceX已向美国儿童名下的920万个特朗普账户各分配一股A类股票。",
+    "url": "https://wallstreetcn.com/livenews/3218649",
+    "importance": "medium"
+  },
+  {
+    "id": "bf6cd46f7879200bd219",
+    "time": "2026-12-21T18:49:39.000Z",
+    "source": "wallstreetcn",
+    "title": "希腊总理：我们是欧盟与印度之间的桥梁，我很高兴看到印度对投资",
+    "content": "希腊总理：我们是欧盟与印度之间的桥梁，我很高兴看到印度对投资希腊的兴趣日益浓厚。",
+    "url": "https://wallstreetcn.com/livenews/3218648",
+    "importance": "medium"
+  },
+  {
+    "id": "a7ac18398f8afa69ba24",
+    "time": "2026-12-21T18:49:33.000Z",
+    "source": "cls",
+    "title": "英伟达CEO黄仁勋：能够重返公司是一种荣幸 将全力以赴",
+    "content": "【英伟达CEO黄仁勋：能够重返公司是一种荣幸 将全力以赴】财联社12月22日电，英伟达CEO黄仁勋在周一的备忘录中表示：“我让你们失望了。我对自己的个人过失以及由此给你们带来的痛苦深感遗憾。”黄仁勋还表示，能够重返公司是一种荣幸，将不懈努力重新获取信任，全力以赴让公司更加强大。",
+    "url": "https://www.cls.cn/detail/2568294",
+    "importance": "medium"
+  },
+  {
+    "id": "7be5ffce42c5aef83879",
+    "time": "2026-12-21T18:49:33.000Z",
+    "source": "eastmoney",
+    "title": "英伟达CEO黄仁勋在周一的备忘录中表示：“我让你们失望了我对自己的个人过失以及由此给你们带来的痛苦深感遗憾”",
+    "content": "英伟达CEO黄仁勋在周一的备忘录中表示：“我让你们失望了。我对自己的个人过失以及由此给你们带来的痛苦深感遗憾。”",
+    "url": "https://finance.eastmoney.com/a/202612223960596469.html",
+    "importance": "medium"
+  },
+  {
+    "id": "29c68cb1b584c00a465b",
+    "time": "2026-12-21T18:48:38.000Z",
+    "source": "cls",
+    "title": "‌SpaceX股票现已交到920万美国儿童手中‌",
+    "content": "【‌SpaceX股票现已交到920万美国儿童手中‌】财联社12月22日电，SpaceX发布消息称，在我们“向每一位符合条件的美国儿童捐赠一股SpaceX股票”承诺下的首次分配中，SpaceX现已将一股A类普通股存入截至2026年12月17日所有已认领的“特朗普账户”，共为‌920万个账户‌提供资金。SpaceXCEO埃隆·马斯克也做出了同样的捐赠，个人向上述每个账户额外捐出一股SpaceX股票。如今，数百万美国儿童已拥有这家正在构建太空探索、互联互通与超级智能未来的公司的一部分。自我们首次宣布捐赠意向以来，又有数百万家庭为子女认领了“特朗普账户”。随着更多账户被认领，SpaceX将追加捐赠。所有在‌2026年12月31日‌及之前出生的儿童均有资格获得两股SpaceX股票，家庭可在‌2028年12月‌前为子女认领账户。",
+    "url": "https://www.cls.cn/detail/2568293",
+    "importance": "medium"
+  },
+  {
+    "id": "962236aa4d6f62d5a32d",
+    "time": "2026-12-21T18:48:36.000Z",
+    "source": "eastmoney",
+    "title": "SpaceX股票现已交到920万美国儿童手中",
+    "content": "SpaceX股票现已交到920万美国儿童手中SpaceX发布消息称，在我们“向每一位符合条件的美国儿童捐赠一股SpaceX股票”承诺下的首次分配中，SpaceX现已将一股A类普通股存入截至2026年12月17日所有已认领的“特朗普账户”，共为920万个账户提供资金。SpaceXCEO埃隆·马斯克也做出了同样的捐赠，个人向上述每个账户额外捐出一股SpaceX股票。如今，数百万美国儿童已拥有这家正在构建太空探索、互联互通与超级智能未来的公司的一部分。自我们首次宣布捐赠意向以来，又有数百万家庭为子女认领了“特朗普账户”。随着更多账户被认领，SpaceX将追加捐赠。所有在2026年12月31日及之前出生的儿童均有资格获得两股SpaceX股票，家庭可在2028年12月前为子女认领账户。",
+    "url": "https://finance.eastmoney.com/a/202612223960596590.html",
+    "importance": "medium"
+  },
+  {
+    "id": "9decbc55ab9bd66e5bb0",
+    "time": "2026-12-21T18:44:11.000Z",
+    "source": "wallstreetcn",
+    "title": "伊朗陆军表示，已使用一体化防空网络在霍尔木兹海峡以东击落一架",
+    "content": "伊朗陆军表示，已使用一体化防空网络在霍尔木兹海峡以东击落一架美国MQ-1无人机。",
+    "url": "https://wallstreetcn.com/livenews/3218647",
+    "importance": "medium"
+  },
+  {
+    "id": "19e0c1f78c8689deae81",
+    "time": "2026-12-21T18:37:38.000Z",
+    "source": "eastmoney",
+    "title": "上期所原油期货夜盘收跌1.15% 报577.9元/桶",
+    "content": "上期所原油期货夜盘收跌1.15%，报577.9元/桶。沪金主力合约收跌0.82%，报784元/克，沪银主力合约收跌1.93%，报10041元/千克。",
+    "url": "https://finance.eastmoney.com/a/202612223960594576.html",
+    "importance": "medium"
+  },
+  {
+    "id": "75cd6f1d9a9c5422b031",
+    "time": "2026-12-21T18:36:28.000Z",
+    "source": "cls",
+    "title": "英伟达CEO黄仁勋在年终信中告诉员工英伟达将加大技术保护力度",
+    "content": "【英伟达CEO黄仁勋在年终信中告诉员工英伟达将加大技术保护力度】财联社12月22日电，英伟达CEO黄仁勋在年终信中告诉员工英伟达将加大技术保护力度，包括引入新的董事会监督，并任用新的合规、安全等领域负责人。对于2027年，黄仁勋提到DSX POD和Kyber Galaxy两个项目，称它们将带领英伟达从地球上的AI工厂走向太空计算。",
+    "url": "https://www.cls.cn/detail/2568291",
+    "importance": "medium"
+  },
+  {
+    "id": "e0c1d84bf2ca1968bb1f",
+    "time": "2026-12-21T18:36:28.000Z",
+    "source": "eastmoney",
+    "title": "英伟达CEO黄仁勋告诉员工英伟达将加大技术保护力度",
+    "content": "英伟达CEO黄仁勋告诉员工英伟达将加大技术保护力度。",
+    "url": "https://finance.eastmoney.com/a/202612223960595818.html",
+    "importance": "medium"
+  },
+  {
+    "id": "8a8d357d4a040f80d147",
+    "time": "2026-12-21T18:30:27.000Z",
+    "source": "cls",
+    "title": "财联社12月22日电，上期所原油期货夜盘收跌1.15%，报5",
+    "content": "财联社12月22日电，上期所原油期货夜盘收跌1.15%，报577.9元/桶。沪金主力合约收跌0.82%，报784元/克，沪银主力合约收跌1.93%，报10041元/千克。",
+    "url": "https://www.cls.cn/detail/2568290",
+    "importance": "medium"
+  },
+  {
+    "id": "2cded49687cbeb43ffdd",
+    "time": "2026-12-21T18:29:14.000Z",
+    "source": "eastmoney",
+    "title": "触及面值退市红线 低价股掀起年末“自救潮”",
+    "content": "触及面值退市红线 低价股掀起年末“自救潮”12月21日晚间，又一批“一元股”启动自救；而此前已推出增持、回购方案的部分公司，盘面已出现积极反应。",
+    "url": "https://finance.eastmoney.com/a/202612223960592935.html",
+    "importance": "medium"
+  },
+  {
+    "id": "4866b34c8f6523772554",
+    "time": "2026-12-21T18:22:08.000Z",
+    "source": "eastmoney",
+    "title": "多家国际组织上调2026年中国经济增速预期",
+    "content": "多家国际组织上调2026年中国经济增速预期全球经济不确定性交织之际，多家国际组织上调2026年中国经济增速预期。世界银行12月21日在北京以“弥合差距，提振需求”为题发布最新一期中国经济简报。报告显示，在高科技投资和出口拉动下，三季度中国经济增速有所回升，今年增速预期与7月发布的上期简报相比，上调了0.1个百分点。经济合作与发展组织（经合组织）则在最新一期经济展望中，将2026年中国经济增速预期上调0.1个百分点。",
+    "url": "https://finance.eastmoney.com/a/202612223960596190.html",
+    "importance": "medium"
+  },
+  {
+    "id": "5ad535349a3137c4a384",
+    "time": "2026-12-21T18:22:05.000Z",
+    "source": "eastmoney",
+    "title": "今年已有逾110家公司筹划控制权变更事项 产业资本重写A股公司易主逻辑",
+    "content": "今年已有逾110家公司筹划控制权变更事项 产业资本重写A股公司易主逻辑12月，又有保龄宝等上市公司披露控制权变更公告。与往年公告中“高杠杆”“借壳预期”的字眼不同，“60个月不转让”成为醒目的表述——接盘方承诺，五年之内所取得的股份一股不动。此前的A股市场，这样的“超长锁定期”几乎难以见到。彼时，控制权转让的剧本里，“壳资源”足以撑起一场资本盛宴。",
+    "url": "https://finance.eastmoney.com/a/202612223960594860.html",
+    "importance": "medium"
+  },
+  {
+    "id": "8405c780c30d5a3f0a1e",
+    "time": "2026-12-21T18:21:56.000Z",
+    "source": "eastmoney",
+    "title": "如何看待LPR连续19个月“按兵不动”",
+    "content": "如何看待LPR连续19个月“按兵不动”12月21日，中国人民银行授权全国银行间同业拆借中心公布贷款市场报价利率（LPR），1年期LPR为3.0%，5年期以上LPR为3.5%，均与上月持平。至此，LPR已连续19个月保持不变。",
+    "url": "https://finance.eastmoney.com/a/202612223960595425.html",
+    "importance": "medium"
+  },
+  {
+    "id": "c6be87fc462685a18570",
+    "time": "2026-12-21T18:21:11.000Z",
+    "source": "eastmoney",
+    "title": "近40家机构入局 融资逾20亿元 中昊芯英被指或涉合同诈骗",
+    "content": "近40家机构入局 融资逾20亿元 中昊芯英被指或涉合同诈骗12月18日，中国证监会通报，严肃查处中昊芯英、天普股份及相关主体重大违法案件。一位接近公司的法律界人士向上海证券报记者表示，中昊芯英涉嫌编造虚假业绩骗取机构投资，涉及金额巨大，可能构成合同诈骗罪；部分投资人甚至存在配合造假的嫌疑。",
+    "url": "https://finance.eastmoney.com/a/202612223960596368.html",
+    "importance": "medium"
+  },
+  {
+    "id": "6f5634ae3dfd099a4218",
+    "time": "2026-12-21T18:17:26.000Z",
+    "source": "cls",
+    "title": "财联社12月22日电，美联储周一隔夜逆回购协议（RRP）使用",
+    "content": "财联社12月22日电，美联储周一隔夜逆回购协议（RRP）使用规模为2.96亿美元。",
+    "url": "https://www.cls.cn/detail/2568289",
+    "importance": "medium"
+  },
+  {
+    "id": "26236e7e6417823f8fa7",
+    "time": "2026-12-21T18:17:26.000Z",
+    "source": "eastmoney",
+    "title": "美联储周一隔夜逆回购协议（RRP）使用规模为2.96亿美元",
+    "content": "美联储周一隔夜逆回购协议（RRP）使用规模为2.96亿美元。",
+    "url": "https://finance.eastmoney.com/a/202612223960594437.html",
+    "importance": "medium"
+  },
+  {
+    "id": "92da765e00dc0b525a93",
+    "time": "2026-12-21T18:15:30.000Z",
+    "source": "eastmoney",
+    "title": "荷兰沿海海平面上升速度加快 超过预期",
+    "content": "荷兰沿海海平面上升速度加快 超过预期当地时间21日，总台记者获悉，荷兰三角洲研究院（Deltares）最新发布的海平面监测报告显示，自1993年以来，荷兰沿海海平面平均每年上升3.2毫米，高于2022年报告估算的2.9毫米，海平面上升速度进一步加快。",
+    "url": "https://finance.eastmoney.com/a/202612223960594341.html",
+    "importance": "medium"
+  },
+  {
+    "id": "09a273471d7e85d6328f",
+    "time": "2026-12-21T18:08:22.000Z",
+    "source": "cls",
+    "title": "财联社12月22日电，迪士尼表示，《复仇者联盟》周末全球票房",
+    "content": "财联社12月22日电，迪士尼表示，《复仇者联盟》周末全球票房总计为9.772亿美元。",
+    "url": "https://www.cls.cn/detail/2568288",
+    "importance": "medium"
+  },
+  {
+    "id": "fee930cc71eeac4b93c9",
+    "time": "2026-12-21T18:08:22.000Z",
+    "source": "eastmoney",
+    "title": "迪士尼表示：《复仇者联盟》周末全球票房总计为9.772亿美元",
+    "content": "迪士尼表示，《复仇者联盟》周末全球票房总计为9.772亿美元。",
+    "url": "https://finance.eastmoney.com/a/202612223960594240.html",
+    "importance": "medium"
+  },
+  {
+    "id": "37e4d4d99b1d491fe6a1",
+    "time": "2026-12-21T18:07:16.000Z",
+    "source": "cls",
+    "title": "美据报在伊拉克袭击伊朗目标",
+    "content": "【美据报在伊拉克袭击伊朗目标】财联社12月22日电，美国“阿克西奥斯新闻网（Axios）”记者巴拉克·拉维德援引美国官员消息在社交媒体发文称，美国在伊拉克发动了针对伊朗相关人员的袭击。 （CCTV国际时讯）",
+    "url": "https://www.cls.cn/detail/2568287",
+    "importance": "high"
+  },
+  {
+    "id": "5f303e07f754e90c9087",
+    "time": "2026-12-21T18:07:16.000Z",
+    "source": "eastmoney",
+    "title": "美据报在伊拉克袭击伊朗目标",
+    "content": "美据报在伊拉克袭击伊朗目标美国“阿克西奥斯新闻网（Axios）”记者巴拉克·拉维德援引美国官员消息在社交媒体发文称，美国在伊拉克发动了针对伊朗相关人员的袭击。",
+    "url": "https://finance.eastmoney.com/a/202612223960594172.html",
+    "importance": "medium"
+  },
+  {
+    "id": "3c457a32691f85cbafbe",
+    "time": "2026-12-21T18:02:10.000Z",
+    "source": "cls",
+    "title": "Anthropic发布Claude宪法的更新版本",
+    "content": "【Anthropic发布Claude宪法的更新版本】财联社12月22日电，Anthropic发布Claude宪法的更新版本，指出Claude正变得能力更强、自主性更高，包括在无法预见的情形下，以及人类未必总会核查的任务上。Claude宪法是Anthropic为AI助手Claude制定的核心行为准则与伦理框架。新版本（v2）在内容和方法上与2026年1月发布的版本（v1）大体相似，这些更新并不意味着Claude的日常行为会有显著变化。相反，大部分修改旨在完善和澄清这份文件，更明确地处理某些特定领域（例如Claude应如何与其他AI智能体协作），并随着Claude能力的增长，让宪法更加连贯、稳健。‌",
+    "url": "https://www.cls.cn/detail/2568286",
+    "importance": "medium"
+  },
+  {
+    "id": "e0a2c2073d6737645220",
+    "time": "2026-12-21T18:02:10.000Z",
+    "source": "eastmoney",
+    "title": "Anthropic称：Claude正变得更强、更自主 Claude的自主性包括尚无法预见的情形",
+    "content": "Anthropic称，Claude正变得更强、更自主，Claude的自主性包括尚无法预见的情形。",
+    "url": "https://finance.eastmoney.com/a/202612223960594094.html",
+    "importance": "medium"
+  },
+  {
+    "id": "0c1010fb2866b2288cf6",
+    "time": "2026-12-21T17:53:29.000Z",
+    "source": "eastmoney",
+    "title": "伊朗称在霍尔木兹海峡西部击落一架美军无人机",
+    "content": "伊朗称在霍尔木兹海峡西部击落一架美军无人机据塔斯尼姆通讯社等伊朗媒体21日报道，伊朗军方公共关系部门当天发表声明说，伊防空部队在霍尔木兹海峡西部击落一架美军MQM-170型无人机。",
+    "url": "https://finance.eastmoney.com/a/202612223960593043.html",
+    "importance": "medium"
+  },
+  {
+    "id": "6f84fe0d9ed34fad500d",
+    "time": "2026-12-21T17:53:26.000Z",
+    "source": "cls",
+    "title": "LME金属收盘涨跌不一",
+    "content": "【LME金属收盘涨跌不一】财联社12月22日电，LME金属收盘涨跌不一，LME期铜收涨46美元，报12002美元/吨。LME期铝收跌34美元，报2696美元/吨。LME期锌收跌21美元，报3534美元/吨。LME期铅收涨7美元，报1877美元/吨。LME期镍收跌15美元，报14996美元/吨。LME期锡收涨808美元，报41820美元/吨。",
+    "url": "https://www.cls.cn/detail/2568285",
+    "importance": "medium"
+  },
+  {
+    "id": "88260a11383bfa98cc63",
+    "time": "2026-12-21T17:53:26.000Z",
+    "source": "eastmoney",
+    "title": "LME金属收盘涨跌不一",
+    "content": "LME金属收盘涨跌不一LME金属收盘涨跌不一，LME期铜收涨46美元，报12002美元/吨。LME期铝收跌34美元，报2696美元/吨。LME期锌收跌21美元，报3534美元/吨。LME期铅收涨7美元，报1877美元/吨。LME期镍收跌15美元，报14996美元/吨。LME期锡收涨808美元，报41820美元/吨。",
+    "url": "https://finance.eastmoney.com/a/202612223960593179.html",
+    "importance": "medium"
+  },
+  {
+    "id": "b29a67ffea20f9967d36",
+    "time": "2026-12-21T17:38:53.000Z",
+    "source": "cls",
+    "title": "伊朗称在霍尔木兹海峡西部击落一架美军无人机",
+    "content": "【伊朗称在霍尔木兹海峡西部击落一架美军无人机】财联社12月22日电，据塔斯尼姆通讯社等伊朗媒体21日报道，伊朗军方公共关系部门当天发表声明说，伊防空部队在霍尔木兹海峡西部击落一架美军MQM-170型无人机。声明说，伊朗防空系统击中并摧毁这架无人机。",
+    "url": "https://www.cls.cn/detail/2568284",
+    "importance": "medium"
+  },
+  {
+    "id": "2f5919e8f44812f4874a",
+    "time": "2026-12-21T17:36:55.000Z",
+    "source": "cls",
+    "title": "以色列新总理将与特朗普核心谈伊朗",
+    "content": "【以色列新总理将与特朗普核心谈伊朗】财联社12月22日电，以色列新任总理埃森科特12月21日公开表示，在他即将开始的访美行程中，他与美国总统特朗普会谈的核心议题将是伊朗，以及“阻止伊朗发展核能力的紧迫性”。埃森科特称，阻止伊朗拥有核武器是他多年来坚持的立场，这一点没有改变。 （CCTV国际时讯）",
+    "url": "https://www.cls.cn/detail/2568283",
+    "importance": "medium"
+  },
+  {
+    "id": "331824914f911acd4e8c",
+    "time": "2026-12-21T17:36:55.000Z",
+    "source": "eastmoney",
+    "title": "以色列新总理将与特朗普核心谈伊朗",
+    "content": "以色列新总理将与特朗普核心谈伊朗以色列新任总理埃森科特12月21日公开表示，在他即将开始的访美行程中，他与美国总统特朗普会谈的核心议题将是伊朗，以及“阻止伊朗发展核能力的紧迫性”。埃森科特称，阻止伊朗拥有核武器是他多年来坚持的立场，这一点没有改变。",
+    "url": "https://finance.eastmoney.com/a/202612223960591257.html",
+    "importance": "medium"
+  },
+  {
+    "id": "cf461939a0fbd831bad1",
+    "time": "2026-12-21T17:25:20.000Z",
+    "source": "eastmoney",
+    "title": "六连涨后盘中一度跌近12% Anthropic估值与解禁压力受关注",
+    "content": "六连涨后盘中一度跌近12% Anthropic估值与解禁压力受关注六连涨后股价刚创新高，AI大模型开发商Anthropic却在纳入纳斯达克100指数首日遭遇抛售，盘中跌超10%。指数买盘退潮后，高估值与2027年初的密集解禁，将考验投资者信心。",
+    "url": "https://finance.eastmoney.com/a/202612223960589026.html",
+    "importance": "medium"
+  },
+  {
+    "id": "bd8a35a6f297794a34fb",
+    "time": "2026-12-21T17:24:30.000Z",
+    "source": "cls",
+    "title": "财联社12月22日电，智利国家铜业公司已限制并停止了安第纳选",
+    "content": "财联社12月22日电，智利国家铜业公司已限制并停止了安第纳选矿厂的运营。",
+    "url": "https://www.cls.cn/detail/2568282",
+    "importance": "medium"
+  },
+  {
+    "id": "ff0306fc496d949c35bf",
+    "time": "2026-12-21T17:24:30.000Z",
+    "source": "eastmoney",
+    "title": "智利国家铜业公司已限制并停止了安第纳选矿厂的运营",
+    "content": "智利国家铜业公司已限制并停止了安第纳选矿厂的运营。",
+    "url": "https://finance.eastmoney.com/a/202612223960589195.html",
+    "importance": "medium"
+  },
+  {
+    "id": "e56daa6d08aa0ca818e7",
+    "time": "2026-12-21T17:15:13.000Z",
+    "source": "cls",
+    "title": "财联社12月22日电，意大利竞争监管机构就数字订阅问题对谷歌",
+    "content": "财联社12月22日电，意大利竞争监管机构就数字订阅问题对谷歌(GOOG.O)和微软(MSFT.O)展开调查。",
+    "url": "https://www.cls.cn/detail/2568281",
+    "importance": "medium"
+  },
+  {
+    "id": "2e7fff732cb6445a53d0",
+    "time": "2026-12-21T17:15:13.000Z",
+    "source": "eastmoney",
+    "title": "意大利竞争监管机构就数字订阅问题对谷歌(GOOG.O)和微软(MSFT.O)展开调查",
+    "content": "意大利竞争监管机构就数字订阅问题对谷歌(GOOG.O)和微软(MSFT.O)展开调查。",
+    "url": "https://finance.eastmoney.com/a/202612223960588028.html",
+    "importance": "medium"
+  },
+  {
+    "id": "089656793160e6b47e17",
+    "time": "2026-12-21T17:02:39.000Z",
+    "source": "eastmoney",
+    "title": "伊朗国家安全与外交政策委员会：尚未介入德黑兰省汽车爆炸事件",
+    "content": "伊朗国家安全与外交政策委员会：尚未介入德黑兰省汽车爆炸事件伊朗议会国家安全与外交政策委员会发言人卡什卡维21日表示，该委员会目前尚未介入20日发生在德黑兰省的汽车爆炸事件。该委员会尚未召开任何会议，也未就此事采取任何行动，相关情况正在评估中。",
+    "url": "https://finance.eastmoney.com/a/202612223960587412.html",
+    "importance": "medium"
+  },
+  {
+    "id": "a448cc7f21a7eb242bba",
+    "time": "2026-12-21T17:02:34.000Z",
+    "source": "cls",
+    "title": "伊朗国家安全与外交政策委员会：尚未介入德黑兰省汽车爆炸事件",
+    "content": "【伊朗国家安全与外交政策委员会：尚未介入德黑兰省汽车爆炸事件】财联社12月22日电，伊朗议会国家安全与外交政策委员会发言人卡什卡维21日表示，该委员会目前尚未介入20日发生在德黑兰省的汽车爆炸事件。该委员会尚未召开任何会议，也未就此事采取任何行动，相关情况正在评估中。据伊朗方面20日消息，当天在德黑兰省的萨法达什特地区，一辆汽车发生爆炸并起火，随后火势蔓延至停放在附近的另一辆汽车。事件造成两人死亡。有伊朗方面消息称，初步调查显示，该事件为一起疑似“定点暗杀”行动。 （央视新闻）",
+    "url": "https://www.cls.cn/detail/2568279",
+    "importance": "medium"
+  },
+  {
+    "id": "f808f4b50c7651a51b41",
+    "time": "2026-12-21T17:01:03.000Z",
+    "source": "cls",
+    "title": "财联社12月22日电，波音称，通用电气正着手重新设计GE9X",
+    "content": "财联社12月22日电，波音称，通用电气正着手重新设计GE9X发动机，此前测试未通过，解决发动机问题是777-9交付路径的关键。",
+    "url": "https://www.cls.cn/detail/2568278",
+    "importance": "medium"
+  },
+  {
+    "id": "3cfe9797ad11d29d9c18",
+    "time": "2026-12-21T17:01:03.000Z",
+    "source": "eastmoney",
+    "title": "波音称：通用电气正着手重新设计GE9X发动机 此前测试未通过",
+    "content": "波音称，通用电气正着手重新设计GE9X发动机，此前测试未通过，解决发动机问题是777-9交付路径的关键。",
+    "url": "https://finance.eastmoney.com/a/202612223960587184.html",
+    "importance": "medium"
+  },
+  {
+    "id": "5917f9b1ddfa41e94fdf",
+    "time": "2026-12-21T16:58:20.000Z",
+    "source": "eastmoney",
+    "title": "亚马逊对第三方AI助手松口 允许Instinct帮用户选购商品",
+    "content": "亚马逊对第三方AI助手松口 允许Instinct帮用户选购商品周一（12月21日），亚马逊宣布与美国人工智能（AI）初创公司Instinct达成合作，允许后者旗下的AI个人助手帮助美国用户挑选亚马逊平台上的商品。Instinct由此成为首款获准接入亚马逊购物服务的第三方AI个人助手。过去数月，这家电商巨头一直将多家竞争对手的AI助手挡在门外。",
+    "url": "https://finance.eastmoney.com/a/202612223960586551.html",
+    "importance": "medium"
+  },
+  {
+    "id": "ab75149bfd79588e5064",
+    "time": "2026-12-21T16:52:57.000Z",
+    "source": "eastmoney",
+    "title": "伊拉克高速公路路段上一汽车起火致2死1伤",
+    "content": "伊拉克高速公路路段上一汽车起火致2死1伤当地时间21日，伊拉克济加尔省议会安全委员会主席阿基勒称，巴格达省通往巴士拉省高速公路路段一餐厅附近一辆汽车起火，事故已造成至少2人死亡，1人受伤，车上载有1名民兵组织领导人及2名伊朗人。",
+    "url": "https://finance.eastmoney.com/a/202612223960585366.html",
+    "importance": "medium"
+  },
+  {
+    "id": "67ed34612898351555da",
+    "time": "2026-12-21T16:48:48.000Z",
+    "source": "cls",
+    "title": "一辆载有伊朗人的汽车在伊拉克起火 致2死1伤",
+    "content": "【一辆载有伊朗人的汽车在伊拉克起火 致2死1伤】财联社12月22日电，伊拉克济加尔省议会安全委员会主席阿基勒当地时间21日称，巴格达省通往巴士拉省高速公路路段一餐厅附近一辆汽车起火，事故已造成至少2人死亡，1人受伤，车上载有1名民兵组织领导人及2名伊朗人。阿吉勒说，起火原因尚不明确，暂未确定是否由空袭引发。 （央视新闻）",
+    "url": "https://www.cls.cn/detail/2568275",
+    "importance": "medium"
+  },
+  {
+    "id": "0bc266207cec034f4adb",
+    "time": "2026-12-21T16:41:41.000Z",
+    "source": "eastmoney",
+    "title": "欧股主要指数收盘普涨",
+    "content": "欧股主要指数收盘普涨欧股主要指数收盘普涨，英国富时100指数涨0.64%，法国CAC40指数涨0.85%，德国DAX30指数涨1.26%，富时意大利MIB指数涨1.13%。",
+    "url": "https://finance.eastmoney.com/a/202612223960584979.html",
+    "importance": "medium"
+  },
+  {
+    "id": "9cb45c110d7369b6bb4f",
+    "time": "2026-12-21T16:41:18.000Z",
+    "source": "cls",
+    "title": "欧股主要指数收盘普涨",
+    "content": "【欧股主要指数收盘普涨】财联社12月22日电，欧股主要指数收盘普涨，英国富时100指数涨0.64%，法国CAC40指数涨0.85%，德国DAX30指数涨1.26%，富时意大利MIB指数涨1.13%。",
+    "url": "https://www.cls.cn/detail/2568274",
+    "importance": "medium"
+  },
+  {
+    "id": "e4bc5bb65d66ecfc12cb",
+    "time": "2026-12-21T16:35:06.000Z",
+    "source": "cls",
+    "title": "花旗策略师六个月来首次上调科技股评级 暂时对周期股持观望态度",
+    "content": "【花旗策略师六个月来首次上调科技股评级 暂时对周期股持观望态度】财联社12月22日电，花旗集团策略师Scott Chronert表示，他六个月来首次将科技股评级上调至超配，因半导体股估值受到压缩。Chronert在报告中写道：“AI主题在第四季度面临诸多不确定性”。他补充道：“虽然我们不指望风险会在某一时刻完全解除，但确实预计围绕这一主题的部分不确定性将在明年第一季度有所缓解”。鉴于美联储“仍处于鹰派模式”，他通过配置医疗保健股保留一定的防御性敞口。Chronert指出，随着AI投资逻辑受到严格审视，芯片股本季度“承受的压力最大”，而更广泛的股市回撤的主要特征是“基本面并未发生实质性变化，这意味着估值大幅收缩”。",
+    "url": "https://www.cls.cn/detail/2568273",
+    "importance": "medium"
+  },
+  {
+    "id": "cd0b8c25c331622bed9a",
+    "time": "2026-12-21T16:35:06.000Z",
+    "source": "eastmoney",
+    "title": "花旗策略师六个月来首次上调科技股评级 暂时对周期股持观望态度",
+    "content": "花旗策略师六个月来首次上调科技股评级 暂时对周期股持观望态度花旗集团策略师Scott Chronert表示，他六个月来首次将科技股评级上调至超配，因半导体股估值受到压缩。Chronert在报告中写道：“AI主题在第四季度面临诸多不确定性”。他补充道：“虽然我们不指望风险会在某一时刻完全解除，但确实预计围绕这一主题的部分不确定性将在明年第一季度有所缓解”。",
+    "url": "https://finance.eastmoney.com/a/202612223960584566.html",
+    "importance": "medium"
+  },
+  {
+    "id": "31618b825b6c75f52945",
+    "time": "2026-12-21T16:29:21.000Z",
+    "source": "eastmoney",
+    "title": "埃及签署四项涉及挪威SCATEC公司的谅解备忘录 将共同开发海水淡化项目",
+    "content": "埃及签署四项涉及挪威SCATEC公司的谅解备忘录，将共同开发海水淡化项目，预计投资额达20亿美元。",
+    "url": "https://finance.eastmoney.com/a/202612223960582527.html",
+    "importance": "medium"
+  },
+  {
+    "id": "b000d2082d5efe3a87e5",
+    "time": "2026-12-21T16:28:55.000Z",
+    "source": "cls",
+    "title": "财联社12月22日电，埃及签署四项涉及挪威SCATEC公司的",
+    "content": "财联社12月22日电，埃及签署四项涉及挪威SCATEC公司的谅解备忘录，将共同开发海水淡化项目，预计投资额达20亿美元。",
+    "url": "https://www.cls.cn/detail/2568272",
+    "importance": "medium"
+  },
+  {
+    "id": "615df62dc943e53f2232",
+    "time": "2026-12-21T16:28:27.000Z",
+    "source": "eastmoney",
+    "title": "韩国2008年来首次启动稳市基金 规模10.76万亿韩元",
+    "content": "韩国2008年来首次启动稳市基金 规模10.76万亿韩元今年以来，受人工智能（AI）热潮影响，韩国综合指数（KOSPI指数）自年初起一路飙升逾116%，并于6月22日触及9385.59点的历史新高。然而，随后市场风向突变，KOSPI指数自高点累计回撤已超过40%，回落至5000点关口附近徘徊。在此背景下，韩国政府18年来首次将证券市场稳定基金由预案推入实际运作，并同步讨论扩大规模，还就今年5月推出的单一股票杠杆ETF启动退市方案研究。",
+    "url": "https://finance.eastmoney.com/a/202612213960539037.html",
+    "importance": "medium"
+  },
+  {
+    "id": "24117a0d1259b16f3da8",
+    "time": "2026-12-21T16:14:31.000Z",
+    "source": "cls",
+    "title": "以色列新总理访美寻求恢复沟通",
+    "content": "【以色列新总理访美寻求恢复沟通】财联社12月22日电，以色列新任总理埃森科特将于当地时间12月22日访问美国，与美国总统特朗普举行会晤。从目前披露的议程来看，调整美以关系、恢复两国常态沟通，以及磋商伊朗和加沙问题将是他此行的重点。 （CCTV国际时讯）",
+    "url": "https://www.cls.cn/detail/2568271",
+    "importance": "medium"
+  },
+  {
+    "id": "bcb40e2ebcb44efeb769",
+    "time": "2026-12-21T16:11:47.000Z",
+    "source": "cls",
+    "title": "欧盟委员会无条件批准丰田与戴姆勒卡车、沃尔沃共同收购燃料电池合资企业Cellcentric",
+    "content": "【欧盟委员会无条件批准丰田与戴姆勒卡车、沃尔沃共同收购燃料电池合资企业Cellcentric】财联社12月22日电，欧盟委员会已依据《欧盟并购条例》无条件批准丰田汽车公司（“丰田”）与现有股东戴姆勒卡车和沃尔沃共同取得cellcentric联合控制权的拟议交易。委员会认定，该交易不会在欧洲经济区（EEA）引发竞争担忧。‌cellcentric和丰田均从事重型应用氢燃料电池系统（“FCS”）的生产，该产品仍处于开发阶段，迄今在 EEA 的销售仅限于原型产品。氢燃料电池系统要在欧洲市场实现规模化生产，还需大量投资。因此，这项已申报的并购正处于一个在 EEA 尚未获得商业吸引力的行业中创新竞争、可持续性与规模化的交汇点。一旦实现商业化，这些产品可能成为车辆内燃机和电池的替代技术。",
+    "url": "https://www.cls.cn/detail/2568270",
+    "importance": "medium"
+  },
+  {
+    "id": "fd215ad80d3ec1ecdce5",
+    "time": "2026-12-21T16:06:23.000Z",
+    "source": "cls",
+    "title": "财联社12月21日电，美国联邦通信委员会宣布与美国电话电报公",
+    "content": "财联社12月21日电，美国联邦通信委员会宣布与美国电话电报公司就数据泄露违规行为达成同意令，美国电话电报公司已同意至少投资7500万美元用于新的网络安全和数据安全增强措施，并向美国财政部自愿缴纳1500万美元。",
+    "url": "https://www.cls.cn/detail/2568269",
+    "importance": "medium"
+  },
+  {
+    "id": "ed852de3727db33d222b",
+    "time": "2026-12-21T15:58:36.000Z",
+    "source": "cls",
+    "title": "俄对外情报局局长：英法正准备迈向对俄战争",
+    "content": "【俄对外情报局局长：英法正准备迈向对俄战争】财联社12月21日电，据俄罗斯方面21日消息，俄罗斯对外情报局局长纳雷什金说，该机构获得的信息印证了此前网传英法领导人通话记录相关内容。他认为，英法正准备迈向对俄战争。纳雷什金表示，俄对外情报局收到大量有关欧洲准备同俄罗斯发生全面冲突的信息。他认为，英法试图将“所有盟友”卷入对俄战争，“欧洲政客的轻率言行已将世界置于灾难边缘”。 （央视新闻）",
+    "url": "https://www.cls.cn/detail/2568258",
+    "importance": "medium"
+  },
+  {
+    "id": "6ecee3880624ff93b940",
+    "time": "2026-12-21T15:55:45.000Z",
+    "source": "cls",
+    "title": "财联社12月21日电，俄罗斯方面表示，俄军在黑海击中了两艘货",
+    "content": "财联社12月21日电，俄罗斯方面表示，俄军在黑海击中了两艘货船。",
+    "url": "https://www.cls.cn/detail/2568257",
+    "importance": "medium"
+  },
+  {
+    "id": "ea2a90806010c874bceb",
+    "time": "2026-12-21T15:48:47.000Z",
+    "source": "cls",
+    "title": "黎法官就贝鲁特港口爆炸案对前总理等人签发逮捕令",
+    "content": "【黎法官就贝鲁特港口爆炸案对前总理等人签发逮捕令】财联社12月21日电，贝鲁特港口爆炸案司法调查法官塔里克·比塔尔对黎巴嫩前总理哈桑·迪亚卜以及包括黎巴嫩军队前总司令让·卡瓦吉在内的10名前军方和安全部门官员发出逮捕令。",
+    "url": "https://www.cls.cn/detail/2568247",
+    "importance": "medium"
+  },
+  {
+    "id": "3a83a59f8d8b8d05b4ee",
+    "time": "2026-12-21T15:45:15.000Z",
+    "source": "cls",
+    "title": "财联社12月21日电，索尼公司据悉已撤回收购相机镜头制造商腾",
+    "content": "财联社12月21日电，索尼公司据悉已撤回收购相机镜头制造商腾龙（Tamron）的提议。",
+    "url": "https://www.cls.cn/detail/2568245",
+    "importance": "medium"
+  },
+  {
+    "id": "3f42e726a335d652f274",
+    "time": "2026-12-21T15:43:44.000Z",
+    "source": "cls",
+    "title": "财联社12月21日电，美国战略石油储备（SPR）原油库存上周",
+    "content": "财联社12月21日电，美国战略石油储备（SPR）原油库存上周降至2.594亿桶，为有记录以来最低水平。",
+    "url": "https://www.cls.cn/detail/2568244",
+    "importance": "medium"
+  },
+  {
+    "id": "6524ef667a359bee6052",
+    "time": "2026-12-21T15:39:47.000Z",
+    "source": "cls",
+    "title": "德国Uniper完成向Hy24出售OPAL天然气管道20%股权",
+    "content": "【德国Uniper完成向Hy24出售OPAL天然气管道20%股权】财联社12月21日电，德国能源企业Uniper宣布，已完成向氢能领域投资机构Hy24出售其持有的OPAL天然气管道20%股权。Hy24通过旗下清洁氢能基础设施基金（Clean Hydrogen Infrastructure Fund）完成此次收购。此次交易涉及Lubmin-Brandov Assets GmbH & Co. KG的全部股权，该公司持有OPAL管道20%的共同所有权，其余80%由GASCADE Gastransport GmbH持有。",
+    "url": "https://www.cls.cn/detail/2568243",
+    "importance": "medium"
+  },
+  {
+    "id": "da1931fe836946c4a96b",
+    "time": "2026-12-21T15:39:35.000Z",
+    "source": "cls",
+    "title": "瑞银：大宗商品和黄金是具有吸引力的投资组合分散配置资产",
+    "content": "【瑞银：大宗商品和黄金是具有吸引力的投资组合分散配置资产】财联社12月21日电，瑞银在最新报告中将广泛大宗商品和黄金列为具有吸引力的分散配置资产。报告指出，供应约束以及电力和工业金属需求增长有望为2027年大宗商品市场提供支撑。尽管美元走强和收益率处于较高水平可能在短期内压制金价，但央行需求、地缘政治不确定性以及美国实际利率最终回落，有望在中长期支撑金价。",
+    "url": "https://www.cls.cn/detail/2568242",
+    "importance": "medium"
+  },
+  {
+    "id": "724328597d916db37241",
+    "time": "Mon, 21 Dec 2026 23:11:29 +0800",
+    "source": "cctv",
+    "title": "错峰“雪假”催热多元周边消费 “冷冰雪”热力四射“滑”出红火大市场",
+    "content": "央视网消息：近期，我国北方多地的中小学生先后放了雪假。雪假和寒假不同，它是部分地区嵌在教学安排里的地方性假期，多数为3个工作日与周末连休形成5天假期。雪假让学生们在课业中得到暂时放松，也打开了一扇消费窗口。",
+    "url": "https://www.chinanews.com.cn/cj/2026/12-21/10752650.shtml"
+  },
+  {
+    "id": "ede7432289d21dc2a205",
+    "time": "Mon, 21 Dec 2026 23:08:08 +0800",
+    "source": "cctv",
+    "title": "尺素金声｜GDP占比不到7%，却事关中国式现代化全局",
+    "content": "“要坚持把‘三农’工作置于中国式现代化全局谋划推进”，日前召开的“十五五”时期首次中央农村工作会议，一如既往传递出重农强农的明确信号。",
+    "url": "https://www.chinanews.com.cn/cj/2026/12-21/10752649.shtml"
+  },
+  {
+    "id": "0bb9a5c9f253724457d5",
+    "time": "Mon, 21 Dec 2026 22:43:21 +0800",
+    "source": "cctv",
+    "title": "中新网评：濒死病猪非法屠宰销售，追责之后更须补漏",
+    "content": "中新网北京12月21日电(钟兴真)媒体暗访曝光哈尔滨市濒死病猪非法屠宰销售事件后，12月19日，国务院食安办、公安部、农业农村部、市场监管总局约谈哈尔滨市人民政府主要负责人。",
+    "url": "https://www.chinanews.com.cn/cj/2026/12-21/10752642.shtml"
+  },
+  {
+    "id": "26902fc9237960b6b4a5",
+    "time": "Mon, 21 Dec 2026 22:36:10 +0800",
+    "source": "cctv",
+    "title": "国产光子CT批量启程 沈阳高端医疗装备产业迈入规模交付新阶段",
+    "content": "中新网沈阳12月21日电 (记者 赵桂华)12月20日，三台 NeuViz P10宽体光子计数CT从沈阳市浑南区的总部研发生产基地同日启程，发往东北、西北、华东地区的医疗机构。",
+    "url": "https://www.chinanews.com.cn/cj/2026/12-21/10752575.shtml"
+  },
+  {
+    "id": "21ef806992cd755bfe85",
+    "time": "Mon, 21 Dec 2026 22:33:44 +0800",
+    "source": "cctv",
+    "title": "山西太原打造“4+4+3”产业支撑格局 因地制宜发展新质生产力",
+    "content": "中新网太原12月21日电 (记者 杨静)记者21日从中共山西省委宣传部、山西省人民政府新闻办公室举行的“开局起步‘十五五’”系列主题新闻发布会上获悉，作为省会城市和山西中部城市群核心，太原“十五五”时期将立足资源禀赋、尊重产业规律，打造“4+4+3”产业支撑格局，推动产业在扎实根基上“长”出来，加快构建特色鲜明、竞争力强的现代化产业体系。",
+    "url": "https://www.chinanews.com.cn/cj/2026/12-21/10752564.shtml"
+  },
+  {
+    "id": "434665dee5ec4021179a",
+    "time": "Mon, 21 Dec 2026 22:33:14 +0800",
+    "source": "cctv",
+    "title": "“深水油气水下生产系统研发及工业化应用”获海南省科技进步特等奖",
+    "content": "中新网海口12月21日电 (记者 王晓斌)12月21日，海南省科学技术奖励大会在海口举行。中海石油(中国)有限公司海南分公司(下称“中国海油海南公司”)参与的“深水油气水下生产系统研发及工业化应用”项目获2025年度海南省科学技术进步奖特等奖。该项目在南海成功应用，打破了国外长期垄断。",
+    "url": "https://www.chinanews.com.cn/cj/2026/12-21/10752566.shtml"
+  },
+  {
+    "id": "7609af8c19c12dded090",
+    "time": "Mon, 21 Dec 2026 22:24:50 +0800",
+    "source": "cctv",
+    "title": "护好“草原牌” 内蒙古“十五五”市场监管规划亮出硬指标",
+    "content": "中新网呼和浩特12月21日电 题：护好“草原牌” 内蒙古“十五五”市场监管规划亮出硬指标",
+    "url": "https://www.chinanews.com.cn/cj/2026/12-21/10752553.shtml"
+  },
+  {
+    "id": "06d9ec9c60bf6252ad2b",
+    "time": "Mon, 21 Dec 2026 22:24:02 +0800",
+    "source": "cctv",
+    "title": "浙江经济新刻度一线扫描：向制造深处要创新动能",
+    "content": "中新网杭州12月21日电(奚金燕 蓝伊旎)21日，浙江省先进制造业大会在杭州召开。会上透露，今年浙江预计制造业增加值突破3万亿元，“415X”先进制造业集群挑起大梁，今年预计营收突破10万亿元，贡献规上工业营收增量的九成。",
+    "url": "https://www.chinanews.com.cn/cj/2026/12-21/10752570.shtml"
+  },
+  {
+    "id": "67cc84a14eb7363f2f8d",
+    "time": "Mon, 21 Dec 2026 22:22:33 +0800",
+    "source": "cctv",
+    "title": "西藏自治区人民政府与怀柔实验室签约 加快氢氧产业发展",
+    "content": "中新网拉萨12月21日电 日前，西藏自治区人民政府与怀柔实验室在北京签署战略合作协议，西藏自治区党委副书记、自治区主席嘎玛泽登，怀柔实验室主任、中国工程院院士汤广福共同见证签约。西藏自治区氢氧工作专班办公室主任李宏军、怀柔实验室党委副书记方力代表双方签约。",
+    "url": "https://www.chinanews.com.cn/cj/2026/12-21/10752551.shtml"
+  },
+  {
+    "id": "63b980793f410e1f59b2",
+    "time": "Mon, 21 Dec 2026 22:21:45 +0800",
+    "source": "cctv",
+    "title": "2026高校科技成果交易会在重庆开幕",
+    "content": "中新网重庆12月21日电 (记者 钟旖)2026高校科技成果交易会21日在重庆开幕。作为展示高校科技创新实力、推动科技创新与产业创新深度融合的重要平台，这是大会首次落地中国西部地区。",
+    "url": "https://www.chinanews.com.cn/cj/2026/12-21/10752576.shtml"
+  },
+  {
+    "id": "69307ce97a2649a4cb8e",
+    "time": "Mon, 21 Dec 2026 22:20:49 +0800",
+    "source": "cctv",
+    "title": "广东推动“粤字号”农产品走进京津冀大市场",
+    "content": "中新网广州12月21日电 (记者 程景伟)据广东省农业农村厅消息，“粤字号”农产品品牌全国行(京津冀站)暨广东农产品展示展销中心(京津冀)启动活动近日在位于河北省保定高碑店市的首衡高碑店国际农产品交易中心举办。",
+    "url": "https://www.chinanews.com.cn/cj/2026/12-21/10752549.shtml"
+  },
+  {
+    "id": "938da889e81e1c357e28",
+    "time": "Mon, 21 Dec 2026 22:18:35 +0800",
+    "source": "cctv",
+    "title": "国铁济南局12月28日起实行新列车运行图 增开多趟跨省旅客列车",
+    "content": "中新网济南12月21日电 (刘驰原)记者从中国铁路济南局集团有限公司(以下简称“国铁济南局”)获悉，12月28日零时起，国铁济南局将实行2027年一季度列车运行图，同时实施第二批列车车次变更，启用新的动车组列车车次编码体系。",
+    "url": "https://www.chinanews.com.cn/cj/2026/12-21/10752548.shtml"
+  },
+  {
+    "id": "a800593ba55e90769128",
+    "time": "Mon, 21 Dec 2026 22:17:55 +0800",
+    "source": "cctv",
+    "title": "“智向未来·海创姑苏”国际青年科技人才交流专场活动在苏州启幕",
+    "content": "中新网苏州12月21日电(记者 常慕城)由中国国际人才交流中心、苏州市委人才办主办的“智向未来·海创姑苏”国际青年科技人才交流专场活动，21日在苏州启幕。超400名海内外嘉宾齐聚独墅湖畔，共赴这场以姑苏为名的“未来之约”。",
+    "url": "https://www.chinanews.com.cn/cj/2026/12-21/10752579.shtml"
+  },
+  {
+    "id": "ddf496b23b23bd881d04",
+    "time": "Mon, 21 Dec 2026 22:15:13 +0800",
+    "source": "cctv",
+    "title": "前11月浙江余姚民企进出口破千亿元 电动汽车出口大增",
+    "content": "中新网宁波12月21日电(项菁 董易鑫)余姚海关21日发布统计数据，今年1月至11月，浙江宁波余姚市民营企业进出口值首次突破千亿元，达1017.3亿元，同比增长17.1%。其中，电动汽车、集成电路等新动能产品出口表现抢眼，成为拉动增长的重要引擎。",
+    "url": "https://www.chinanews.com.cn/cj/2026/12-21/10752585.shtml"
+  },
+  {
+    "id": "6bd23b60d643d7fbd3dd",
+    "time": "Mon, 21 Dec 2026 22:14:57 +0800",
+    "source": "cctv",
+    "title": "专家解析中国建立新上市药品首发价格形成机制：鼓励真创新",
+    "content": "中新社北京12月21日电 (记者 李纯)中国国家医疗保障局21日公布相关通知，建立创新药等新上市药品首发价格形成机制。首都医科大学国家医疗保障研究院院长助理兼价格招采室主任蒋昌松当天在北京表示，这一机制守住了药品价格管理的定价入口，“鼓励真创新，防止伪创新”。",
+    "url": "https://www.chinanews.com.cn/cj/2026/12-21/10752628.shtml"
+  },
+  {
+    "id": "7ef45125b40f5792c254",
+    "time": "Mon, 21 Dec 2026 22:13:29 +0800",
+    "source": "cctv",
+    "title": "昆明长水国际机场南亚客货通航点达11个 居全国之首",
+    "content": "中新网昆明12月21日电 (周灵)昆明长水国际机场21日消息，今年以来，该机场持续深耕国际航空网络建设，面向南亚东南亚的航空网络覆盖广度持续巩固提升。目前，该机场国际通航点达40个、覆盖18个国家；南亚东南亚客货通航点达35个，数量居全国第二位，其中南亚客货通航点11个，居全国之首。",
+    "url": "https://www.chinanews.com.cn/cj/2026/12-21/10752587.shtml"
+  },
+  {
+    "id": "ea78d866d6953e7e7c16",
+    "time": "Mon, 21 Dec 2026 22:09:43 +0800",
+    "source": "cctv",
+    "title": "中华武侠IP碰撞羊城烟火 数字电竞赋能广州文商旅体融合",
+    "content": "中新网广州12月21日电(记者 蔡敏婕)2026《永劫无间》咏武嘉年华21日在广州落下帷幕。这场为期4天的数字文娱活动，串联广州塔、广州体育馆两大城市地标，把中华武侠文化底蕴与前沿数字电竞融合，为广州文商旅体融合注入新动能。",
+    "url": "https://www.chinanews.com.cn/cj/2026/12-21/10752603.shtml"
+  },
+  {
+    "id": "b29399461819f02141dc",
+    "time": "Mon, 21 Dec 2026 22:08:31 +0800",
+    "source": "cctv",
+    "title": "北京力争到2030年安全应急企业全口径营收达1800亿元",
+    "content": "中新社北京12月21日电 (记者 吕少威)北京力争到2030年，安全应急企业全口径营业收入达到1800亿元人民币，专精特新“小巨人”企业达到60家以上，高端装备本地配套率稳步提升，推动企业参与制订一批国家/行业标准，攻克一批关键核心技术，研制一批标志性产品，培育一批企业技术中心和特色园区。",
+    "url": "https://www.chinanews.com.cn/cj/2026/12-21/10752606.shtml"
+  },
+  {
+    "id": "73a888666c5badf1be91",
+    "time": "Mon, 21 Dec 2026 22:08:11 +0800",
+    "source": "cctv",
+    "title": "海南职务科技成果改革：海大科研人员可获100%所有权、95%以上收益权",
+    "content": "中新网海口12月21日电 (记者 王晓斌 李宇凡)职务科技成果转化长期面临权属不清、收益分配顾虑。12月21日，海南省科学技术厅厅长陈杰在海南自贸港技术市场高质量发展会议上介绍，海南职务科技成果权属改革方案确定的政策框架在全国处于较优水平，海南大学给科研人员的所有权达100%、收益权达95%以上；其他中央在琼科研事业单位也参照执行海南政策。",
+    "url": "https://www.chinanews.com.cn/cj/2026/12-21/10752612.shtml"
+  },
+  {
+    "id": "d3235e53d266880d3630",
+    "time": "Mon, 21 Dec 2026 22:07:06 +0800",
+    "source": "cctv",
+    "title": "广西罗城“一池鳗鱼”激活山区乡村振兴新动能",
+    "content": "中新网广西河池12月21日电(银兰娟)广西河池市罗城仫佬族自治县依托粤桂东西部协作机制，引进专业水产养殖龙头企业，高标准建设工厂化循环水鳗鱼养殖基地，让“一池鳗鱼”成为山区乡村振兴的“源头活水”。",
+    "url": "https://www.chinanews.com.cn/cj/2026/12-21/10752611.shtml"
+  },
+  {
+    "id": "c545fe24c354d06f1ce9",
+    "time": "Mon, 21 Dec 2026 22:05:30 +0800",
+    "source": "cctv",
+    "title": "大连地区首单保税转口柴油业务落地",
+    "content": "中新网大连12月21日电 (记者 杨毅)辽宁港口集团21日发布消息称，“联海101”轮装载9500吨柴油近日缓缓靠泊大连港石化有限公司(以下简称“大港石化”)10号泊位并启动卸船作业，这是大连地区首单保税转口柴油业务。",
+    "url": "https://www.chinanews.com.cn/cj/2026/12-21/10752535.shtml"
+  },
+  {
+    "id": "00208954abc9cdb8f1cf",
+    "time": "Mon, 21 Dec 2026 22:02:26 +0800",
+    "source": "cctv",
+    "title": "中国消费品品种总量超2.6亿",
+    "content": "中新社北京12月21日电 (记者 刘亮)中国物品编码中心董事长罗方平21日介绍，目前，中国消费品品种总量超2.6亿，规模全球领先。",
+    "url": "https://www.chinanews.com.cn/cj/2026/12-21/10752532.shtml"
+  },
+  {
+    "id": "e9f985e7b54e838f0172",
+    "time": "Mon, 21 Dec 2026 22:02:14 +0800",
+    "source": "cctv",
+    "title": "揭阳潮汕国际机场年旅客吞吐量突破1100万人次",
+    "content": "中新社广东揭阳12月21日电 (记者 郭军)据广东省机场集团21日通报，揭阳潮汕国际机场年旅客吞吐量当日突破1100万人次，自去年成为广东第四座千万级机场以来，客流规模再攀新高。",
+    "url": "https://www.chinanews.com.cn/cj/2026/12-21/10752531.shtml"
+  },
+  {
+    "id": "606060c60ce3be7c0a58",
+    "time": "Mon, 21 Dec 2026 21:51:24 +0800",
+    "source": "cctv",
+    "title": "江苏江阴至印度外贸直航航线开通",
+    "content": "中新社南京12月21日电 (刘杰 米秋健)伊万里(IMARI)轮21日载运72台储能柜从江苏江阴港装船出运，驶往印度那瓦西瓦港。江苏江阴至印度外贸直航航线由此开通。该航线是2026年江阴港至比利时、墨西哥、澳大利亚、英国外贸集装箱航线开通后的第五条新国际航线。",
+    "url": "https://www.chinanews.com.cn/cj/2026/12-21/10752529.shtml"
+  },
+  {
     "id": "29ff239b246b2d8083f4",
     "time": "2026-12-21T13:34:40.000Z",
     "source": "cls",
