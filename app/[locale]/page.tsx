@@ -82,35 +82,35 @@ export default async function HomePage({ params: { locale } }: { params: { local
     <>
       <MarketTicker locale={locale} />
 
-      {/* MD3 响应式容器：移动端紧凑间距，桌面端宽松 */}
-      <main className="container mx-auto px-3 md:px-4 py-3 md:py-4">
-        <div className="grid grid-cols-1 lg:grid-cols-10 gap-3 md:gap-4">
-          {/* 左侧 70%：快讯流（移动端 order-2，研判优先） */}
-          <section className="lg:col-span-7 order-2 lg:order-1" aria-label="实时快讯">
-            <div className="flex items-center justify-between mb-2">
-              <div className="flex items-center gap-2">
-                <span className="inline-block w-0.5 h-3.5 rounded-full bg-primary" />
-                <h2 className="text-[15px] md:text-base font-semibold text-foreground">
-                  {locale === 'zh' ? '实时快讯' : 'Live Feed'}
-                </h2>
-                <span className="text-[10px] text-muted-foreground tabular-nums">
-                  {newsData.length}
-                </span>
-              </div>
-              <span className="text-[10px] text-muted-foreground hidden sm:inline">
-                {locale === 'zh' ? '财联社 · 金十 · 华尔街见闻 · 新浪 · 东财' : 'CLS · Jin10 · WSCN · Sina · EastMoney'}
+      {/* MD3 移动端：仅快讯区纵向滚动；桌面端恢复 7/3 两栏 */}
+      <main className="container mx-auto flex-1 min-h-0 flex flex-col lg:grid lg:grid-cols-10 lg:gap-4 lg:overflow-hidden lg:px-4 lg:pt-3">
+        {/* 快讯：移动端在前，flex-1 主滚动区 */}
+        <section className="flex-1 min-h-0 flex flex-col px-3 lg:col-span-7 lg:min-h-0 lg:px-0 order-1 lg:order-1" aria-label="实时快讯">
+          <div className="shrink-0 flex items-center justify-between mb-2">
+            <div className="flex items-center gap-2">
+              <span className="inline-block w-0.5 h-3.5 rounded-full bg-primary" />
+              <h2 className="text-[15px] md:text-base font-semibold text-foreground">
+                {locale === 'zh' ? '实时快讯' : 'Live Feed'}
+              </h2>
+              <span className="text-[10px] text-muted-foreground tabular-nums">
+                {newsData.length}
               </span>
             </div>
+            <span className="text-[10px] text-muted-foreground hidden sm:inline">
+              {locale === 'zh' ? '财联社 · 金十 · 华尔街见闻 · 新浪 · 东财' : 'CLS · Jin10 · WSCN · Sina · EastMoney'}
+            </span>
+          </div>
+          <div className="flex-1 min-h-0 overflow-y-auto overscroll-contain rounded-[16px]">
             <NewsFeed items={newsData} locale={locale} />
-          </section>
+          </div>
+        </section>
 
-          {/* 右侧 30%：市场影响汇总（移动端 order-1 置顶，桌面端吸顶） */}
-          <aside className="lg:col-span-3 order-1 lg:order-2" aria-label="市场影响汇总">
-            <div className="lg:sticky lg:top-[7.5rem]">
-              <SummaryPanel locale={locale} />
-            </div>
-          </aside>
-        </div>
+        {/* 市场影响：移动端在下，160px 常驻（20% 空间） */}
+        <aside className="shrink-0 h-40 px-3 pb-2 lg:col-span-3 lg:h-auto lg:min-h-0 lg:px-0 lg:pb-3 order-2 lg:order-2" aria-label="市场影响汇总">
+          <div className="h-full rounded-[16px] overflow-y-auto overscroll-contain">
+            <SummaryPanel locale={locale} />
+          </div>
+        </aside>
       </main>
 
       {/* 反黑横幅免责声明：横跨整个页面宽度（在 container 之外） */}

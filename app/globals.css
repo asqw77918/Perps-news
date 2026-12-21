@@ -25,6 +25,11 @@
     --input: 220 13% 91%;
     --ring: 220 100% 58%;
     --radius: 0.25rem;                 /* 4px 小圆角 */
+    /* MD3 tonal 分层 token */
+    --md3-primary-container: 220 100% 94%;
+    --md3-on-primary-container: 224 100% 13%;
+    --md3-surface-container: 220 14% 95%;
+    --md3-surface-container-high: 220 14% 92%;
   }
 
   .dark {
@@ -48,6 +53,11 @@
     --border: 222 12% 24%;             /* #2a2e39 */
     --input: 222 12% 24%;
     --ring: 220 100% 62%;
+    /* MD3 tonal 分层 token（深色） */
+    --md3-primary-container: 214 100% 27%;
+    --md3-on-primary-container: 220 100% 94%;
+    --md3-surface-container: 222 14% 17%;
+    --md3-surface-container-high: 222 12% 20%;
   }
 }
 
@@ -96,6 +106,26 @@
   /* MD3 安全区：适配刘海屏/底部手势条 */
   .md3-safe-bottom {
     padding-bottom: env(safe-area-inset-bottom, 0);
+  }
+
+  /* 移动端滑块 thumb ≥28px（视觉/热区解耦：轨道仍为 6px） */
+  @media (max-width: 767px) {
+    input[type=range]::-webkit-slider-thumb {
+      -webkit-appearance: none;
+      width: 28px;
+      height: 28px;
+      border-radius: 50%;
+      background: hsl(var(--primary));
+      cursor: pointer;
+    }
+    input[type=range]::-moz-range-thumb {
+      width: 28px;
+      height: 28px;
+      border: none;
+      border-radius: 50%;
+      background: hsl(var(--primary));
+      cursor: pointer;
+    }
   }
 
   /* 新闻卡片高亮脉冲效果 */

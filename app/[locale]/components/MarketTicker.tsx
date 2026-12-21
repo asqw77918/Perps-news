@@ -6,7 +6,7 @@ import { cn } from '@/lib/utils'
 
 /**
  * 顶部实时行情条 - TradingView 终端风格
- * 指数名+代码 / 大号等宽点位 / 涨跌额+涨跌幅 / 极细分隔 / 右侧刷新时间
+ * 指数名+代码 / 点位 / 涨跌额+涨跌幅 / 极细分隔 / 右侧刷新时间
  * 修复：把"添加指数"下拉移出横向滚动容器，避免被 overflow 裁剪与滚动错位
  */
 const STORAGE_KEY = 'perps-ticker-symbols'
@@ -60,14 +60,14 @@ export default function MarketTicker({ locale }: { locale: string }) {
     return () => clearInterval(interval)
   }, [symbols])
 
-  // 点击下拉外部关闭菜单
+  // 点击/触控下拉外部关闭菜单（pointerdown 覆盖手机端）
   useEffect(() => {
     if (!showMenu) return
-    const onClick = (e: MouseEvent) => {
+    const onPointerDown = (e: PointerEvent) => {
       if (menuRef.current && !menuRef.current.contains(e.target as Node)) setShowMenu(false)
     }
-    document.addEventListener('mousedown', onClick)
-    return () => document.removeEventListener('mousedown', onClick)
+    document.addEventListener('pointerdown', onPointerDown)
+    return () => document.removeEventListener('pointerdown', onPointerDown)
   }, [showMenu])
 
   const addIndex = (symbol: IndexSymbol) => {
@@ -91,13 +91,13 @@ export default function MarketTicker({ locale }: { locale: string }) {
   }
 
   return (
-    <div className="sticky top-14 z-40 w-full border-b border-border bg-card md3-elevation-1">
-      <div className="container mx-auto px-3 md:px-4">
-        <div className="flex items-stretch">
+    <div className="relative z-40 shrink-0 h-11 w-full border-b border-border bg-card md3-elevation-1">
+      <div className="container mx-auto flex h-full px-3 md:px-4">
+        <div className="flex items-stretch w-full">
           {/* 可横向滚动的指数区（下拉菜单已移出此容器） */}
-          <div className="flex items-stretch overflow-x-auto scrollbar-thin flex-1 min-w-0">
+          <div className="flex items-stretch overflow-x-auto overscroll-contain scrollbar-thin flex-1 min-w-0">
             {indices.length === 0 && (
-              <span className="text-[11px] text-muted-foreground py-2.5">
+              <span className="text-[11px] text-muted-foreground py-1.5">
                 {locale === 'zh' ? '行情加载中…' : 'Loading…'}
               </span>
             )}
@@ -107,31 +107,21 @@ export default function MarketTicker({ locale }: { locale: string }) {
               const color = isUp ? 'text-up' : 'text-down'
               const arrow = isUp ? '▲' : '▼'
               return (
-                <div key={index.symbol} className="group relative flex items-center gap-2 md:gap-3 px-3 md:px-4 py-2.5 md:py-2 border-r border-border first:pl-0 last:border-r-0">
+                <div key={index.symbol} className="flex items-center gap-2 px-3 py-1.5 border-r border-border first:pl-0 last:border-r-0">
                   {/* 名称 + 代码 */}
                   <div className="flex flex-col leading-tight">
                     <span className="text-[11px] font-medium text-foreground whitespace-nowrap">{index.name}</span>
-                    <span className="text-[9px] text-muted-foreground tabular-nums">{index.symbol}</span>
+                    <span className="text-[10px] text-muted-foreground tabular-nums">{index.symbol}</span>
                   </div>
-                  {/* 点位 + 涨跌 */}
+                  {/* 点位 + 涨跌：红涨绿跌语义保持不变 */}
                   <div className="flex flex-col items-end leading-tight">
-                    <span className={cn('text-[15px] font-semibold tabular-nums', color)}>
+                    <span className={cn('text-sm font-semibold tabular-nums', color)}>
                       {index.price > 0 ? index.price.toFixed(2) : '--'}
                     </span>
                     <span className={cn('text-[10px] tabular-nums whitespace-nowrap', color)}>
                       {arrow} {isUp ? '+' : ''}{index.change.toFixed(2)} ({isUp ? '+' : ''}{index.changePercent.toFixed(2)}%)
                     </span>
                   </div>
-                  {/* 移除按钮：超过 1 个即可取消固定，最少保留 1 个 */}
-                  {symbols.length > 1 && (
-                    <button
-                      onClick={() => removeIndex(symbols.find(s => SUPPORTED_INDICES[s].symbol === index.symbol)!)}
-                      className="absolute top-0.5 right-0.5 opacity-100 md:opacity-0 md:group-hover:opacity-100 h-4 w-4 md:h-3.5 md:w-3.5 rounded-sm bg-muted text-muted-foreground hover:bg-destructive hover:text-destructive-foreground text-[10px] md:text-[9px] leading-none transition-opacity"
-                      title={locale === 'zh' ? '移除' : 'Remove'}
-                    >
-                      ×
-                    </button>
-                  )}
                 </div>
               )
             })}
@@ -141,8 +131,8 @@ export default function MarketTicker({ locale }: { locale: string }) {
           <div className="flex items-center shrink-0 pl-2 ml-1 md:ml-2 border-l border-border">
             <div className="relative flex items-center" ref={menuRef}>
               <button
-                onClick={() => setShowMenu(!showMenu)}
-                className="inline-flex items-center justify-center h-7 w-7 rounded-sm border border-border text-muted-foreground hover:bg-muted hover:text-foreground transition-colors"
+                onClick={() => setShowMenu(v => !v)}
+                className="inline-flex items-center justify-center h-8 w-8 rounded-[12px] border border-border text-muted-foreground hover:bg-muted hover:text-foreground transition-colors"
                 title={locale === 'zh' ? '添加指数' : 'Add index'}
                 aria-label={locale === 'zh' ? '添加指数' : 'Add index'}
                 aria-expanded={showMenu}
@@ -150,28 +140,36 @@ export default function MarketTicker({ locale }: { locale: string }) {
                 <span className="text-lg leading-none font-light">+</span>
               </button>
               {showMenu && (
-                <div className="absolute top-full right-0 mt-1 z-50 w-52 bg-card border border-border rounded-sm shadow-lg py-1 max-h-80 overflow-y-auto">
+                <div className="absolute top-full right-0 mt-1 z-50 w-52 bg-card border border-border rounded-[12px] shadow-lg py-1 max-h-80 overflow-y-auto overscroll-contain">
                   <div className="px-3 py-1.5 text-[10px] font-semibold text-muted-foreground uppercase tracking-wide border-b border-border mb-1">
-                    {locale === 'zh' ? '添加指数' : 'Add symbol'}
+                    {locale === 'zh' ? '管理指数' : 'Manage indices'}
                   </div>
                   {OPTIONAL_INDICES.map((symbol) => {
                     const cfg = SUPPORTED_INDICES[symbol]
                     const available = isAvailable(symbol)
                     const added = symbols.includes(symbol)
+                    // 至少保留 1 个指数：最后一项不可移除
+                    const canRemove = added && symbols.length > 1
+                    const disabled = added ? !canRemove : !available
+                    const actionLabel = added
+                      ? (canRemove ? (locale === 'zh' ? '✓ 移除' : '✓ Remove') : (locale === 'zh' ? '✓ 保留' : '✓ Keep'))
+                      : (!available ? (locale === 'zh' ? '暂无数据' : 'N/A') : '+')
                     return (
                       <button
                         key={symbol}
-                        onClick={() => addIndex(symbol)}
-                        disabled={!available || added}
+                        onClick={() => added ? removeIndex(symbol) : addIndex(symbol)}
+                        disabled={disabled}
                         className={cn(
-                          'w-full flex items-center justify-between px-3 py-1.5 text-left text-[12px] transition-colors',
-                          available && !added ? 'hover:bg-muted text-foreground' : 'text-muted-foreground/50 cursor-not-allowed'
+                          'w-full flex items-center justify-between px-3 py-2.5 text-left text-[12px] transition-colors min-h-[40px]',
+                          disabled
+                            ? 'text-muted-foreground/50 cursor-not-allowed'
+                            : added
+                              ? 'hover:bg-destructive/10 text-foreground'
+                              : 'hover:bg-muted text-foreground'
                         )}
                       >
                         <span>{locale === 'zh' ? cfg.name_cn : cfg.name_en}</span>
-                        <span className="text-[10px] tabular-nums">
-                          {added ? '✓' : !available ? (locale === 'zh' ? '暂无数据' : 'N/A') : '+'}
-                        </span>
+                        <span className="text-[10px] tabular-nums">{actionLabel}</span>
                       </button>
                     )
                   })}

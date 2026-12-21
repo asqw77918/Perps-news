@@ -90,12 +90,12 @@ export default function SummaryPanel({ locale }: { locale: string }) {
   const pct = (n: number) => (realtime && realtime.total > 0 ? Math.round((n / realtime.total) * 100) : 0)
 
   return (
-    <div className="md3-surface overflow-hidden rounded-sm md:rounded-lg">
+    <div className="md3-surface overflow-hidden rounded-[16px] bg-secondary/30">
       {/* 区块标题 - TradingView 官方指数图标 */}
-      <div className="flex items-center justify-between px-3 py-2 border-b border-border bg-muted/30">
+      <div className="flex items-center justify-between px-3 py-1.5 border-b border-border bg-muted/30">
         <div className="flex items-center gap-1.5">
           <img src={INDEX_ICONS['上证指数']} alt="" className="w-4 h-4 rounded-sm" />
-          <h2 className="text-[14px] font-semibold text-foreground">
+          <h2 className="text-xs font-semibold text-foreground">
             {zh ? '市场影响汇总' : 'Market Impact'}
           </h2>
         </div>
@@ -111,7 +111,7 @@ export default function SummaryPanel({ locale }: { locale: string }) {
       </div>
 
       {loading ? (
-        <div className="px-3 py-8 text-center text-[11px] text-muted-foreground">
+        <div className="px-3 py-4 text-center text-[11px] text-muted-foreground">
           {zh ? '加载中…' : 'Loading…'}
         </div>
       ) : (
@@ -197,7 +197,7 @@ export default function SummaryPanel({ locale }: { locale: string }) {
 
           {/* ===== 定时 AI 研判区块 ===== */}
           {summaries.length === 0 ? (
-            <div className="px-3 py-6 text-center text-[11px] text-muted-foreground">
+            <div className="px-3 py-3 text-center text-[11px] text-muted-foreground">
               {zh ? '暂无定时研判' : 'No scheduled summaries'}
             </div>
           ) : (

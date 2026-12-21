@@ -24,6 +24,9 @@ export const metadata: Metadata = {
 
 // Viewport 配置
 export const viewport = {
+  width: 'device-width',
+  initialScale: 1,
+  viewportFit: 'cover',
   themeColor: '#667eea',
 }
 
@@ -59,9 +62,9 @@ export default async function LocaleLayout({
         />
         <ThemeProvider attribute="class" defaultTheme="system" enableSystem>
           <NextIntlClientProvider locale={locale} messages={messages}>
-            <div className="min-h-screen bg-gray-50 dark:bg-gray-950">
+            <div className="h-[100dvh] flex flex-col overflow-hidden bg-background">
               <Header />
-              <main>{children}</main>
+              {children}
             </div>
           </NextIntlClientProvider>
         </ThemeProvider>

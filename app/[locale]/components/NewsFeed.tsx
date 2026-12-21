@@ -22,9 +22,21 @@ const tabs: Array<{ key: SourceKey; zh: string; en: string }> = [
   { key: 'eastmoney', zh: '东方财富', en: 'EastMoney' },
 ]
 
+const PANEL_ID = 'news-feed-panel'
+
+/** 上海时区下的日期/时间片段，避免服务端与浏览器本地时区不一致 */
+function shanghaiParts(d: Date) {
+  const parts = new Intl.DateTimeFormat('en-US', {
+    timeZone: 'Asia/Shanghai', year: 'numeric', month: '2-digit', day: '2-digit',
+    hour: '2-digit', minute: '2-digit', hourCycle: 'h23',
+  }).formatToParts(d)
+  const p = Object.fromEntries(parts.map(x => [x.type, x.value]))
+  return { date: `${p.month}-${p.day}`, time: `${p.hour}:${p.minute}`, year: p.year }
+}
+
 /**
  * 左侧快讯流 - TradingView 信息密度 + Material Design 3 触控适配
- * 官方来源图标 / 标签栏条数角标 / 50字折叠 / MD3 44px 触控目标
+ * 移动视为列表式 tonal 面板：分隔线分条 / 药丸筛选 / 40px 触控目标
  */
 export default function NewsFeed({ items, locale }: { items: NewsFeedItem[]; locale: string }) {
   const [source, setSource] = useState<SourceKey>('all')
@@ -66,11 +78,17 @@ export default function NewsFeed({ items, locale }: { items: NewsFeedItem[]; loc
     })
   }
 
-  const formatTime = (time: string) =>
-    new Date(time).toLocaleString(locale === 'zh' ? 'zh-CN' : 'en-US', {
-      timeZone: 'Asia/Shanghai', month: '2-digit', day: '2-digit',
-      hour: '2-digit', minute: '2-digit', hour12: false,
-    })
+  const clearFilters = () => {
+    setSource('all')
+    setImportantOnly(false)
+  }
+
+  /** 今日只显 HH:mm，跨日显 MM-DD */
+  const formatTime = (time: string) => {
+    const item = shanghaiParts(new Date(time))
+    const now = shanghaiParts(new Date())
+    return item.year === now.year && item.date === now.date ? item.time : item.date
+  }
 
   const directionStyle = (direction?: string) => {
     switch (direction) {
@@ -81,9 +99,13 @@ export default function NewsFeed({ items, locale }: { items: NewsFeedItem[]; loc
   }
 
   return (
-    <div className="md3-surface overflow-hidden rounded-sm md:rounded-lg">
-      {/* 来源切换栏 - 官方图标 + MD3 横向滚动标签 */}
-      <div className="md3-tabs flex items-center border-b border-border px-1 overflow-x-auto scrollbar-thin" role="tablist">
+    <div className="md3-surface overflow-hidden rounded-[16px]">
+      {/* 来源切换栏 - 官方图标 + MD3 药丸标签 */}
+      <div
+        className="md3-tabs flex items-center h-10 border-b border-border px-1 overflow-x-auto overscroll-contain scrollbar-thin"
+        role="tablist"
+        aria-label={locale === 'zh' ? '快讯来源' : 'News sources'}
+      >
         {tabs.map(tab => {
           const count = tab.key === 'all'
             ? ['cls', 'jin10', 'wallstreetcn', 'sina', 'eastmoney'].reduce((s, k) => s + (sourceCounts[k] || 0), 0)
@@ -94,11 +116,12 @@ export default function NewsFeed({ items, locale }: { items: NewsFeedItem[]; loc
               key={tab.key}
               role="tab"
               aria-selected={source === tab.key}
+              aria-controls={PANEL_ID}
               onClick={() => setSource(tab.key)}
               className={cn(
-                'md3-tab relative inline-flex items-center gap-1.5 px-3 py-3 md:py-2.5 text-[12px] font-medium whitespace-nowrap transition-colors min-h-[44px] md:min-h-0',
+                'md3-tab relative inline-flex items-center gap-1.5 px-3 py-2 text-[12px] whitespace-nowrap transition-colors min-h-[40px] rounded-full',
                 source === tab.key
-                  ? 'text-primary after:absolute after:bottom-0 after:left-2 after:right-2 after:h-[2px] after:bg-primary'
+                  ? 'bg-secondary text-primary font-medium'
                   : 'text-muted-foreground hover:text-foreground'
               )}
             >
@@ -124,8 +147,9 @@ export default function NewsFeed({ items, locale }: { items: NewsFeedItem[]; loc
         <button
           onClick={() => setImportantOnly(v => !v)}
           aria-pressed={importantOnly}
+          aria-controls={PANEL_ID}
           className={cn(
-            'md3-tab ml-auto mr-1 px-2 py-2 rounded-sm border transition-colors whitespace-nowrap min-h-[44px] md:min-h-0 md:py-1',
+            'md3-tab ml-auto mr-1 px-2 py-2 rounded-full border transition-colors whitespace-nowrap min-h-[40px]',
             importantOnly
               ? 'border-up/40 bg-up/10 text-up'
               : 'border-border text-muted-foreground hover:text-foreground hover:bg-muted'
@@ -135,11 +159,18 @@ export default function NewsFeed({ items, locale }: { items: NewsFeedItem[]; loc
         </button>
       </div>
 
-      {/* 瀑布流列表 */}
-      <div className="divide-y divide-border">
+      {/* 列表式瀑布流：分隔线分条 */}
+      <div id={PANEL_ID} role="tabpanel" className="divide-y divide-border">
         {filtered.length === 0 ? (
-          <div className="px-4 py-12 text-center text-[12px] text-muted-foreground">
-            {locale === 'zh' ? '暂无符合条件的快讯' : 'No news matches the filter'}
+          <div className="px-4 py-10 text-center text-[12px] text-muted-foreground">
+            <div>{locale === 'zh' ? '暂无符合条件的快讯' : 'No news matches the filter'}</div>
+            <button
+              type="button"
+              onClick={clearFilters}
+              className="mt-2 inline-flex items-center justify-center min-h-[40px] px-4 rounded-full bg-secondary text-primary text-[11px] font-medium"
+            >
+              {locale === 'zh' ? '清除筛选' : 'Clear filters'}
+            </button>
           </div>
         ) : (
           filtered.map(({ news, analysis }) => {
@@ -153,10 +184,10 @@ export default function NewsFeed({ items, locale }: { items: NewsFeedItem[]; loc
               ? analysis.market_impact.direction_en : direction
 
             return (
-              <article key={news.id} className="px-3 py-2.5 md:py-2 hover:bg-muted/40 transition-colors active:bg-muted/60">
+              <article key={news.id} className="px-3 py-2.5 hover:bg-muted/40 transition-colors active:bg-muted/60">
                 <div className="flex items-start gap-3">
                   {/* 时间列 - 灰色右对齐 */}
-                  <time className="text-[10px] text-muted-foreground tabular-nums whitespace-nowrap pt-1 w-[62px] md:w-[68px] shrink-0 text-right" suppressHydrationWarning>
+                  <time className="text-[10px] text-muted-foreground tabular-nums whitespace-nowrap pt-1 w-[54px] sm:w-[62px] shrink-0 text-right" suppressHydrationWarning>
                     {formatTime(news.time)}
                   </time>
 
@@ -179,13 +210,13 @@ export default function NewsFeed({ items, locale }: { items: NewsFeedItem[]; loc
                       )}
                     </div>
 
-                    <p className="text-[12px] leading-[1.55] text-foreground">
+                    <p className="text-[13px] leading-[1.5] text-foreground">
                       {displayText}
                       {needTruncate && (
                         <button
                           onClick={() => toggleExpand(news.id)}
                           aria-expanded={isExpanded}
-                          className="ml-1 text-[10px] text-primary hover:underline whitespace-nowrap min-h-[32px] md:min-h-0 inline-flex items-center"
+                          className="ml-1 -my-2 py-2 text-[10px] text-primary hover:underline whitespace-nowrap min-h-[40px] inline-flex items-center"
                         >
                           {isExpanded ? (locale === 'zh' ? '收起' : 'Less') : (locale === 'zh' ? '展开' : 'More')}
                         </button>
@@ -197,7 +228,7 @@ export default function NewsFeed({ items, locale }: { items: NewsFeedItem[]; loc
                         href={news.url}
                         target="_blank"
                         rel="noopener noreferrer"
-                        className="inline-flex items-center gap-1 mt-1 text-[10px] text-primary hover:underline min-h-[32px]"
+                        className="inline-flex items-center gap-1 -my-2 py-2 mt-1 text-[10px] text-primary hover:underline min-h-[40px]"
                       >
                         {locale === 'zh' ? '查看原文' : 'Source'} ↗
                       </a>
