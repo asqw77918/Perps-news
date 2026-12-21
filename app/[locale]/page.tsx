@@ -4,7 +4,7 @@ import NewsFeed, { NewsFeedItem } from './components/NewsFeed'
 import SummaryPanel from './components/SummaryPanel'
 import Disclaimer from './components/Disclaimer'
 import { routing } from '@/i18n/routing'
-import { FileStore } from '@/lib/storage/fileStore'
+import { getRecentNews, getAnalyses } from '@/lib/data/staticData'
 import { RawNews } from '@/lib/types/news'
 import { NewsAnalysis } from '@/lib/types/analysis'
 
@@ -35,10 +35,8 @@ const FEED_SOURCES = ['cls', 'jin10', 'wallstreetcn', 'sina', 'eastmoney']
 
 async function getNewsData(): Promise<NewsFeedItem[]> {
   try {
-    const store = new FileStore()
-    await store.init()
-    const news = await store.getRecentNews(48)
-    const analyses = await store.loadAnalyses()
+    const news = getRecentNews(48)
+    const analyses = getAnalyses()
     const combined = news.map(newsItem => {
       const analysis = analyses.find(a => a.newsId === newsItem.id)
       return {

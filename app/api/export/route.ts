@@ -1,6 +1,5 @@
 import { NextRequest, NextResponse } from 'next/server'
-import { promises as fs } from 'fs'
-import path from 'path'
+import { getNews, getAnalyses } from '@/lib/data/staticData'
 import { RawNews } from '@/lib/types/news'
 import { NewsAnalysis } from '@/lib/types/analysis'
 import { ExportService, ExportFormat } from '@/lib/services/exportService'
@@ -14,15 +13,9 @@ export async function GET(request: NextRequest) {
     const format = (searchParams.get('format') || 'markdown') as ExportFormat
     const locale = searchParams.get('locale') || 'zh'
 
-    // 读取新闻数据
-    const newsPath = path.join(process.cwd(), 'data', 'news.json')
-    const newsContent = await fs.readFile(newsPath, 'utf-8')
-    const allNews: RawNews[] = JSON.parse(newsContent)
-
-    // 读取分析数据
-    const analysisPath = path.join(process.cwd(), 'data', 'analyses.json')
-    const analysisContent = await fs.readFile(analysisPath, 'utf-8')
-    const allAnalysis: NewsAnalysis[] = JSON.parse(analysisContent)
+    // 从构建期静态数据读取
+    const allNews: RawNews[] = getNews()
+    const allAnalysis: NewsAnalysis[] = getAnalyses()
 
     // 合并数据
     const exportData = allAnalysis

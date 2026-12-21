@@ -1,7 +1,5 @@
 import { NextResponse } from 'next/server'
-import { FileStore } from '@/lib/storage/fileStore'
-
-const store = new FileStore()
+import { getRecentNews, getAnalyses, getDataBuildTime } from '@/lib/data/staticData'
 
 // 即时情绪关键词（无需 AI，纯规则计算，可实时刷新）
 const BULLISH_WORDS = ['上涨', '涨', '利好', '突破', '创新高', '增长', '回升', '反弹', '降息', '降准', '刺激', '利好', '买入', '增持', '超预期', '复苏', '走强', '拉升', '涨停', 'bullish', 'surge', 'rally', 'gain']
@@ -34,9 +32,8 @@ function classifyDirection(text: string): 'bullish' | 'bearish' | 'neutral' {
  */
 export async function GET() {
   try {
-    await store.init()
-    const news = await store.getRecentNews(48)
-    const analyses = await store.loadAnalyses()
+    const news = getRecentNews(48)
+    const analyses = getAnalyses()
     const analysisMap = new Map(analyses.map(a => [a.newsId, a]))
 
     let bullish = 0
@@ -82,7 +79,7 @@ export async function GET() {
     drivers.sort((a, b) => new Date(b.time).getTime() - new Date(a.time).getTime())
 
     const result: RealtimeSentiment = {
-      updatedAt: new Date().toISOString(),
+      updatedAt: getDataBuildTime() || new Date().toISOString(),
       total,
       bullish,
       bearish,

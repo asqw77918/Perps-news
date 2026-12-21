@@ -1,16 +1,12 @@
 import { NextResponse } from 'next/server'
-import { FileStore } from '@/lib/storage/fileStore'
-
-const store = new FileStore()
+import { getSummaries } from '@/lib/data/staticData'
 
 /**
  * GET /api/summary - 获取最新的市场影响汇总
  */
 export async function GET() {
   try {
-    await store.init()
-
-    const summaries = await store.loadSummaries()
+    const summaries = getSummaries()
 
     // 按 07:30 / 14:30 各取每个指数的最新一条，保证两个时段都有数据
     const latest = ['07:30', '14:30'].flatMap(period =>

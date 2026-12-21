@@ -1,7 +1,5 @@
 import { NextResponse } from 'next/server'
-import { FileStore } from '@/lib/storage/fileStore'
-
-const store = new FileStore()
+import { getRecentNews, getAnalyses } from '@/lib/data/staticData'
 
 // 新闻来源权重
 const SOURCE_WEIGHTS: Record<string, number> = {
@@ -134,11 +132,9 @@ function calculateImportance(newsItem: any, analysis: any): number {
  */
 export async function GET() {
   try {
-    await store.init()
-
     // 改为获取最近48小时的新闻，与页面保持一致
-    const news = await store.getRecentNews(48)
-    const analyses = await store.loadAnalyses()
+    const news = getRecentNews(48)
+    const analyses = getAnalyses()
 
     // 合并新闻和分析结果
     const combined = news.map(newsItem => {
