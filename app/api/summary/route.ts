@@ -12,13 +12,17 @@ export async function GET() {
 
     const summaries = await store.loadSummaries()
 
-    // 返回最新的两条汇总（中证指数和纳斯达克）
-    const latest = summaries.slice(0, 2)
+    // 按 07:30 / 14:30 各取每个指数的最新一条，保证两个时段都有数据
+    const latest = ['07:30', '14:30'].flatMap(period =>
+      ['中证指数', '纳斯达克指数'].map(index =>
+        summaries.filter(s => s.period === period && s.index === index)
+          .sort((a, b) => new Date(b.timestamp).getTime() - new Date(a.timestamp).getTime())[0]
+      ).filter(Boolean)
+    )
 
     return NextResponse.json(latest, {
       headers: {
-        // 浏览器缓存12小时（两次GitHub Action更新之间的间隔）
-        'Cache-Control': 'public, max-age=43200, stale-while-revalidate=86400'
+        'Cache-Control': 'no-store, max-age=0'
       }
     })
   } catch (error) {
@@ -30,6 +34,6 @@ export async function GET() {
   }
 }
 
-// 静态生成 - 数据只在部署时更新
-export const dynamic = 'force-static'
-export const revalidate = false
+// 动态读取，保证定时研判更新后立即可见
+export const dynamic = 'force-dynamic'
+export const revalidate = 0

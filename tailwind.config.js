@@ -8,9 +8,12 @@ module.exports = {
   theme: {
     extend: {
       colors: {
-        positive: '#10b981',
-        negative: '#ef4444',
-        neutral: '#6b7280',
+        positive: '#089981',
+        negative: '#f23645',
+        // A股习惯：红涨绿跌（TradingView 色值）
+        up: '#f23645',
+        down: '#089981',
+        neutral: '#787b86',
         border: 'hsl(var(--border))',
         input: 'hsl(var(--input))',
         ring: 'hsl(var(--ring))',

@@ -29,7 +29,7 @@ export interface NewsAnalysis {
 export interface IndexSummary {
   index: '中证指数' | '纳斯达克指数'
   timestamp: string
-  period: '10:00' | '22:00'
+  period: '07:30' | '14:30' | '10:00' | '22:00'
   short_term: {
     direction: '偏多' | '偏空' | '震荡'
     logic: string

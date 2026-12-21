@@ -1,150 +1,273 @@
 'use client'
 
-import { useTranslations } from 'next-intl'
-import { useEffect, useState } from 'react'
+import { useCallback, useEffect, useRef, useState } from 'react'
+import { getSourceIcon, INDEX_ICONS } from '@/lib/sourceIcons'
+import { cn } from '@/lib/utils'
 
 interface Summary {
   index: string
   timestamp: string
   period: string
-  short_term: {
-    direction: string
-    logic: string
-  }
-  medium_term: {
-    direction: string
-    logic: string
-  }
+  short_term: { direction: string; logic: string }
+  medium_term: { direction: string; logic: string }
   confidence: number
 }
 
-export default function SummaryPanel() {
-  const t = useTranslations()
+interface RealtimeSentiment {
+  updatedAt: string
+  total: number
+  bullish: number
+  bearish: number
+  neutral: number
+  important: number
+  score: number
+  label: string
+  topDrivers: Array<{ id: string; title: string; source: string; direction: string; time: string }>
+  sourceBreakdown: Array<{ source: string; count: number }>
+}
+
+/**
+ * 右侧市场影响汇总 - TradingView 信息层级 + Material Design 3 触控适配
+ * 标题图标使用 TradingView 官方指数 SVG（非自创）；来源名称前展示官方图标
+ */
+export default function SummaryPanel({ locale }: { locale: string }) {
   const [summaries, setSummaries] = useState<Summary[]>([])
+  const [realtime, setRealtime] = useState<RealtimeSentiment | null>(null)
   const [loading, setLoading] = useState(true)
+  const [lastRefresh, setLastRefresh] = useState<Date | null>(null)
+  const [countdown, setCountdown] = useState(60)
+  const refreshFn = useRef<() => void>(() => {})
 
-  useEffect(() => {
-    fetchSummaries()
-    // 数据只在GitHub Actions运行时更新（每天2次），无需轮询
-    // 用户刷新页面即可获取最新数据
-  }, [])
-
-  const fetchSummaries = async () => {
+  const refresh = useCallback(async () => {
     try {
-      const response = await fetch('/api/summary')
-      if (response.ok) {
-        const data = await response.json()
-        setSummaries(data)
-      }
+      const [rtRes, sumRes] = await Promise.all([
+        fetch('/api/realtime', { cache: 'no-store' }),
+        fetch('/api/summary', { cache: 'no-store' }),
+      ])
+      if (rtRes.ok) setRealtime(await rtRes.json())
+      if (sumRes.ok) setSummaries(await sumRes.json())
+      setLastRefresh(new Date())
+      setCountdown(60)
     } catch (error) {
-      console.error('Failed to fetch summaries:', error)
+      console.error('Failed to refresh summary:', error)
     } finally {
       setLoading(false)
     }
+  }, [])
+
+  refreshFn.current = refresh
+
+  useEffect(() => {
+    refresh()
+    const refreshTimer = setInterval(() => refreshFn.current(), 60_000)
+    const tickTimer = setInterval(() => setCountdown(c => (c <= 1 ? 60 : c - 1)), 1000)
+    return () => {
+      clearInterval(refreshTimer)
+      clearInterval(tickTimer)
+    }
+  }, [refresh])
+
+  const directionStyle = (direction: string) => {
+    if (/偏多|Bullish|利多|震荡/.test(direction)) return 'bg-up/10 text-up'
+    if (/偏空|Bearish|利空/.test(direction)) return 'bg-down/10 text-down'
+    return 'bg-muted text-muted-foreground'
+  }
+  const directionBar = (direction: string) => {
+    if (/偏多|利多/.test(direction)) return 'bg-up'
+    if (/偏空|利空/.test(direction)) return 'bg-down'
+    return 'bg-muted-foreground/50'
   }
 
-  const getDirectionColor = (direction: string) => {
-    if (direction === '偏多' || direction === 'Bullish') return 'text-positive'
-    if (direction === '偏空' || direction === 'Bearish') return 'text-negative'
-    return 'text-neutral'
-  }
+  const sessions = [
+    { key: '07:30', label: locale === 'zh' ? '盘前研判' : 'Pre-market' },
+    { key: '14:30', label: locale === 'zh' ? '盘中研判' : 'Mid-day' },
+  ]
+  const latestBySession = (period: string) =>
+    summaries.filter(s => s.period === period)
+      .sort((a, b) => new Date(b.timestamp).getTime() - new Date(a.timestamp).getTime())
 
-  const getDirectionBg = (direction: string) => {
-    if (direction === '偏多' || direction === 'Bullish') return 'bg-green-100 dark:bg-green-900/30 text-positive'
-    if (direction === '偏空' || direction === 'Bearish') return 'bg-red-100 dark:bg-red-900/30 text-negative'
-    return 'bg-gray-100 dark:bg-gray-800 text-neutral'
-  }
-
-  if (loading) {
-    return (
-      <div className="bg-white dark:bg-gray-900 rounded-lg border border-gray-200 dark:border-gray-800 p-6">
-        <p className="text-center text-gray-500 dark:text-gray-400">{t('loading')}</p>
-      </div>
-    )
-  }
-
-  if (summaries.length === 0) {
-    return (
-      <div className="bg-white dark:bg-gray-900 rounded-lg border border-gray-200 dark:border-gray-800 p-6">
-        <h2 className="text-xl font-bold text-gray-900 dark:text-gray-100 mb-4">
-          {t('summary.title', { defaultValue: '今日市场总结' })}
-        </h2>
-        <p className="text-center text-gray-500 dark:text-gray-400">
-          {t('summary.empty', { defaultValue: '暂无市场总结' })}
-        </p>
-      </div>
-    )
-  }
+  const zh = locale === 'zh'
+  const pct = (n: number) => (realtime && realtime.total > 0 ? Math.round((n / realtime.total) * 100) : 0)
 
   return (
-    <div className="space-y-4">
-      <h2 className="text-xl font-bold text-gray-900 dark:text-gray-100">
-        {t('summary.title', { defaultValue: '今日市场总结' })}
-      </h2>
-
-      <div className="space-y-3">
-        {summaries.map((summary, index) => (
-          <div
-            key={`${summary.index}-${index}`}
-            className="bg-white dark:bg-gray-900 rounded-lg border border-gray-200 dark:border-gray-800 p-4"
-          >
-            <div className="flex items-center justify-between mb-3">
-              <h3 className="font-semibold text-gray-900 dark:text-gray-100">
-                {summary.index}
-              </h3>
-              <span className="text-xs text-gray-500 dark:text-gray-400">
-                {summary.period}
-              </span>
-            </div>
-
-            {/* 短期影响 */}
-            <div className="mb-3">
-              <div className="flex items-center gap-2 mb-1">
-                <span className="text-sm font-medium text-gray-700 dark:text-gray-300">
-                  {t('summary.short_term', { defaultValue: '短期影响' })}:
-                </span>
-                <span className={`px-2 py-0.5 text-xs font-medium rounded ${getDirectionBg(summary.short_term.direction)}`}>
-                  {summary.short_term.direction}
-                </span>
-              </div>
-              <p className="text-sm text-gray-600 dark:text-gray-400 leading-relaxed">
-                {summary.short_term.logic}
-              </p>
-            </div>
-
-            {/* 中期影响 */}
-            <div className="mb-3">
-              <div className="flex items-center gap-2 mb-1">
-                <span className="text-sm font-medium text-gray-700 dark:text-gray-300">
-                  {t('summary.medium_term', { defaultValue: '中期影响' })}:
-                </span>
-                <span className={`px-2 py-0.5 text-xs font-medium rounded ${getDirectionBg(summary.medium_term.direction)}`}>
-                  {summary.medium_term.direction}
-                </span>
-              </div>
-              <p className="text-sm text-gray-600 dark:text-gray-400 leading-relaxed">
-                {summary.medium_term.logic}
-              </p>
-            </div>
-
-            {/* 置信度 */}
-            <div className="flex items-center gap-2 text-xs text-gray-500 dark:text-gray-400">
-              <span>{t('summary.confidence', { defaultValue: '置信度' })}:</span>
-              <div className="flex-1 bg-gray-200 dark:bg-gray-700 rounded-full h-2">
-                <div
-                  className="bg-blue-600 h-2 rounded-full transition-all"
-                  style={{ width: `${summary.confidence * 100}%` }}
-                />
-              </div>
-              <span>{(summary.confidence * 100).toFixed(0)}%</span>
-            </div>
-
-            <div className="mt-2 text-xs text-gray-400 dark:text-gray-500">
-              {t('summary.generated_at', { defaultValue: '生成于' })} {new Date(summary.timestamp).toLocaleString()}
-            </div>
-          </div>
-        ))}
+    <div className="md3-surface overflow-hidden rounded-sm md:rounded-lg">
+      {/* 区块标题 - TradingView 官方指数图标 */}
+      <div className="flex items-center justify-between px-3 py-2 border-b border-border bg-muted/30">
+        <div className="flex items-center gap-1.5">
+          <img src={INDEX_ICONS['上证指数']} alt="" className="w-4 h-4 rounded-sm" />
+          <h2 className="text-[14px] font-semibold text-foreground">
+            {zh ? '市场影响汇总' : 'Market Impact'}
+          </h2>
+        </div>
+        <button
+          onClick={refresh}
+          title={zh ? '立即刷新' : 'Refresh now'}
+          aria-label={zh ? '立即刷新' : 'Refresh now'}
+          className="flex items-center gap-1 text-[10px] text-muted-foreground hover:text-primary transition-colors min-h-[44px] md:min-h-0 px-1"
+        >
+          <span className="inline-block w-1.5 h-1.5 rounded-full bg-down" />
+          <span className="tabular-nums">{countdown}s</span>
+        </button>
       </div>
+
+      {loading ? (
+        <div className="px-3 py-8 text-center text-[11px] text-muted-foreground">
+          {zh ? '加载中…' : 'Loading…'}
+        </div>
+      ) : (
+        <div className="divide-y divide-border">
+          {/* ===== 即时情绪区块 ===== */}
+          {realtime && (
+            <div className="px-3 py-2.5">
+              <div className="flex items-center justify-between mb-2">
+                <div className="flex items-center gap-1.5">
+                  <span className="text-[11px] font-semibold text-foreground">
+                    {zh ? '即时情绪' : 'Live Sentiment'}
+                  </span>
+                  <span className="text-[9px] px-1 py-0.5 rounded-sm bg-primary/10 text-primary font-medium">
+                    {zh ? '自动' : 'AUTO'}
+                  </span>
+                </div>
+                <span className="text-[9px] text-muted-foreground tabular-nums" suppressHydrationWarning>
+                  {lastRefresh ? lastRefresh.toLocaleTimeString(zh ? 'zh-CN' : 'en-US', { hour12: false }) : ''}
+                </span>
+              </div>
+
+              {/* 情绪分布条 */}
+              <div className="flex h-1.5 rounded-full overflow-hidden bg-muted mb-1.5">
+                <div className="bg-up" style={{ width: `${pct(realtime.bullish)}%` }} />
+                <div className="bg-muted-foreground/40" style={{ width: `${pct(realtime.neutral)}%` }} />
+                <div className="bg-down" style={{ width: `${pct(realtime.bearish)}%` }} />
+              </div>
+              <div className="flex items-center justify-between text-[10px] mb-2 tabular-nums">
+                <span className="text-up">{zh ? '利多' : 'Bull'} {pct(realtime.bullish)}%</span>
+                <span className="text-muted-foreground">{realtime.total} {zh ? '条' : 'items'}</span>
+                <span className="text-down">{zh ? '利空' : 'Bear'} {pct(realtime.bearish)}%</span>
+              </div>
+
+              <div className="flex items-center justify-between px-2 py-1.5 rounded-sm bg-muted/40 mb-2">
+                <span className="text-[10px] text-muted-foreground">{zh ? '综合情绪' : 'Overall'}</span>
+                <div className="flex items-center gap-2">
+                  <span className="text-[9px] text-muted-foreground tabular-nums">{zh ? '重要' : 'Key'} {realtime.important}</span>
+                  <span className={cn('text-[11px] font-semibold', directionStyle(realtime.label))}>
+                    {realtime.label} {realtime.score >= 0 ? '+' : ''}{(realtime.score * 100).toFixed(0)}
+                  </span>
+                </div>
+              </div>
+
+              {/* 来源分布 - 官方图标前置 */}
+              {realtime.sourceBreakdown.length > 0 && (
+                <div className="flex flex-wrap gap-1 mb-2">
+                  {realtime.sourceBreakdown.map(s => {
+                    const meta = getSourceIcon(s.source)
+                    return (
+                      <span key={s.source} className="inline-flex items-center gap-1 text-[9px] px-1.5 py-0.5 rounded-sm border border-border text-muted-foreground tabular-nums">
+                        <img src={meta.icon} alt="" className="w-3 h-3 rounded-sm object-contain" />
+                        {zh ? meta.zh : meta.en} {s.count}
+                      </span>
+                    )
+                  })}
+                </div>
+              )}
+
+              {/* 关键驱动 - 官方图标前置 */}
+              {realtime.topDrivers.length > 0 && (
+                <div>
+                  <div className="text-[9px] text-muted-foreground mb-1 font-medium">
+                    {zh ? '关键驱动' : 'Key Drivers'}
+                  </div>
+                  <div className="space-y-1">
+                    {realtime.topDrivers.slice(0, 3).map(d => {
+                      const meta = getSourceIcon(d.source)
+                      return (
+                        <div key={d.id} className="flex items-start gap-1.5 text-[10px]">
+                          <img src={meta.icon} alt="" className="w-3 h-3 rounded-sm object-contain shrink-0 mt-0.5" />
+                          <span className={cn('shrink-0 px-1 rounded-sm font-medium', directionStyle(d.direction))}>
+                            {d.direction === 'bullish' ? (zh ? '多' : '+') : d.direction === 'bearish' ? (zh ? '空' : '−') : '·'}
+                          </span>
+                          <span className="text-foreground line-clamp-1 flex-1">{d.title}</span>
+                        </div>
+                      )
+                    })}
+                  </div>
+                </div>
+              )}
+            </div>
+          )}
+
+          {/* ===== 定时 AI 研判区块 ===== */}
+          {summaries.length === 0 ? (
+            <div className="px-3 py-6 text-center text-[11px] text-muted-foreground">
+              {zh ? '暂无定时研判' : 'No scheduled summaries'}
+            </div>
+          ) : (
+            sessions.map(session => {
+              const list = latestBySession(session.key)
+              if (list.length === 0) return null
+              return (
+                <div key={session.key}>
+                  <div className="flex items-center gap-2 px-3 py-1.5 bg-muted/30 border-b border-border">
+                    <span className="text-[10px] font-semibold text-primary tabular-nums">{session.key}</span>
+                    <span className="text-[9px] text-muted-foreground">{session.label}</span>
+                  </div>
+                  {list.map((summary, idx) => (
+                    <div key={`${summary.index}-${idx}`} className="px-3 py-2.5">
+                      <div className="flex items-center justify-between mb-2">
+                        <div className="flex items-center gap-1.5">
+                          {/* TradingView 官方指数图标 */}
+                          <img src={INDEX_ICONS[summary.index] || INDEX_ICONS['上证指数']} alt="" className="w-4 h-4 rounded-sm" />
+                          <h3 className="text-[11px] font-semibold text-foreground">{summary.index}</h3>
+                        </div>
+                        <span className="text-[9px] text-muted-foreground tabular-nums">
+                          {new Date(summary.timestamp).toLocaleDateString('zh-CN', {
+                            timeZone: 'Asia/Shanghai', month: '2-digit', day: '2-digit',
+                          })}
+                        </span>
+                      </div>
+
+                      <div className="space-y-2">
+                        <div className="flex gap-2">
+                          <span className={cn('w-0.5 shrink-0 rounded-full', directionBar(summary.short_term.direction))} />
+                          <div className="flex-1 min-w-0">
+                            <div className="flex items-center gap-1.5 mb-0.5">
+                              <span className="text-[10px] text-muted-foreground">{zh ? '短期' : 'Short'}</span>
+                              <span className={cn('text-[9px] px-1 py-0.5 rounded-sm font-medium', directionStyle(summary.short_term.direction))}>
+                                {summary.short_term.direction}
+                              </span>
+                            </div>
+                            <p className="text-[10px] leading-relaxed text-muted-foreground">{summary.short_term.logic}</p>
+                          </div>
+                        </div>
+
+                        <div className="flex gap-2">
+                          <span className={cn('w-0.5 shrink-0 rounded-full', directionBar(summary.medium_term.direction))} />
+                          <div className="flex-1 min-w-0">
+                            <div className="flex items-center gap-1.5 mb-0.5">
+                              <span className="text-[10px] text-muted-foreground">{zh ? '中期' : 'Medium'}</span>
+                              <span className={cn('text-[9px] px-1 py-0.5 rounded-sm font-medium', directionStyle(summary.medium_term.direction))}>
+                                {summary.medium_term.direction}
+                              </span>
+                            </div>
+                            <p className="text-[10px] leading-relaxed text-muted-foreground">{summary.medium_term.logic}</p>
+                          </div>
+                        </div>
+                      </div>
+
+                      <div className="flex items-center gap-2 mt-2 pt-1.5 border-t border-border">
+                        <span className="text-[9px] text-muted-foreground">{zh ? '置信度' : 'Confidence'}</span>
+                        <div className="flex-1 h-1 bg-muted rounded-full overflow-hidden">
+                          <div className="h-full bg-primary" style={{ width: `${summary.confidence * 100}%` }} />
+                        </div>
+                        <span className="text-[9px] font-medium tabular-nums">{(summary.confidence * 100).toFixed(0)}%</span>
+                      </div>
+                    </div>
+                  ))}
+                </div>
+              )
+            })
+          )}
+        </div>
+      )}
     </div>
   )
 }

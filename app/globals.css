@@ -4,54 +4,68 @@
 
 @layer base {
   :root {
-    --background: 0 0% 100%;
-    --foreground: 240 10% 3.9%;
+    /* TradingView 浅色主题设计 token */
+    --background: 0 0% 100%;           /* #ffffff */
+    --foreground: 222 22% 12%;         /* #131722 深蓝黑 */
     --card: 0 0% 100%;
-    --card-foreground: 240 10% 3.9%;
+    --card-foreground: 222 22% 12%;
     --popover: 0 0% 100%;
-    --popover-foreground: 240 10% 3.9%;
-    --primary: 262.1 83.3% 57.8%;
-    --primary-foreground: 210 40% 98%;
-    --secondary: 240 4.8% 95.9%;
-    --secondary-foreground: 240 5.9% 10%;
-    --muted: 240 4.8% 95.9%;
-    --muted-foreground: 240 3.8% 46.1%;
-    --accent: 240 4.8% 95.9%;
-    --accent-foreground: 240 5.9% 10%;
-    --destructive: 0 84.2% 60.2%;
-    --destructive-foreground: 0 0% 98%;
-    --border: 240 5.9% 90%;
-    --input: 240 5.9% 90%;
-    --ring: 262.1 83.3% 57.8%;
-    --radius: 0.5rem;
+    --popover-foreground: 222 22% 12%;
+    --primary: 220 100% 58%;           /* #2962ff TradingView 品牌蓝 */
+    --primary-foreground: 0 0% 100%;
+    --secondary: 220 14% 96%;          /* #f4f6fa 浅灰 */
+    --secondary-foreground: 222 22% 20%;
+    --muted: 220 14% 96%;
+    --muted-foreground: 220 6% 50%;    /* #787b86 次要文字 */
+    --accent: 220 100% 96%;            /* 极浅蓝 */
+    --accent-foreground: 220 100% 40%;
+    --destructive: 4 90% 58%;
+    --destructive-foreground: 0 0% 100%;
+    --border: 220 13% 91%;             /* #e0e3eb 极细边框 */
+    --input: 220 13% 91%;
+    --ring: 220 100% 58%;
+    --radius: 0.25rem;                 /* 4px 小圆角 */
   }
 
   .dark {
-    --background: 240 10% 3.9%;
-    --foreground: 0 0% 98%;
-    --card: 240 10% 3.9%;
-    --card-foreground: 0 0% 98%;
-    --popover: 240 10% 3.9%;
-    --popover-foreground: 0 0% 98%;
-    --primary: 263.4 70% 50.4%;
-    --primary-foreground: 210 40% 98%;
-    --secondary: 240 3.7% 15.9%;
-    --secondary-foreground: 0 0% 98%;
-    --muted: 240 3.7% 15.9%;
-    --muted-foreground: 240 5% 64.9%;
-    --accent: 240 3.7% 15.9%;
-    --accent-foreground: 0 0% 98%;
-    --destructive: 0 62.8% 30.6%;
-    --destructive-foreground: 0 0% 98%;
-    --border: 240 3.7% 15.9%;
-    --input: 240 3.7% 15.9%;
-    --ring: 263.4 70% 50.4%;
+    /* TradingView 深色主题 */
+    --background: 222 18% 12%;         /* #131722 */
+    --foreground: 210 20% 92%;         /* #d1d4dc */
+    --card: 222 18% 15%;               /* #1e222d */
+    --card-foreground: 210 20% 92%;
+    --popover: 222 18% 15%;
+    --popover-foreground: 210 20% 92%;
+    --primary: 220 100% 62%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 222 14% 20%;
+    --secondary-foreground: 210 20% 92%;
+    --muted: 222 14% 20%;
+    --muted-foreground: 220 8% 58%;
+    --accent: 222 20% 22%;
+    --accent-foreground: 220 100% 70%;
+    --destructive: 4 70% 50%;
+    --destructive-foreground: 0 0% 100%;
+    --border: 222 12% 24%;             /* #2a2e39 */
+    --input: 222 12% 24%;
+    --ring: 220 100% 62%;
   }
 }
 
 @layer base {
+  html {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, 'PingFang SC', 'Microsoft YaHei', sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
   body {
     @apply bg-background text-foreground;
+    font-feature-settings: 'tnum' 1; /* 等宽数字，行情对齐 */
+  }
+
+  /* TradingView 风格：极细边框、无阴影 */
+  .tv-card {
+    @apply bg-card border border-border rounded;
   }
 }
 
@@ -60,25 +74,55 @@
     text-wrap: balance;
   }
 
+  /* ===== Material Design 3 组件工具类 ===== */
+  /* MD3 Surface：容器表面，桌面端细边框，移动端保留轻微 elevation */
+  .md3-surface {
+    @apply bg-card border border-border;
+  }
+
+  /* MD3 Elevation level 1：顶栏轻微投影 */
+  .md3-elevation-1 {
+    box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.08), 0 1px 3px 1px rgba(0, 0, 0, 0.04);
+  }
+
+  /* MD3 触控涟漪反馈：移动端点击态 */
+  @media (max-width: 767px) {
+    .md3-tab:active,
+    .md3-surface button:active {
+      background-color: hsl(var(--primary) / 0.12);
+    }
+  }
+
+  /* MD3 安全区：适配刘海屏/底部手势条 */
+  .md3-safe-bottom {
+    padding-bottom: env(safe-area-inset-bottom, 0);
+  }
+
   /* 新闻卡片高亮脉冲效果 */
   @keyframes highlight-pulse {
     0%, 100% {
-      box-shadow: 0 0 0 0 rgba(139, 92, 246, 0.4);
+      box-shadow: 0 0 0 0 rgba(41, 98, 255, 0.4);
     }
     50% {
-      box-shadow: 0 0 30px 10px rgba(139, 92, 246, 0.2);
+      box-shadow: 0 0 24px 8px rgba(41, 98, 255, 0.15);
     }
   }
 
   .highlight-pulse {
     animation: highlight-pulse 2s ease-in-out;
   }
+
+  /* TradingView 等宽数字 */
+  .tv-num {
+    font-variant-numeric: tabular-nums;
+    font-feature-settings: 'tnum';
+  }
 }
 
-/* 自定义滚动条 */
+/* TradingView 风格细滚动条 */
 ::-webkit-scrollbar {
-  width: 8px;
-  height: 8px;
+  width: 6px;
+  height: 6px;
 }
 
 ::-webkit-scrollbar-track {
@@ -86,18 +130,18 @@
 }
 
 ::-webkit-scrollbar-thumb {
-  background: #cbd5e1;
-  border-radius: 4px;
+  background: #d1d4dc;
+  border-radius: 3px;
 }
 
 ::-webkit-scrollbar-thumb:hover {
-  background: #94a3b8;
+  background: #9598a1;
 }
 
 .dark ::-webkit-scrollbar-thumb {
-  background: #475569;
+  background: #363a45;
 }
 
 .dark ::-webkit-scrollbar-thumb:hover {
-  background: #64748b;
+  background: #4a4e5a;
 }

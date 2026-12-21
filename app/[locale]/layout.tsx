@@ -51,6 +51,12 @@ export default async function LocaleLayout({
   return (
     <html lang={locale} suppressHydrationWarning>
       <body>
+        {/* 首屏前应用字号缩放，避免闪烁；显示值默认 100%（实际 zoom 1.1） */}
+        <script
+          dangerouslySetInnerHTML={{
+            __html: `try{var v=parseInt(localStorage.getItem('perps-font-zoom'),10);if(isNaN(v)||v<80||v>150)v=100;document.documentElement.style.zoom=String(v/100*1.1)}catch(e){}`,
+          }}
+        />
         <ThemeProvider attribute="class" defaultTheme="system" enableSystem>
           <NextIntlClientProvider locale={locale} messages={messages}>
             <div className="min-h-screen bg-gray-50 dark:bg-gray-950">

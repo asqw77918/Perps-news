@@ -28,11 +28,14 @@ export abstract class BaseCollector {
   }
 
   /**
-   * 生成唯一ID
+   * 生成唯一ID（SHA-256 哈希，避免 base64 前缀截断导致的碰撞）
+   * 例：wallstreetcn 前缀恰好 12 字符，base64 前 16 位完全相同，会让整批新闻被去重成 1 条
    */
   protected generateId(source: string, title: string, time: string): string {
-    const hash = Buffer.from(`${source}-${title}-${time}`).toString('base64')
-    return hash.substring(0, 16)
+    const hash = require('crypto').createHash('sha256')
+      .update(`${source}-${title}-${time}`)
+      .digest('hex')
+    return hash.substring(0, 20)
   }
 
   /**

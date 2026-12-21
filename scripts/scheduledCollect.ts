@@ -5,11 +5,16 @@ config({ path: resolve(process.cwd(), '.env.local') })
 
 import { CCTVCollector } from '../lib/collectors/cctv'
 import { FedCollector } from '../lib/collectors/fed'
+import { CLSCollector } from '../lib/collectors/cls'
+import { Jin10Collector } from '../lib/collectors/jin10'
+import { WallstreetCNCollector } from '../lib/collectors/wallstreetcn'
+import { SinaFeedCollector } from '../lib/collectors/sinaFeed'
+import { EastmoneyCollector } from '../lib/collectors/eastmoney'
 import { NewsAnalyzer } from '../lib/analyzers/newsAnalyzer'
 import { SummaryAnalyzer } from '../lib/analyzers/summaryAnalyzer'
 import { FileStore } from '../lib/storage/fileStore'
 import { RawNews } from '../lib/types/news'
-import { SinaFinanceClient } from '../lib/indices/sinaFinance'
+import { IndexClient } from '../lib/indices/indexClient'
 import { IndexSymbol } from '../lib/types/indices'
 
 /**
@@ -24,17 +29,21 @@ import { IndexSymbol } from '../lib/types/indices'
 const store = new FileStore()
 const newsAnalyzer = new NewsAnalyzer()
 const summaryAnalyzer = new SummaryAnalyzer()
-const sinaFinance = new SinaFinanceClient()
+const indexClient = new IndexClient()
 
 const collectors = [
-  new CCTVCollector(),        // 中国新闻网 - 稳定 ✅ (2026年最新数据)
+  new CCTVCollector(),        // 中国新闻网 - 稳定 ✅
   new FedCollector(),         // 美联储 - 官方源 ✅
-  // new SinaCollector(),     // ❌ RSS源已失效（2018年停更）
+  new CLSCollector(),         // 财联社电报 - 新签名端点 ✅
+  new Jin10Collector(),       // 金十快讯 - 标识头 ✅
+  new WallstreetCNCollector(),// 华尔街见闻快讯 ✅
+  new SinaFeedCollector(),    // 新浪财经 7x24 ✅
+  new EastmoneyCollector(),   // 东方财富快讯 ✅
   // new XinhuaCollector(),   // ❌ RSS源已失效（2022年旧数据）
 ]
 
-// 需要获取的指数
-const INDICES_TO_TRACK: IndexSymbol[] = ['CSI500', 'NASDAQ']
+// 需要获取的指数（新浪主 / 腾讯备双源容灾）
+const INDICES_TO_TRACK: IndexSymbol[] = ['SZSE', 'SSE', 'NASDAQ', 'STAR50', 'CSI500', 'CSI1000']
 
 // 新闻来源权重（与API保持一致）
 const SOURCE_WEIGHTS: Record<string, number> = {
@@ -167,7 +176,7 @@ async function updateIndices() {
   console.log('[Indices] Updating market indices...')
 
   try {
-    const indices = await sinaFinance.getMultipleIndices(INDICES_TO_TRACK)
+    const indices = await indexClient.getMultipleIndices(INDICES_TO_TRACK)
     await store.saveIndices(indices)
 
     console.log('[Indices] Updated indices:')
@@ -260,10 +269,61 @@ async function analyzeNews() {
   }
 }
 
+/**
+ * PushPlus 微信推送：汇总 Markdown + 网页链接
+ */
+async function pushToPushPlus(summaries: any[], period: string) {
+  const token = process.env.PUSHPLUS_TOKEN
+  if (!token) {
+    console.log('[PushPlus] PUSHPLUS_TOKEN 未配置，跳过推送')
+    return
+  }
+
+  const siteUrl = process.env.PUBLIC_SITE_URL || 'https://perps-news.vercel.app'
+  const periodLabel = period === '07:30' ? '盘前研判' : '盘中研判'
+  const lines: string[] = [
+    `## 📊 市场综合研判 · ${periodLabel}（${period}）`,
+    `> 生成时间：${new Date().toLocaleString('zh-CN', { timeZone: 'Asia/Shanghai' })}`,
+    '',
+  ]
+
+  for (const s of summaries) {
+    lines.push(`### ${s.index}（置信度 ${(s.confidence * 100).toFixed(0)}%）`)
+    lines.push(`- **短期（${s.short_term.direction}）**：${s.short_term.logic}`)
+    lines.push(`- **中期（${s.medium_term.direction}）**：${s.medium_term.logic}`)
+    lines.push('')
+  }
+
+  lines.push(`---`)
+  lines.push(`[🔗 打开实时看盘页面](${siteUrl})`)
+  lines.push('')
+  lines.push(`> 本内容由 AI 生成，仅供参考，不构成投资建议。`)
+
+  try {
+    const res = await fetch('http://www.pushplus.plus/send', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({
+        token,
+        title: `📊 市场研判 ${period} · ${new Date().toLocaleDateString('zh-CN', { timeZone: 'Asia/Shanghai' })}`,
+        content: lines.join('\n'),
+        template: 'markdown',
+      }),
+    })
+    const result = await res.json()
+    if (result?.code === 200) {
+      console.log('[PushPlus] 推送成功')
+    } else {
+      console.error('[PushPlus] 推送失败:', JSON.stringify(result))
+    }
+  } catch (error) {
+    console.error('[PushPlus] 推送异常:', error)
+  }
+}
+
 async function generateSummaries() {
   console.log('[Summary] Generating market impact summaries...')
 
-  // 改为获取最近48小时的新闻，与页面显示逻辑保持一致
   const news = await store.getRecentNews(48)
   const analyses = await store.loadAnalyses()
 
@@ -273,17 +333,16 @@ async function generateSummaries() {
   }
 
   const indices: Array<'中证指数' | '纳斯达克指数'> = ['中证指数', '纳斯达克指数']
-  // 使用 UTC 小时判断，因为 GitHub Actions 运行在 UTC 时区
-  // UTC 2:00 = 北京 10:00 (早上汇总)
-  // UTC 14:00 = 北京 22:00 (晚上汇总)
+  // GitHub Actions 运行于 UTC：
+  // UTC 23:30(周一~周五) = 北京 07:30；UTC 06:30 = 北京 14:30
   const utcHour = new Date().getUTCHours()
-  const period = utcHour < 8 ? '10:00' : '22:00' as '10:00' | '22:00'
+  const period = utcHour >= 22 || utcHour < 12 ? '07:30' : '14:30'
 
   const summaries = []
 
   for (const index of indices) {
     try {
-      const summary = await summaryAnalyzer.summarize(news, analyses, index, period)
+      const summary = await summaryAnalyzer.summarize(news, analyses, index, period as any)
       summaries.push(summary)
       console.log(`[Summary] ✓ ${index}`)
     } catch (error) {
@@ -296,6 +355,8 @@ async function generateSummaries() {
   if (summaries.length > 0) {
     await store.saveSummaries(summaries)
     console.log(`[Summary] Saved ${summaries.length} summaries`)
+    // 汇总任务末尾：推送到微信
+    await pushToPushPlus(summaries, period)
   }
 }
 
@@ -323,11 +384,11 @@ async function main() {
       await collectNews()
       await updateIndices()
       await analyzeNews()
-      // 只在10:00和22:00生成汇总
-      // GitHub Actions 运行在 UTC 时区
-      // UTC 2:00 = 北京 10:00, UTC 14:00 = 北京 22:00
+      // 仅在工作流定时窗口生成汇总（UTC 23:30=北京07:30 / UTC 06:30=北京14:30）
+      // workflow_dispatch 手动触发时可通过 SUMMARY=1 强制生成
       const utcHour = new Date().getUTCHours()
-      if (utcHour === 2 || utcHour === 14) {
+      const isSummaryWindow = utcHour === 23 || utcHour === 6
+      if (isSummaryWindow || process.env.SUMMARY === '1') {
         console.log(`[Summary] Scheduled summary time detected (UTC ${utcHour}:00)`)
         await generateSummaries()
       } else {

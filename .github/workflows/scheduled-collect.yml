@@ -1,7 +1,12 @@
 name: Scheduled News Collection
 
 on:
-  workflow_dispatch: # 仅允许手动触发，已禁用自动任务调度
+  schedule:
+    # 北京时间周一至周五 07:30 = UTC 23:30（前一天）
+    - cron: '30 23 * * 0-4'
+    # 北京时间周一至周五 14:30 = UTC 06:30（当天）
+    - cron: '30 6 * * 1-5'
+  workflow_dispatch: # 允许手动触发
 
 permissions:
   contents: write  # 授予推送权限
@@ -34,6 +39,8 @@ jobs:
           OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
           AI_API_ENDPOINT: ${{ secrets.AI_API_ENDPOINT }}
           AI_MODEL: ${{ secrets.AI_MODEL }}
+          PUSHPLUS_TOKEN: ${{ secrets.PUSHPLUS_TOKEN }}
+          PUBLIC_SITE_URL: ${{ secrets.PUBLIC_SITE_URL }}
         run: |
           echo "开始采集新闻..."
           npm run collect

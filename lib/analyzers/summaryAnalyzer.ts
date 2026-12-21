@@ -22,7 +22,7 @@ export class SummaryAnalyzer {
     news: RawNews[],
     analyses: NewsAnalysis[],
     index: '中证指数' | '纳斯达克指数',
-    period: '10:00' | '22:00'
+    period: '07:30' | '14:30' | '10:00' | '22:00'
   ): Promise<IndexSummary> {
     const relevantAnalyses = this.filterRelevantAnalyses(analyses, index)
     const prompt = this.buildPrompt(news, relevantAnalyses, index)
