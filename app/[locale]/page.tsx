@@ -77,43 +77,57 @@ export function generateStaticParams() {
 export default async function HomePage({ params: { locale } }: { params: { locale: string } }) {
   setRequestLocale(locale)
   const newsData = await getNewsData()
+  const feedCount = newsData.filter(item => FEED_SOURCES.includes(item.news.source)).length
+  const extraCount = newsData.length - feedCount
 
   return (
     <>
       <MarketTicker locale={locale} />
 
       {/* MD3 移动端：仅快讯区纵向滚动；桌面端恢复 7/3 两栏 */}
-      <main className="container mx-auto flex-1 min-h-0 flex flex-col lg:grid lg:grid-cols-10 lg:gap-4 lg:overflow-hidden lg:px-4 lg:pt-3">
+      <main className="container mx-auto flex-1 min-h-0 flex flex-col lg:grid lg:grid-cols-10 lg:gap-4 lg:overflow-hidden lg:px-4 lg:py-3">
         {/* 快讯：移动端在前，flex-1 主滚动区 */}
         <section className="flex-1 min-h-0 flex flex-col px-3 lg:col-span-7 lg:min-h-0 lg:px-0 order-1 lg:order-1" aria-label="实时快讯">
           <div className="shrink-0 flex items-center justify-between mb-2">
             <div className="flex items-center gap-2">
-              <span className="inline-block w-0.5 h-3.5 rounded-full bg-primary" />
-              <h2 className="text-[15px] md:text-base font-semibold text-foreground">
+              <span className="inline-block w-1 h-4 rounded-full bg-primary" />
+              <h2 className="text-[15px] md:text-base font-semibold text-foreground tracking-tight">
                 {locale === 'zh' ? '实时快讯' : 'Live Feed'}
               </h2>
-              <span className="text-[10px] text-muted-foreground tabular-nums">
-                {newsData.length}
+              <span
+                className="text-[11px] font-medium text-muted-foreground bg-secondary px-1.5 py-0.5 rounded-md tabular-nums"
+                title={
+                  extraCount > 0
+                    ? (locale === 'zh'
+                        ? `五大快讯来源 ${feedCount} 条，另含央视/美联储等权威来源 ${extraCount} 条`
+                        : `${feedCount} feed items plus ${extraCount} official items`)
+                    : undefined
+                }
+              >
+                {feedCount}
+                {extraCount > 0 && (
+                  <span className="opacity-70 ml-0.5">+{extraCount}</span>
+                )}
               </span>
             </div>
-            <span className="text-[10px] text-muted-foreground hidden sm:inline">
+            <span className="text-[11px] text-muted-foreground hidden sm:inline">
               {locale === 'zh' ? '财联社 · 金十 · 华尔街见闻 · 新浪 · 东财' : 'CLS · Jin10 · WSCN · Sina · EastMoney'}
             </span>
           </div>
-          <div className="flex-1 min-h-0 overflow-y-auto overscroll-contain rounded-[16px]">
+          <div className="flex-1 min-h-0 overflow-y-auto overscroll-contain rounded-[14px] border border-border bg-card">
             <NewsFeed items={newsData} locale={locale} />
           </div>
         </section>
 
         {/* 市场影响：移动端在下，160px 常驻（20% 空间） */}
-        <aside className="shrink-0 h-40 px-3 pb-2 lg:col-span-3 lg:h-auto lg:min-h-0 lg:px-0 lg:pb-3 order-2 lg:order-2" aria-label="市场影响汇总">
-          <div className="h-full rounded-[16px] overflow-y-auto overscroll-contain">
+        <aside className="shrink-0 h-44 px-3 pb-2 pt-2 lg:pt-0 lg:col-span-3 lg:h-auto lg:min-h-0 lg:px-0 lg:pb-0 order-2 lg:order-2" aria-label="市场影响汇总">
+          <div className="h-full rounded-[14px] overflow-y-auto overscroll-contain border border-border bg-card">
             <SummaryPanel locale={locale} />
           </div>
         </aside>
       </main>
 
-      {/* 反黑横幅免责声明：横跨整个页面宽度（在 container 之外） */}
+      {/* 跟随主题的柔和免责声明页脚 */}
       <Disclaimer />
     </>
   )

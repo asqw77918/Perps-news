@@ -7,16 +7,15 @@ import { useEffect, useRef, useState } from 'react'
  * - 桌面：鼠标滑移展开滑块（延迟关闭）
  * - 触屏：点击展开 / 点击"完成"或面板外部关闭（不绑定 hover，避免触屏误触与粘滞）
  * - 图标：Tabler Icons 官方 text-size.svg，CSS mask 渲染跟随主题色
- * - 基准语义：页面视觉 110% 定义为新基准 100%（按钮显示 100% 时视觉不变）
- *   滑块显示值 80-150%，实际 zoom = 显示值/100 × 1.1（即真实 88%-165%）
+ * - 基准语义：滑块显示值 80-150% 即实际 zoom；显示 100% = zoom 1.0（不放大 h-[100dvh]，消除外层滚动条）
  * - 拖动实时生效，localStorage 持久化显示值
  * - 通过 html 的 zoom 全局缩放（页面大量固定 px，改根字号无效）
  */
 const MIN = 80
 const MAX = 150
-const DEFAULT = 100        // 显示值 100% = 视觉基准 110%
+const DEFAULT = 100        // 显示值 100% = zoom 1.0
 const CENTER = 100         // 轨道中点对应的字体值
-const BASE_ZOOM = 1.1      // 视觉基准：显示 100% 时实际 zoom 1.1
+const BASE_ZOOM = 1.0      // 不放大 100dvh，避免外层多出滚动条
 const STORAGE_KEY = 'perps-font-zoom'
 const CLOSE_DELAY_MS = 600   // 桌面鼠标移出后的宽限时间
 
@@ -95,7 +94,7 @@ export default function FontSizeButton({ locale }: { locale: string }) {
     } catch { /* localStorage 不可用时用默认值 */ }
   }, [])
 
-  // 应用缩放：显示值映射到实际 zoom（显示 100% → 视觉 110%）
+  // 应用缩放：显示值直接等于 zoom（显示 100% → zoom 1.0）
   useEffect(() => {
     document.documentElement.style.zoom = String((value / 100) * BASE_ZOOM)
   }, [value])

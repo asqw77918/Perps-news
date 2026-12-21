@@ -142,6 +142,22 @@
     animation: highlight-pulse 2s ease-in-out;
   }
 
+  /* 快讯列表项轻盈淡入动画 */
+  @keyframes news-fade-in {
+    from {
+      opacity: 0;
+      transform: translateY(4px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  .news-item-enter {
+    animation: news-fade-in 0.24s ease-out;
+  }
+
   /* TradingView 等宽数字 */
   .tv-num {
     font-variant-numeric: tabular-nums;
@@ -149,10 +165,10 @@
   }
 }
 
-/* TradingView 风格细滚动条 */
+/* 细滚动条：柔和视觉，降低双栏滚动噪声 */
 ::-webkit-scrollbar {
-  width: 6px;
-  height: 6px;
+  width: 5px;
+  height: 5px;
 }
 
 ::-webkit-scrollbar-track {
@@ -160,12 +176,12 @@
 }
 
 ::-webkit-scrollbar-thumb {
-  background: #d1d4dc;
-  border-radius: 3px;
+  background: #dce0e6;
+  border-radius: 9999px;
 }
 
 ::-webkit-scrollbar-thumb:hover {
-  background: #9598a1;
+  background: #b0b6c2;
 }
 
 .dark ::-webkit-scrollbar-thumb {
@@ -173,5 +189,5 @@
 }
 
 .dark ::-webkit-scrollbar-thumb:hover {
-  background: #4a4e5a;
+  background: #4e5363;
 }
