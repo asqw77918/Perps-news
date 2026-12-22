@@ -1,5 +1,6 @@
 import { NextResponse } from 'next/server'
 import { getRecentNews, getAnalyses, getDataBuildTime } from '@/lib/data/staticData'
+import { maybeTriggerAutoRefresh } from '@/lib/autoRefresh'
 
 // 即时情绪关键词（无需 AI，纯规则计算，可实时刷新）
 const BULLISH_WORDS = ['上涨', '涨', '利好', '突破', '创新高', '增长', '回升', '反弹', '降息', '降准', '刺激', '利好', '买入', '增持', '超预期', '复苏', '走强', '拉升', '涨停', 'bullish', 'surge', 'rally', 'gain']
@@ -92,6 +93,9 @@ export async function GET() {
         .map(([source, count]) => ({ source, count }))
         .sort((a, b) => b.count - a.count),
     }
+
+    // 访问触发兜底：数据过期时自动 dispatch 采集工作流（未配置 token 时直接跳过）
+    await maybeTriggerAutoRefresh()
 
     return NextResponse.json(result, {
       headers: { 'Cache-Control': 'no-store, max-age=0' },

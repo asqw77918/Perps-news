@@ -161,6 +161,15 @@ curl -X POST \
 
 `GITHUB_TOKEN` 需为具备 `Actions: Read and write` 权限的 PAT（不要写进仓库，放在外部定时器的环境变量中）。
 
+### 访问触发自动刷新（已内置）
+
+当 GitHub `schedule` 不投递时，站点自身也会兜底：`/api/realtime` 检测到数据超过 35 分钟未更新，且最近 25 分钟没有采集任务运行时，会自动调用 `workflow_dispatch` 触发采集（若处于 07:30 / 14:30 研判窗口且当日该时段研判缺失，会附带 `force_summary`）。需要在 Vercel 项目环境变量中配置：
+
+| 变量 | 说明 |
+|------|------|
+| `GITHUB_DISPATCH_TOKEN` | 具备 `Actions: Read and write` 的 GitHub PAT，仅服务端读取，不要加 `NEXT_PUBLIC_` 前缀 |
+| `GITHUB_REPO` | 仓库全名，默认 `asqw77918/Perps-news` |
+
 ---
 
 ## 🗂️ 项目结构

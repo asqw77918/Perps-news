@@ -78,6 +78,8 @@
 > 汇总任务由工作流根据 `github.event.schedule` 精确传入 `SUMMARY=1`，不依赖分钟窗口。`workflow_dispatch` 支持手动触发，勾选 `force_summary` 可强制生成并测试推送。
 >
 > 若 GitHub `schedule` 仍不触发，可用 `scripts/trigger-workflow.sh` 配合 NAS/Docker/外部 cron 定时调用 `workflow_dispatch` 兜底（需要具备 Actions 写权限的 PAT）。
+>
+> 站点内置访问触发兜底：`/api/realtime` 在数据超过 35 分钟未更新时自动调用 `workflow_dispatch` 触发采集。需在 Vercel 环境变量配置 `GITHUB_DISPATCH_TOKEN`（Actions 写权限 PAT，仅服务端使用）与 `GITHUB_REPO`（默认 `asqw77918/Perps-news`）。
 
 ---
 
