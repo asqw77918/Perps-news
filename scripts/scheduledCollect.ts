@@ -12,10 +12,12 @@ import { SinaFeedCollector } from '../lib/collectors/sinaFeed'
 import { EastmoneyCollector } from '../lib/collectors/eastmoney'
 import { NewsAnalyzer } from '../lib/analyzers/newsAnalyzer'
 import { SummaryAnalyzer } from '../lib/analyzers/summaryAnalyzer'
+import { generateRuleSummaries } from '../lib/analyzers/ruleSummary'
 import { FileStore } from '../lib/storage/fileStore'
 import { RawNews } from '../lib/types/news'
 import { IndexClient } from '../lib/indices/indexClient'
 import { IndexSymbol } from '../lib/types/indices'
+import { IndexSummary } from '../lib/types/analysis'
 
 /**
  * 定时采集脚本
@@ -327,21 +329,22 @@ async function generateSummaries() {
   const news = await store.getRecentNews(48)
   const analyses = await store.loadAnalyses()
 
+  const indices: Array<'中证指数' | '纳斯达克指数'> = ['中证指数', '纳斯达克指数']
+  // 用北京时间判定：UTC 23:30→北京 07:30；UTC 06:30→北京 14:30
+  const beijingHour = (new Date().getUTCHours() + 8) % 24
+  const period: '07:30' | '14:30' = beijingHour < 12 ? '07:30' : '14:30'
+
+  // AI 不可用时（端点 404 / 无 key / 无分析结果）用规则降级，保证推送不中断
   if (analyses.length === 0) {
-    console.log('[Summary] No analyses available')
+    console.log('[Summary] No AI analyses available, using rule-based fallback')
+    const fallback = generateRuleSummaries(news, [], period)
+    await store.saveSummaries(fallback)
+    console.log(`[Summary] Saved ${fallback.length} rule-based summaries`)
+    await pushToPushPlus(fallback, period)
     return
   }
 
-  const indices: Array<'中证指数' | '纳斯达克指数'> = ['中证指数', '纳斯达克指数']
-  // GitHub Actions 运行于 UTC：
-  // UTC 23:30(周一~周五) = 北京 07:30；UTC 06:30 = 北京 14:30
-  const utcHour = new Date().getUTCHours()
-  // 用北京时间判定：UTC 23:30→北京 07:30；UTC 06:30→北京 14:30
-  // 旧逻辑 utcHour<12 会把 UTC 06:30 误判为 07:30
-  const beijingHour = (utcHour + 8) % 24
-  const period = beijingHour < 12 ? '07:30' : '14:30'
-
-  const summaries = []
+  const summaries: IndexSummary[] = []
 
   for (const index of indices) {
     try {
@@ -353,6 +356,14 @@ async function generateSummaries() {
     }
 
     await new Promise(resolve => setTimeout(resolve, 2000))
+  }
+
+  // AI 全部失败 → 规则降级补齐缺失的指数，保证始终有内容可推
+  if (summaries.length < indices.length) {
+    const missing = indices.filter(idx => !summaries.some(s => s.index === idx))
+    console.log(`[Summary] AI failed for ${missing.length} index(es), using rule-based fallback: ${missing.join(', ')}`)
+    const fallback = generateRuleSummaries(news, analyses, period).filter(s => missing.includes(s.index))
+    summaries.push(...fallback)
   }
 
   if (summaries.length > 0) {
