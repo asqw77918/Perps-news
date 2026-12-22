@@ -124,51 +124,33 @@ npm run build && npm run start
 
 ## ⏰ 定时任务
 
-`.github/workflows/scheduled-collect.yml` 已配置以下 UTC cron（刻意避开整点/半点，降低 GitHub 调度延迟与丢弃概率）：
+当前主调度使用 **Vercel Schedules**（`vercel.json` 的 `schedules` 字段，时区 `Asia/Shanghai`，Hobby 计划支持每 15 分钟一次、15 分钟抖动窗口，无需服务器或 NAS）。Vercel 定时向 `/api/cron/collect`、`/api/cron/summary` 发送带 `CRON_SECRET` 的 POST 请求，路由再调用 GitHub `workflow_dispatch` 触发采集，形成“Vercel 定时 → GitHub Actions 采集 → 提交 data → Vercel 部署 → PushPlus 推送”的闭环。
 
-| cron | 北京时间 | 用途 |
-|------|----------|------|
-| `30 23 * * 0-4` | 周一至周五 07:30 | 盘前研判 + 微信推送 |
-| `30 6 * * 1-5` | 周一至周五 14:30 | 盘中研判 + 微信推送 |
-| `12,42 1,2,3 * * 1-5` | 周一至周五 09:12–11:42 每 30 分钟 | A 股上午盘中采集 |
-| `12,42 5,6,7 * * 1-5` | 周一至周五 13:12–15:42 每 30 分钟 | A 股下午盘中采集 |
-| `12 0,4,8,9,...,23 * * 1-5` | 其余时段每小时 :12 | 常规/美股时段采集 |
+| 计划名 | cron（北京时间） | 用途 |
+|--------|------------------|------|
+| `summary-morning` | `30 7 * * 1-5` | 盘前研判 + 微信推送 |
+| `summary-afternoon` | `30 14 * * 1-5` | 盘中研判 + 微信推送 |
+| `collect-intraday-am` | `12,42 9-11 * * 1-5` | A 股上午盘中每 30 分钟采集 |
+| `collect-intraday-pm` | `12,42 13-15 * * 1-5` | A 股下午盘中每 30 分钟采集 |
+| `collect-hourly` | `12 0-8,12,16-23 * * 1-5` | 其余时段每小时采集（含美股时段） |
 
-汇总任务由工作流根据 `github.event.schedule` 精确传入 `SUMMARY=1`，不依赖脚本内的分钟窗口，调度延迟到整点之后也不会漏推或误推。`workflow_dispatch` 支持手动触发，勾选 `force_summary` 可强制生成研判并测试推送。工作流采集后自动 commit `data/*.json`，并可选触发 Vercel 部署。
+> Hobby 计划的 Schedules 有最多 15 分钟抖动（例如 07:30 的推送可能在 07:30–07:45 之间执行）。`.github/workflows/scheduled-collect.yml` 里的 GitHub `schedule` 保留为冗余配置，并在 `workflow_dispatch` 携带 `force_summary` 时强制生成研判。
 
-### 外部 cron 兜底（GitHub 调度未触发时）
-
-若 Actions 长时间没有 `schedule` 运行记录，可用 NAS / Docker / cron-job.org 等外部定时器调用 GitHub `workflow_dispatch` API 兜底：
-
-```bash
-# 普通采集
-GITHUB_TOKEN=ghp_xxx ./scripts/trigger-workflow.sh
-
-# 强制生成研判并推送微信
-GITHUB_TOKEN=ghp_xxx ./scripts/trigger-workflow.sh --summary
-```
-
-等价 curl：
-
-```bash
-curl -X POST \
-  -H "Authorization: Bearer $GITHUB_TOKEN" \
-  -H "Accept: application/vnd.github+json" \
-  -H "Content-Type: application/json" \
-  https://api.github.com/repos/asqw77918/Perps-news/actions/workflows/scheduled-collect.yml/dispatches \
-  -d '{"ref":"main"}'
-```
-
-`GITHUB_TOKEN` 需为具备 `Actions: Read and write` 权限的 PAT（不要写进仓库，放在外部定时器的环境变量中）。
-
-### 访问触发自动刷新（已内置）
-
-当 GitHub `schedule` 不投递时，站点自身也会兜底：`/api/realtime` 检测到数据超过 35 分钟未更新，且最近 25 分钟没有采集任务运行时，会自动调用 `workflow_dispatch` 触发采集（若处于 07:30 / 14:30 研判窗口且当日该时段研判缺失，会附带 `force_summary`）。需要在 Vercel 项目环境变量中配置：
+### 需要配置的 Vercel 环境变量
 
 | 变量 | 说明 |
 |------|------|
-| `GITHUB_DISPATCH_TOKEN` | 具备 `Actions: Read and write` 的 GitHub PAT，仅服务端读取，不要加 `NEXT_PUBLIC_` 前缀 |
+| `GITHUB_DISPATCH_TOKEN` | 具备 `Actions: Read and write` 的 GitHub PAT（建议使用仅授权本仓库的 fine-grained token），仅服务端读取，不要加 `NEXT_PUBLIC_` 前缀 |
 | `GITHUB_REPO` | 仓库全名，默认 `asqw77918/Perps-news` |
+| `CRON_SECRET` | 至少 16 位随机字符串，用于校验 `/api/cron/*` 请求，Vercel 调度会自动携带 `Authorization: Bearer <CRON_SECRET>` |
+
+### 访问触发自动刷新（已内置）
+
+即使定时任务未触发或延迟，`/api/realtime` 检测到数据超过 35 分钟未更新、且最近 25 分钟没有采集任务运行时，也会自动调用 `workflow_dispatch` 触发采集（处于 07:30 / 14:30 研判窗口且当日研判缺失时自动附带 `force_summary`）。
+
+### 可选：外部 cron 兜底
+
+如不依赖 Vercel Schedules，也可用 NAS/Docker/cron-job.org 调用 `scripts/trigger-workflow.sh`（支持 `--summary`）直接触发 GitHub Actions；仅作为第三层兜底，正常无需使用。
 
 ---
 

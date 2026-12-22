@@ -1,4 +1,5 @@
 import { getDataBuildTime, getSummaries } from '@/lib/data/staticData'
+import { dispatchWorkflow } from '@/lib/githubDispatch'
 
 /**
  * 服务端自动刷新兜底
@@ -91,17 +92,11 @@ export async function maybeTriggerAutoRefresh(): Promise<void> {
       }
     }
 
-    const body: Record<string, unknown> = { ref: 'main' }
-    if (summaryDue) body.inputs = { force_summary: 'true' }
-
-    const res = await ghFetch(`/repos/${REPO}/actions/workflows/${WORKFLOW_FILE}/dispatches`, token, {
-      method: 'POST',
-      body: JSON.stringify(body),
-    })
-    if (res.ok) {
+    const result = await dispatchWorkflow({ forceSummary: summaryDue })
+    if (result.ok) {
       console.log(`[AutoRefresh] workflow dispatched (stale=${stale}, summaryDue=${summaryDue})`)
     } else {
-      console.error(`[AutoRefresh] dispatch failed: ${res.status}`)
+      console.error(`[AutoRefresh] dispatch failed: ${result.status} ${result.error}`)
     }
   } catch (error) {
     console.error('[AutoRefresh] error:', error instanceof Error ? error.message : error)

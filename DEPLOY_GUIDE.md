@@ -65,21 +65,21 @@
 
 ## 四、定时任务说明
 
-`.github/workflows/scheduled-collect.yml` 已配置以下 UTC cron（避开整点/半点）：
+主调度使用 **Vercel Schedules**（`vercel.json` 的 `schedules`，时区 `Asia/Shanghai`，Hobby 支持每 15 分钟一次、15 分钟抖动），定时 POST `/api/cron/collect` 或 `/api/cron/summary`，由路由调用 GitHub `workflow_dispatch`：
 
-| cron | 北京时间 | 用途 |
-|------|----------|------|
-| `30 23 * * 0-4` | 周一至周五 07:30 | 盘前研判 + 推送 |
-| `30 6 * * 1-5` | 周一至周五 14:30 | 盘中研判 + 推送 |
-| `12,42 1,2,3 * * 1-5` | 周一至周五 09:12–11:42 | 上午盘中每 30 分钟采集 |
-| `12,42 5,6,7 * * 1-5` | 周一至周五 13:12–15:42 | 下午盘中每 30 分钟采集 |
-| `12 0,4,8,9,...,23 * * 1-5` | 其余时段每小时 :12 | 常规/美股时段采集 |
+| 计划名 | cron（北京时间） | 用途 |
+|--------|------------------|------|
+| `summary-morning` | `30 7 * * 1-5` | 盘前研判 + 推送 |
+| `summary-afternoon` | `30 14 * * 1-5` | 盘中研判 + 推送 |
+| `collect-intraday-am` | `12,42 9-11 * * 1-5` | 上午盘中每 30 分钟采集 |
+| `collect-intraday-pm` | `12,42 13-15 * * 1-5` | 下午盘中每 30 分钟采集 |
+| `collect-hourly` | `12 0-8,12,16-23 * * 1-5` | 常规/美股时段每小时采集 |
 
-> 汇总任务由工作流根据 `github.event.schedule` 精确传入 `SUMMARY=1`，不依赖分钟窗口。`workflow_dispatch` 支持手动触发，勾选 `force_summary` 可强制生成并测试推送。
+> 需要 Vercel 环境变量：`GITHUB_DISPATCH_TOKEN`（Actions 写权限 PAT，建议 fine-grained）、`GITHUB_REPO`（默认 `asqw77918/Perps-news`）、`CRON_SECRET`（校验 `/api/cron/*` 请求）。
 >
-> 若 GitHub `schedule` 仍不触发，可用 `scripts/trigger-workflow.sh` 配合 NAS/Docker/外部 cron 定时调用 `workflow_dispatch` 兜底（需要具备 Actions 写权限的 PAT）。
+> `.github/workflows/scheduled-collect.yml` 的 GitHub `schedule` 作为冗余保留；`workflow_dispatch` 勾选 `force_summary` 可强制生成并测试推送。`scripts/trigger-workflow.sh` 可作为可选的外部 cron 兜底。
 >
-> 站点内置访问触发兜底：`/api/realtime` 在数据超过 35 分钟未更新时自动调用 `workflow_dispatch` 触发采集。需在 Vercel 环境变量配置 `GITHUB_DISPATCH_TOKEN`（Actions 写权限 PAT，仅服务端使用）与 `GITHUB_REPO`（默认 `asqw77918/Perps-news`）。
+> 站点内置访问触发兜底：`/api/realtime` 在数据超过 35 分钟未更新时也会自动调用 `workflow_dispatch` 触发采集。
 
 ---
 
