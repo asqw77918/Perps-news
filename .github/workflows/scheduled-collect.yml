@@ -3,18 +3,21 @@ name: Scheduled News Collection
 on:
   schedule:
     # ===== 微信推送汇总：北京时间 07:30 / 14:30 =====
-    # 北京 07:30 = UTC 23:30（前一天）；14:30 = UTC 06:30（已含在下方 A 股盘中半小时 cron）
+    # 由 workflow 根据 github.event.schedule 精确传入 SUMMARY=1，不依赖脚本内的分钟窗口
+    # 北京 07:30 = 前一天 UTC 23:30；北京 14:30 = UTC 06:30
     - cron: '30 23 * * 0-4'
+    - cron: '30 6 * * 1-5'
 
     # ===== A 股盘中：每 30 分钟采集（北京 09:00-11:30 / 13:00-15:00）=====
-    # UTC 01:00-03:30 = 北京 09:00-11:30
-    - cron: '0,30 1,2,3 * * 1-5'
-    # UTC 05:00-07:00 = 北京 13:00-15:00（其中 UTC 06:30 触发 14:30 汇总推送，窗口放宽到 minute>=25 防调度延迟漏推）
-    - cron: '0,30 5,6,7 * * 1-5'
+    # 故意避开整点/半点（GitHub 调度高负载时段容易延迟或丢弃），统一偏移到 :12 / :42
+    # UTC 01:12-03:42 = 北京 09:12-11:42
+    - cron: '12,42 1,2,3 * * 1-5'
+    # UTC 05:12-07:42 = 北京 13:12-15:42
+    - cron: '12,42 5,6,7 * * 1-5'
 
     # ===== 其余时段：每 1 小时采集（含美股开盘 北京 21:00-次日 04:00）=====
-    # UTC 00 / 04 / 08-23 整点
-    - cron: '0 0,4,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23 * * 1-5'
+    # UTC 00 / 04 / 08-23 的 :12 分
+    - cron: '12 0,4,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23 * * 1-5'
 
   workflow_dispatch: # 允许手动触发
     inputs:
@@ -26,11 +29,23 @@ on:
 permissions:
   contents: write  # 授予推送权限
 
+# 同一时间只跑一个采集任务，避免并发写 data/*.json 冲突
+concurrency:
+  group: scheduled-collect
+  cancel-in-progress: false
+
 jobs:
   collect-news:
     runs-on: ubuntu-latest
+    timeout-minutes: 15
 
     steps:
+      - name: Show trigger info
+        run: |
+          echo "event=${{ github.event_name }}"
+          echo "schedule=${{ github.event.schedule }}"
+          echo "force_summary=${{ inputs.force_summary }}"
+          date -u
       - name: Checkout repository
         uses: actions/checkout@v4
         with:
@@ -56,7 +71,8 @@ jobs:
           AI_MODEL: ${{ secrets.AI_MODEL }}
           PUSHPLUS_TOKEN: ${{ secrets.PUSHPLUS_TOKEN }}
           PUBLIC_SITE_URL: ${{ secrets.PUBLIC_SITE_URL }}
-          SUMMARY: ${{ inputs.force_summary && '1' || '' }}
+          # 仅汇总 cron（07:30 / 14:30）或手动勾选 force_summary 时生成研判并推送
+          SUMMARY: ${{ (inputs.force_summary && '1') || (github.event.schedule == '30 23 * * 0-4' && '1') || (github.event.schedule == '30 6 * * 1-5' && '1') || '' }}
         run: |
           echo "开始采集新闻..."
           npm run collect

@@ -65,14 +65,19 @@
 
 ## 四、定时任务说明
 
-`.github/workflows/scheduled-collect.yml` 已配置两条 UTC cron：
+`.github/workflows/scheduled-collect.yml` 已配置以下 UTC cron（避开整点/半点）：
 
 | cron | 北京时间 | 用途 |
 |------|----------|------|
 | `30 23 * * 0-4` | 周一至周五 07:30 | 盘前研判 + 推送 |
 | `30 6 * * 1-5` | 周一至周五 14:30 | 盘中研判 + 推送 |
+| `12,42 1,2,3 * * 1-5` | 周一至周五 09:12–11:42 | 上午盘中每 30 分钟采集 |
+| `12,42 5,6,7 * * 1-5` | 周一至周五 13:12–15:42 | 下午盘中每 30 分钟采集 |
+| `12 0,4,8,9,...,23 * * 1-5` | 其余时段每小时 :12 | 常规/美股时段采集 |
 
-> `workflow_dispatch` 支持手动触发。手动触发时默认不生成汇总，如需强制生成并测试推送，可在 Actions 触发时设置环境变量 `SUMMARY=1`。
+> 汇总任务由工作流根据 `github.event.schedule` 精确传入 `SUMMARY=1`，不依赖分钟窗口。`workflow_dispatch` 支持手动触发，勾选 `force_summary` 可强制生成并测试推送。
+>
+> 若 GitHub `schedule` 仍不触发，可用 `scripts/trigger-workflow.sh` 配合 NAS/Docker/外部 cron 定时调用 `workflow_dispatch` 兜底（需要具备 Actions 写权限的 PAT）。
 
 ---
 

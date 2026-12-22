@@ -398,19 +398,18 @@ async function main() {
       await collectNews()
       await updateIndices()
       await analyzeNews()
-      // 汇总宽松窗口：UTC 23:30(北京07:30) / UTC 06:30(北京14:30)
-      // GitHub Actions 调度常延迟 1-30 分钟，精确到分钟会导致汇总被跳过，故放宽到 minute>=25。
-      // 同时 minute>=25 可排除 UTC 23:00/06:00 的整点采集，避免误触发汇总推送。
-      // workflow_dispatch 手动触发时可通过 SUMMARY=1 强制生成。
+      // 汇总触发改为由 workflow 精确传入 SUMMARY=1：
+      // - schedule 触发时根据 github.event.schedule 判断是否为 07:30 / 14:30 的汇总 cron
+      // - workflow_dispatch 手动触发时通过 force_summary 传入
+      // 不再依赖“当前 UTC 分钟数”窗口，避免调度延迟/错位导致漏推或误推。
       const now = new Date()
       const utcHour = now.getUTCHours()
       const utcMinute = now.getUTCMinutes()
-      const isSummaryWindow = (utcHour === 23 || utcHour === 6) && utcMinute >= 25
-      if (isSummaryWindow || process.env.SUMMARY === '1') {
-        console.log(`[Summary] Summary window detected (UTC ${utcHour}:${String(utcMinute).padStart(2, '0')})`)
+      if (process.env.SUMMARY === '1') {
+        console.log(`[Summary] SUMMARY=1 received (UTC ${utcHour}:${String(utcMinute).padStart(2, '0')})`)
         await generateSummaries()
       } else {
-        console.log(`[Summary] Skipping summary generation (current UTC ${utcHour}:${String(utcMinute).padStart(2, '0')})`)
+        console.log(`[Summary] Skipping summary generation (SUMMARY not set, current UTC ${utcHour}:${String(utcMinute).padStart(2, '0')})`)
       }
       break
   }

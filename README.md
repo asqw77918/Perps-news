@@ -124,14 +124,42 @@ npm run build && npm run start
 
 ## ⏰ 定时任务
 
-`.github/workflows/scheduled-collect.yml` 已启用两条 UTC cron：
+`.github/workflows/scheduled-collect.yml` 已配置以下 UTC cron（刻意避开整点/半点，降低 GitHub 调度延迟与丢弃概率）：
 
 | cron | 北京时间 | 用途 |
 |------|----------|------|
-| `30 23 * * 0-4` | 周一至周五 07:30 | 盘前研判 + 推送 |
-| `30 6 * * 1-5` | 周一至周五 14:30 | 盘中研判 + 推送 |
+| `30 23 * * 0-4` | 周一至周五 07:30 | 盘前研判 + 微信推送 |
+| `30 6 * * 1-5` | 周一至周五 14:30 | 盘中研判 + 微信推送 |
+| `12,42 1,2,3 * * 1-5` | 周一至周五 09:12–11:42 每 30 分钟 | A 股上午盘中采集 |
+| `12,42 5,6,7 * * 1-5` | 周一至周五 13:12–15:42 每 30 分钟 | A 股下午盘中采集 |
+| `12 0,4,8,9,...,23 * * 1-5` | 其余时段每小时 :12 | 常规/美股时段采集 |
 
-`workflow_dispatch` 支持手动触发；手动触发时设置 `SUMMARY=1` 可强制生成研判并测试推送。工作流采集后自动 commit `data/*.json`，并可选触发 Vercel 部署。
+汇总任务由工作流根据 `github.event.schedule` 精确传入 `SUMMARY=1`，不依赖脚本内的分钟窗口，调度延迟到整点之后也不会漏推或误推。`workflow_dispatch` 支持手动触发，勾选 `force_summary` 可强制生成研判并测试推送。工作流采集后自动 commit `data/*.json`，并可选触发 Vercel 部署。
+
+### 外部 cron 兜底（GitHub 调度未触发时）
+
+若 Actions 长时间没有 `schedule` 运行记录，可用 NAS / Docker / cron-job.org 等外部定时器调用 GitHub `workflow_dispatch` API 兜底：
+
+```bash
+# 普通采集
+GITHUB_TOKEN=ghp_xxx ./scripts/trigger-workflow.sh
+
+# 强制生成研判并推送微信
+GITHUB_TOKEN=ghp_xxx ./scripts/trigger-workflow.sh --summary
+```
+
+等价 curl：
+
+```bash
+curl -X POST \
+  -H "Authorization: Bearer $GITHUB_TOKEN" \
+  -H "Accept: application/vnd.github+json" \
+  -H "Content-Type: application/json" \
+  https://api.github.com/repos/asqw77918/Perps-news/actions/workflows/scheduled-collect.yml/dispatches \
+  -d '{"ref":"main"}'
+```
+
+`GITHUB_TOKEN` 需为具备 `Actions: Read and write` 权限的 PAT（不要写进仓库，放在外部定时器的环境变量中）。
 
 ---
 
