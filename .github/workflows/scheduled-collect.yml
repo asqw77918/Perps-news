@@ -88,6 +88,12 @@ jobs:
         run: |
           git config --local user.email "github-actions[bot]@users.noreply.github.com"
           git config --local user.name "github-actions[bot]"
+          # 并发/排队运行时先同步远端，避免 push 被拒绝
+          git pull --rebase --autostash origin main
+          if git diff --quiet data/; then
+            echo "📋 远端数据已是最新，跳过提交"
+            exit 0
+          fi
           git add data/
           git commit -m "🤖 自动更新: $(date '+%Y-%m-%d %H:%M:%S') 采集新闻数据"
           git push
