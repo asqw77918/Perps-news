@@ -1,11 +1,1001 @@
 [
   {
+    "id": "ed9eb85454a133522399",
+    "time": "2026-12-23T17:20:43.000Z",
+    "source": "sina",
+    "title": "惠誉：新兴欧洲和中亚地区2027年信用前景总体中性。",
+    "content": "惠誉：新兴欧洲和中亚地区2027年信用前景总体中性。",
+    "url": "https://finance.sina.cn/7x24/2026-12-24/detail-inkfeeks7553226.d.html",
+    "importance": "medium"
+  },
+  {
+    "id": "cb31733154e0d7f1519e",
+    "time": "2026-12-23T17:19:20.000Z",
+    "source": "sina",
+    "title": "日产重启与本田合并谈判。",
+    "content": "日产重启与本田合并谈判。",
+    "url": "https://finance.sina.cn/7x24/2026-12-24/detail-inkfeeks7552551.d.html",
+    "importance": "medium"
+  },
+  {
+    "id": "543f8dcb0b85cc6c7183",
+    "time": "2026-12-23T17:19:10.000Z",
+    "source": "sina",
+    "title": "美国参议员怀特豪斯致信英伟达黄仁勋，问询税收减免事宜，询问英",
+    "content": "美国参议员怀特豪斯致信英伟达黄仁勋，问询税收减免事宜，询问英伟达对Megaspeed的销售是否享受税收优惠。",
+    "url": "https://finance.sina.cn/7x24/2026-12-24/detail-inkfeekx7248604.d.html",
+    "importance": "medium"
+  },
+  {
+    "id": "57f807176f6955fc7d28",
+    "time": "2026-12-23T17:19:00.000Z",
+    "source": "wallstreetcn",
+    "title": "美国参议员布卢门撒尔致函Meta Platforms、谷歌、",
+    "content": "美国参议员布卢门撒尔致函Meta Platforms、谷歌、OpenAI和SpaceXSI的首席执行官，警告不得对举报人进行报复。",
+    "url": "https://wallstreetcn.com/livenews/3219929",
+    "importance": "medium"
+  },
+  {
+    "id": "6b89907f8cd4c9a299fa",
+    "time": "2026-12-23T17:18:20.000Z",
+    "source": "jin10",
+    "title": "惠誉评级：北美信用展望在人工智能驱动的增长与利率上升之间寻求平衡。",
+    "content": "惠誉评级：北美信用展望在人工智能驱动的增长与利率上升之间寻求平衡。",
+    "url": "https://www.jin10.com/flash/20261224011820987800",
+    "importance": "medium"
+  },
+  {
+    "id": "cbdfaaa9838d72aa1a0b",
+    "time": "2026-12-23T17:18:12.000Z",
+    "source": "wallstreetcn",
+    "title": "美银：对冲基金是全年唯一的美股股票净买方，科技等板块在年内遭遇了最大的资金流出",
+    "content": "美银证券股票与量化策略师Jill Carey Hall：纵观2026年全年，对冲基金是唯一的股票净买方，且更青睐个股而非ETF。机构投资者和私人客户则采取了相反的操作，买入ETF同时卖出个股。 科技、媒体和电信板块以及工业板块在年内遭遇了最大的资金流出，而房地产是唯一吸引个股资金流入的板块。企业股票回购依然低迷，低于2024年和2025年的水平。 但日历效应可能很快就会提供一些缓解。 12月通常是散户抛售股票规模最大的月份，部分原因是出于税损收割（tax-loss harvesting）的考量，而今年也遵循了这一规律。",
+    "url": "https://wallstreetcn.com/livenews/3219928",
+    "importance": "medium"
+  },
+  {
+    "id": "857ccd9da162bd69cb24",
+    "time": "2026-12-23T17:17:18.000Z",
+    "source": "jin10",
+    "title": "美国参议员布卢门撒尔致函Meta Platforms(META.O)、谷歌(GOOG.O)、Open",
+    "content": "美国参议员布卢门撒尔致函Meta Platforms(META.O)、谷歌(GOOG.O)、OpenAI和SpaceXSI的首席执行官，警告不得对举报人进行报复。",
+    "url": "https://www.jin10.com/flash/20261224011718463800",
+    "importance": "medium"
+  },
+  {
+    "id": "6459b968a508637214cd",
+    "time": "2026-12-23T17:16:39.000Z",
+    "source": "wallstreetcn",
+    "title": "美银客户趁华尔街反弹抛售，对冲基金领衔卖出",
+    "content": "美国银行客户上周成为美股的重磅净卖方，尽管标普500指数反弹了3.3%，其中对冲基金领衔抛售。 根据美银证券股票与量化策略师Jill Carey Hall发布的报告，客户连续第二周抛售股票，抛售了65亿美元的个股和45亿美元的ETF，后者创下自2020年3月以来的最大ETF资金流出规模。 对冲基金、机构投资者和私人客户均为净卖方。从绝对金额来看，对冲基金的资金流出规模是自美银2008年有数据记录以来的最大值。",
+    "url": "https://wallstreetcn.com/livenews/3219927",
+    "importance": "medium"
+  },
+  {
+    "id": "4f598c6e6bbbc875fa6a",
+    "time": "2026-12-23T17:15:54.000Z",
+    "source": "sina",
+    "title": "塞内加尔获得非洲开发银行3亿欧元预算支持。",
+    "content": "塞内加尔获得非洲开发银行3亿欧元预算支持。",
+    "url": "https://finance.sina.cn/7x24/2026-12-24/detail-inkfeeks7551347.d.html",
+    "importance": "medium"
+  },
+  {
+    "id": "fe8ffe111280a64dfd6d",
+    "time": "2026-12-23T17:15:34.000Z",
+    "source": "eastmoney",
+    "title": "加拿大公共雇员工会(CUPE)消息：加拿大北方航空乘务员批准新合同 首年平均工资涨幅达30%",
+    "content": "加拿大公共雇员工会(CUPE)消息，加拿大北方航空乘务员批准新合同，首年平均工资涨幅达30%。",
+    "url": "https://finance.eastmoney.com/a/202612243962670444.html",
+    "importance": "medium"
+  },
+  {
+    "id": "aae3d9f66490473f7305",
+    "time": "2026-12-23T17:15:21.000Z",
+    "source": "sina",
+    "title": "David O'Neil可能将美国众议院法律办公室的规模扩大",
+    "content": "David O'Neil可能将美国众议院法律办公室的规模扩大一倍以上。",
+    "url": "https://finance.sina.cn/7x24/2026-12-24/detail-inkfeeks7551085.d.html",
+    "importance": "medium"
+  },
+  {
+    "id": "fea9cede6d5e4fd72686",
+    "time": "2026-12-23T17:14:38.000Z",
+    "source": "sina",
+    "title": "加拿大公共雇员工会：加拿大北方航空协议将飞行信贷费率恢复至最",
+    "content": "加拿大公共雇员工会：加拿大北方航空协议将飞行信贷费率恢复至最低工资的约三倍。",
+    "url": "https://finance.sina.cn/7x24/2026-12-24/detail-inkfeekx7246933.d.html",
+    "importance": "medium"
+  },
+  {
+    "id": "45d6e7864cfec86beb9e",
+    "time": "2026-12-23T17:14:37.000Z",
+    "source": "cls",
+    "title": "财联社12月24日电，加拿大公共雇员工会(CUPE)消息，加",
+    "content": "财联社12月24日电，加拿大公共雇员工会(CUPE)消息，加拿大北方航空乘务员批准新合同，首年平均工资涨幅达30%。",
+    "url": "https://www.cls.cn/detail/2571016",
+    "importance": "medium"
+  },
+  {
+    "id": "031aebf87fbd6385f858",
+    "time": "2026-12-23T17:14:29.000Z",
+    "source": "sina",
+    "title": "美国参议员布卢门撒尔致信Meta、谷歌、OpenAI和Spa",
+    "content": "美国参议员布卢门撒尔致信Meta、谷歌、OpenAI和SpaceXSI的首席执行官，警告不要对举报人进行报复。",
+    "url": "https://finance.sina.cn/7x24/2026-12-24/detail-inkfeekk1372064.d.html",
+    "importance": "medium"
+  },
+  {
+    "id": "9a462fb931e80f4b8802",
+    "time": "2026-12-23T17:14:20.000Z",
+    "source": "sina",
+    "title": "伊朗革命卫队称，四艘参与未经授权石油转运的油轮周三在霍尔木兹",
+    "content": "伊朗革命卫队称，四艘参与未经授权石油转运的油轮周三在霍尔木兹海峡附近触雷起火。",
+    "url": "https://finance.sina.cn/7x24/2026-12-24/detail-inkfeeks7550786.d.html",
+    "importance": "medium"
+  },
+  {
+    "id": "8143fa178bcce8acd455",
+    "time": "2026-12-23T17:14:03.000Z",
+    "source": "sina",
+    "title": "伊拉克石油部负责天然气事务的副部长在伊拉克电视台就石油出口问",
+    "content": "伊拉克石油部负责天然气事务的副部长在伊拉克电视台就石油出口问题发表评论时表示，针对伊拉克港口油轮的袭击影响了石油收入。伊拉克11月原油出口量为每日380万桶。",
+    "url": "https://finance.sina.cn/7x24/2026-12-24/detail-inkfeekx7246758.d.html",
+    "importance": "medium"
+  },
+  {
+    "id": "6719fd364da691a1dbc6",
+    "time": "2026-12-23T17:13:34.000Z",
+    "source": "sina",
+    "title": "加拿大公共雇员工会(CUPE)：加拿大北方航空乘务员批准新合",
+    "content": "加拿大公共雇员工会(CUPE)：加拿大北方航空乘务员批准新合同，首年平均工资涨幅达30%。",
+    "url": "https://finance.sina.cn/7x24/2026-12-24/detail-inkfeekx7246555.d.html",
+    "importance": "medium"
+  },
+  {
+    "id": "d96e4c6c19ebd3503221",
+    "time": "2026-12-23T17:13:11.000Z",
+    "source": "wallstreetcn",
+    "title": "伊拉克石油部副部长称，伊拉克11月石油出口380万桶/日。",
+    "content": "伊拉克石油部副部长称，伊拉克11月石油出口380万桶/日。 伊拉克多个港口遇袭，冲击到国家的石油（出口销售）收入。（伊拉克电视台）",
+    "url": "https://wallstreetcn.com/livenews/3219926",
+    "importance": "medium"
+  },
+  {
+    "id": "ddcb56e695f98526958b",
+    "time": "2026-12-23T17:10:37.000Z",
+    "source": "sina",
+    "title": "美国众议院民主党领袖杰弗里斯聘请David O'Neil担任",
+    "content": "美国众议院民主党领袖杰弗里斯聘请David O'Neil担任众议院议事厅首席律师。",
+    "url": "https://finance.sina.cn/7x24/2026-12-24/detail-inkfeeiz6499657.d.html",
+    "importance": "medium"
+  },
+  {
+    "id": "4cdf8348ca790ac5ea3a",
+    "time": "2026-12-23T17:10:05.000Z",
+    "source": "jin10",
+    "title": "据华尔街日报：消息人士透露，美国众议院民主党人正在扩充该院的法律团队，以备与白宫交锋。",
+    "content": "据华尔街日报：消息人士透露，美国众议院民主党人正在扩充该院的法律团队，以备与白宫交锋。",
+    "url": "https://www.jin10.com/flash/20261224011005939800",
+    "importance": "medium"
+  },
+  {
+    "id": "de36500ca47d7066ccae",
+    "time": "2026-12-23T17:10:04.000Z",
+    "source": "sina",
+    "title": "美国众议院民主党人扩充法律办公室。",
+    "content": "美国众议院民主党人扩充法律办公室。",
+    "url": "https://finance.sina.cn/7x24/2026-12-24/detail-inkfeeiz6499444.d.html",
+    "importance": "medium"
+  },
+  {
+    "id": "2d1d5a33119bdb28cdbb",
+    "time": "2026-12-23T17:09:47.000Z",
+    "source": "sina",
+    "title": "乌克兰国家紧急情况局：扎波罗热发生无人机袭击，造成9人受伤，",
+    "content": "乌克兰国家紧急情况局：扎波罗热发生无人机袭击，造成9人受伤，其中包括一名儿童。",
+    "url": "https://finance.sina.cn/7x24/2026-12-24/detail-inkfeekx7245194.d.html",
+    "importance": "medium"
+  },
+  {
+    "id": "f3f9cfc4d49e80ae1b17",
+    "time": "2026-12-23T17:08:47.000Z",
+    "source": "sina",
+    "title": "俄罗斯总统新闻秘书佩斯科夫表示，俄罗斯希望前往阿勒颇的人道主",
+    "content": "俄罗斯总统新闻秘书佩斯科夫表示，俄罗斯希望前往阿勒颇的人道主义车队能在新年前派出。",
+    "url": "https://finance.sina.cn/7x24/2026-12-24/detail-inkfeekk1369713.d.html",
+    "importance": "medium"
+  },
+  {
+    "id": "6a3dcd7c733558bc9c45",
+    "time": "2026-12-23T17:08:34.000Z",
+    "source": "wallstreetcn",
+    "title": "国际铜夜盘收平，沪铜收跌0.15%，沪铝收跌2.1%，沪锌收",
+    "content": "国际铜夜盘收平，沪铜收跌0.15%，沪铝收跌2.1%，沪锌收涨0.25%，沪铅收跌0.45%，沪镍收跌0.99%，沪锡收跌0.36%。 氧化铝夜盘收跌1.66%，铝合金收跌2.33%。 不锈钢夜盘收跌0.51%。",
+    "url": "https://wallstreetcn.com/livenews/3219924",
+    "importance": "medium"
+  },
+  {
+    "id": "7e76f95af5ebb6269caf",
+    "time": "2026-12-23T17:08:14.000Z",
+    "source": "sina",
+    "title": "俄罗斯总统新闻秘书佩斯科夫：俄罗斯预计美国谈判代表不会在今年",
+    "content": "俄罗斯总统新闻秘书佩斯科夫：俄罗斯预计美国谈判代表不会在今年年底前抵达莫斯科。",
+    "url": "https://finance.sina.cn/7x24/2026-12-24/detail-inkfcyac6629675.d.html",
+    "importance": "medium"
+  },
+  {
+    "id": "d45587a779cf540223e9",
+    "time": "2026-12-23T17:08:13.000Z",
+    "source": "jin10",
+    "title": "克里姆林宫发言人佩斯科夫：俄罗斯希望前往阿勒颇的人道主义车队能在新年前派出。",
+    "content": "克里姆林宫发言人佩斯科夫：俄罗斯希望前往阿勒颇的人道主义车队能在新年前派出。",
+    "url": "https://www.jin10.com/flash/20261224010813520800",
+    "importance": "medium"
+  },
+  {
+    "id": "a9b50b52a0700b303751",
+    "time": "2026-12-23T17:07:55.000Z",
+    "source": "jin10",
+    "title": "克里姆林宫发言人佩斯科夫：俄罗斯预计美国谈判代表不会在今年年底前抵达莫斯科。",
+    "content": "克里姆林宫发言人佩斯科夫：俄罗斯预计美国谈判代表不会在今年年底前抵达莫斯科。",
+    "url": "https://www.jin10.com/flash/20261224010755291800",
+    "importance": "medium"
+  },
+  {
+    "id": "ec652b0a075516223ba6",
+    "time": "2026-12-23T17:07:39.000Z",
+    "source": "sina",
+    "title": "俄罗斯阿迪格共和国负责人穆拉特·昆皮洛夫称，一枚乌克兰导弹在",
+    "content": "俄罗斯阿迪格共和国负责人穆拉特·昆皮洛夫称，一枚乌克兰导弹在迈科普郊区被拦截并摧毁。初步信息显示，事件未造成人员伤亡和财产损失。",
+    "url": "https://finance.sina.cn/7x24/2026-12-24/detail-inkfcyan1500093.d.html",
+    "importance": "medium"
+  },
+  {
+    "id": "009acaf4551bedcbd67a",
+    "time": "2026-12-23T17:07:03.000Z",
+    "source": "jin10",
+    "title": "克里姆林宫发言人佩斯科夫：俄罗斯将遵守与乌克兰达成的圣诞和新年停火协议。但若乌克兰协议，俄罗斯将立即",
+    "content": "克里姆林宫发言人佩斯科夫：俄罗斯将遵守与乌克兰达成的圣诞和新年停火协议。但若乌克兰协议，俄罗斯将立即作出回应。",
+    "url": "https://www.jin10.com/flash/20261224010703369800",
+    "importance": "medium"
+  },
+  {
+    "id": "b62d8eee283d82979d90",
+    "time": "2026-12-23T17:06:33.000Z",
+    "source": "sina",
+    "title": "加拿大政府表示，在加拿大一座外交建筑于基辅遭袭后，已召见俄罗",
+    "content": "加拿大政府表示，在加拿大一座外交建筑于基辅遭袭后，已召见俄罗斯大使。",
+    "url": "https://finance.sina.cn/7x24/2026-12-24/detail-inkfcyan1499694.d.html",
+    "importance": "medium"
+  },
+  {
+    "id": "0cecc30e990c8d037474",
+    "time": "2026-12-23T17:06:20.000Z",
+    "source": "jin10",
+    "title": "据以色列媒体：以色列总理埃森科特结束美国访问后，国家安全内阁会议将于明日召开。",
+    "content": "据以色列媒体：以色列总理埃森科特结束美国访问后，国家安全内阁会议将于明日召开。",
+    "url": "https://www.jin10.com/flash/20261224010620134800",
+    "importance": "medium"
+  },
+  {
+    "id": "cd4776206227b39a2ba4",
+    "time": "2026-12-23T17:05:47.000Z",
+    "source": "sina",
+    "title": "以色列总理艾森科特从美国返回后，国家安全内阁将于明天召开会议",
+    "content": "以色列总理艾森科特从美国返回后，国家安全内阁将于明天召开会议。",
+    "url": "https://finance.sina.cn/7x24/2026-12-24/detail-inkfcyau7678154.d.html",
+    "importance": "medium"
+  },
+  {
+    "id": "e7fea7ee40b80f6a09f3",
+    "time": "2026-12-23T17:05:23.000Z",
+    "source": "sina",
+    "title": "俄罗斯总统新闻秘书佩斯科夫：俄罗斯将遵守与乌克兰达成的圣诞和",
+    "content": "俄罗斯总统新闻秘书佩斯科夫：俄罗斯将遵守与乌克兰达成的圣诞和新年停火协议，但若基辅违反协议，莫斯科将立即作出回应。",
+    "url": "https://finance.sina.cn/7x24/2026-12-24/detail-inkfcyau7678013.d.html",
+    "importance": "medium"
+  },
+  {
+    "id": "220319d262e1d8681416",
+    "time": "2026-12-23T17:04:16.000Z",
+    "source": "sina",
+    "title": "伊朗：霍尔木兹海峡第四艘违规油轮起火。",
+    "content": "伊朗：霍尔木兹海峡第四艘违规油轮起火。",
+    "url": "https://finance.sina.cn/7x24/2026-12-24/detail-inkfcyan1498734.d.html",
+    "importance": "medium"
+  },
+  {
+    "id": "d3e18172b056c299be37",
+    "time": "2026-12-23T17:04:12.000Z",
+    "source": "eastmoney",
+    "title": "冬季风暴袭击美国多地 交通和电力受影响",
+    "content": "冬季风暴袭击美国多地 交通和电力受影响当地时间23日，席卷美国中西部的冬季风暴仍在持续发展，墨西哥湾沿岸多个州面临龙卷风、强风和暴雨洪水威胁。美国国家气象局风暴预测中心发布了龙卷风预警，路易斯安那州南部和密西西比州部分地区或将有超过220万人受到影响。",
+    "url": "https://finance.eastmoney.com/a/202612243962666496.html",
+    "importance": "medium"
+  },
+  {
+    "id": "b64f5580c657bdf40105",
+    "time": "2026-12-23T17:03:40.000Z",
+    "source": "sina",
+    "title": "A股分红连续五年超2万亿元 长效回报机制日趋成熟元旦临近，A",
+    "content": "A股分红连续五年超2万亿元 长效回报机制日趋成熟元旦临近，A股上市公司年末派息仍在有序落地。数据显示（下同），尚有23家A股上市公司将于元旦前完成派息，合计现金分红总额将达62.09亿元，进一步增强股东回报。从全年来看，截至12月23日，以股权登记日计算，年内A股上市公司现金分红规模达到2.51万亿元，继续保持高位，连续第五年站上2万亿元台阶。与此同时，A股分红的节奏、结构也同步发生深刻转变，常态化、制度化的股东回报生态正在加速形成。接受记者采访的专家表示，政策持续引导叠加上市公司盈利基本面改善，A股上市公司从过去的年度一次性分红逐步转向全年多次派息；未来中期分红覆盖面有望持续拓宽，更多科技制造类企业加入分红行列，可持续的股东回报体系将持续巩固，推动市场向重回报转型。(证券日报)",
+    "url": "https://finance.sina.cn/7x24/2026-12-24/detail-inkfcyan1498476.d.html",
+    "importance": "medium"
+  },
+  {
+    "id": "6682d1f73d6426b57f12",
+    "time": "2026-12-23T17:03:35.000Z",
+    "source": "sina",
+    "title": "两大红利指数编制方案修订 涉及640亿元规模ETF近期，上证",
+    "content": "两大红利指数编制方案修订 涉及640亿元规模ETF近期，上证红利指数、中证红利指数、中证红利低波动指数等完成定期调样。其中，上证红利指数、中证红利低波动指数新版编制方案已于近期实施，引入与个股市值、成交活跃度挂钩的可投资权重上限机制。数据显示，跟踪上述已实施修订编制方案的两大指数的ETF（交易型开放式指数基金）共有9只，截至12月23日，合计规模约640亿元。其中，红利低波ETF华泰柏瑞、红利ETF华泰柏瑞、红利低波ETF易方达规模均超过100亿元。(证券日报)",
+    "url": "https://finance.sina.cn/7x24/2026-12-24/detail-inkfcyac6628005.d.html",
+    "importance": "medium"
+  },
+  {
+    "id": "d83841839a63d615bc10",
+    "time": "2026-12-23T17:03:17.000Z",
+    "source": "sina",
+    "title": "以色列总理艾森科特在抵达以色列后不久，向执政联盟伙伴通报了他",
+    "content": "以色列总理艾森科特在抵达以色列后不久，向执政联盟伙伴通报了他与美国总统特朗普的会谈情况。",
+    "url": "https://finance.sina.cn/7x24/2026-12-24/detail-inkfcyac6627837.d.html",
+    "importance": "medium"
+  },
+  {
+    "id": "ab1637d8b56410425fcb",
+    "time": "2026-12-23T17:02:29.000Z",
+    "source": "sina",
+    "title": "美国天然气期货扩大跌幅，下跌1.8%，此前EIA公布的库存降",
+    "content": "美国天然气期货扩大跌幅，下跌1.8%，此前EIA公布的库存降幅符合预期。",
+    "url": "https://finance.sina.cn/7x24/2026-12-24/detail-inkfcyaz7373243.d.html",
+    "importance": "medium"
+  },
+  {
+    "id": "5d69b037a114e264b48d",
+    "time": "2026-12-23T17:02:20.000Z",
+    "source": "wallstreetcn",
+    "title": "特斯拉因涉驾辅技术致命车祸遭起诉",
+    "content": "一名在2025年车祸中丧生的美国伊利诺伊州医生家属已起诉特斯拉，指控该公司的驾驶辅助软件在检测到一辆半挂卡车在高速公路上横穿其车辆行驶路线后，既未发出警告也未采取制动措施。 这起过失致死诉讼是特斯拉近年来因涉及“自动辅助驾驶”（Autopilot）功能的车祸而面临的最新一起案件。该功能可在驾驶员监督下，使车辆在高速公路车道内进行转向、加速和刹车。 这起于周一提起的诉讼正值联邦当局对特斯拉自动驾驶技术展开多项调查之际。Cybercab——一款没有方向盘、踏板或后视镜的双座车辆——的合规性目前也在接受调查。",
+    "url": "https://wallstreetcn.com/livenews/3219923",
+    "importance": "medium"
+  },
+  {
+    "id": "0b00bc6016a45c5a8389",
+    "time": "2026-12-23T17:00:54.000Z",
+    "source": "sina",
+    "title": "钯金期货日内涨2%，现报914.00美元/盎司。",
+    "content": "钯金期货日内涨2%，现报914.00美元/盎司。",
+    "url": "https://finance.sina.cn/7x24/2026-12-24/detail-inkfcyau7675423.d.html",
+    "importance": "medium"
+  },
+  {
+    "id": "8a200a7824e44d17611e",
+    "time": "2026-12-23T17:00:32.000Z",
+    "source": "wallstreetcn",
+    "title": "美国能源信息署（EIA）：美国上周EIA天然气库存下降101",
+    "content": "美国能源信息署（EIA）：美国上周EIA天然气库存下降1010亿立方英尺，周环比减少2.69%，至3.66万亿立方英尺。",
+    "url": "https://wallstreetcn.com/livenews/3219922",
+    "importance": "medium"
+  },
+  {
+    "id": "cd0c38ed4a8e6d0ea793",
+    "time": "2026-12-23T17:00:29.000Z",
+    "source": "cls",
+    "title": "财联社12月24日电，美国至12月18日当周EIA天然气库存",
+    "content": "财联社12月24日电，美国至12月18日当周EIA天然气库存减少1010亿立方英尺。",
+    "url": "https://www.cls.cn/detail/2571015",
+    "importance": "medium"
+  },
+  {
+    "id": "8618c2aa6ece7f96a421",
+    "time": "2026-12-23T17:00:29.000Z",
+    "source": "eastmoney",
+    "title": "美国至12月18日当周EIA天然气库存减少1010亿立方英尺",
+    "content": "美国至12月18日当周EIA天然气库存减少1010亿立方英尺。",
+    "url": "https://finance.eastmoney.com/a/202612243962666385.html",
+    "importance": "medium"
+  },
+  {
+    "id": "da00b729745a1cdef5e2",
+    "time": "2026-12-23T17:00:14.000Z",
+    "source": "sina",
+    "title": "美国能源信息署称，上周美国天然气库存下降1010亿立方英尺。",
+    "content": "美国能源信息署称，上周美国天然气库存下降1010亿立方英尺。",
+    "url": "https://finance.sina.cn/7x24/2026-12-24/detail-inkfcyau7675065.d.html",
+    "importance": "medium"
+  },
+  {
+    "id": "811d5505a5f4358208da",
+    "time": "2026-12-23T17:00:03.000Z",
+    "source": "jin10",
+    "title": "美国至12月18日当周EIA天然气库存 -1010亿立方英尺，预期-1020亿立方英尺，前值-550",
+    "content": "美国至12月18日当周EIA天然气库存 -1010亿立方英尺，预期-1020亿立方英尺，前值-550亿立方英尺。",
+    "url": "https://www.jin10.com/flash/20261224010003377800",
+    "importance": "high"
+  },
+  {
+    "id": "a7c823cbe8fc1472d542",
+    "time": "2026-12-23T17:00:02.000Z",
+    "source": "sina",
+    "title": "夜盘期货收盘国际铜夜盘收平，沪铜收跌0.15%，沪铝收跌2.",
+    "content": "夜盘期货收盘国际铜夜盘收平，沪铜收跌0.15%，沪铝收跌2.10%，沪锌收涨0.25%，沪铅收跌0.45%，沪镍收跌0.99%，沪锡收跌0.36%。氧化铝夜盘收跌1.66%，铝合金收跌2.33%。不锈钢夜盘收跌0.51%。",
+    "url": "https://finance.sina.cn/7x24/2026-12-24/detail-inkfcyac6625931.d.html",
+    "importance": "medium"
+  },
+  {
+    "id": "b3ca136667c332b414ea",
+    "time": "2026-12-23T17:00:01.000Z",
+    "source": "wallstreetcn",
+    "title": "美国EIA天然气库存变动 -1010亿立方英尺。",
+    "content": "美国EIA天然气库存变动 -1010亿立方英尺。",
+    "url": "https://wallstreetcn.com/livenews/3219921",
+    "importance": "medium"
+  },
+  {
+    "id": "a01b6da3009ae97d21f3",
+    "time": "2026-12-23T16:59:56.000Z",
+    "source": "jin10",
+    "title": "【山西新绛一化工厂爆炸目前至少造成2人死亡】金十数据12月24日讯，从山西省运城市相关部门获悉，12",
+    "content": "【山西新绛一化工厂爆炸目前至少造成2人死亡】金十数据12月24日讯，从山西省运城市相关部门获悉，12月23日22时10分左右，山西省运城市新绛县经济技术开发区德鑫化工有限公司发生爆炸，目前至少造成2人死亡。",
+    "url": "https://www.jin10.com/flash/20261224005956724800",
+    "importance": "medium"
+  },
+  {
+    "id": "ea1f6ed8cfbef1b8cb98",
+    "time": "2026-12-23T16:58:52.000Z",
+    "source": "jin10",
+    "title": "巴西总统卢拉任命鲁伊·科斯塔担任巴西矿产与能源部长。",
+    "content": "巴西总统卢拉任命鲁伊·科斯塔担任巴西矿产与能源部长。",
+    "url": "https://www.jin10.com/flash/20261224005852525800",
+    "importance": "medium"
+  },
+  {
+    "id": "530f58a80e065be722e7",
+    "time": "2026-12-23T16:56:58.000Z",
+    "source": "jin10",
+    "title": "【阿斯麦拟游说美国修改MATCH法案】金十数据12月24日讯，据CNBC报道，荷兰光刻机制造商阿斯麦",
+    "content": "【阿斯麦拟游说美国修改MATCH法案】金十数据12月24日讯，据CNBC报道，荷兰光刻机制造商阿斯麦(ASML.O)正计划游说美国国会议员，要求修改MATCH法案的实施机制，以保护其已在海外部署的设备。知情人士称，阿斯麦希望获得继续维护海外设备的权利，并争取逐案申请出口许可，而非面临全面销售禁令。MATCH法案目前拟限制阿斯麦向海外出售部分较低端芯片制造设备，并禁止其为现有设备提供维护服务。分析师指出，相比未来设备销售受限，无法继续维护海外现有设备可能是阿斯麦面临的更大风险。阿斯麦股价周二下跌超4%，第四季度累计下跌超25%。",
+    "url": "https://www.jin10.com/flash/20261224005658992800",
+    "importance": "medium"
+  },
+  {
+    "id": "039d1d29435cc0ead5a7",
+    "time": "2026-12-23T16:56:03.000Z",
+    "source": "wallstreetcn",
+    "title": "英国中长期收益率涨约2个基点",
+    "content": "周三（12月23日）欧市尾盘，英国10年期国债收益率涨2.1个基点，报5.055%，欧股开盘以来持续上涨，北京时间20:18刷新日高至5.059%，之后出现一波V形反转。 两年期英债收益率涨1.0个基点，报4.676%，20:18刷新日高至4.692%，之后一度持续回撤、23:18跌至4.650%刷新日低。 30年期英债收益率涨2.2个基点，50年期英债收益率涨1.9个基点。 2/10年期英债收益率利差涨0.915个基点，报+37.768个基点。",
+    "url": "https://wallstreetcn.com/livenews/3219920",
+    "importance": "medium"
+  },
+  {
+    "id": "ee7135d6e6e628f1785e",
+    "time": "2026-12-23T16:53:49.000Z",
+    "source": "jin10",
+    "title": "美国能源信息署：美国炼油厂最新一周开工率升至1998年9月以来最高水平。",
+    "content": "美国能源信息署：美国炼油厂最新一周开工率升至1998年9月以来最高水平。",
+    "url": "https://www.jin10.com/flash/20261224005349578800",
+    "importance": "medium"
+  },
+  {
+    "id": "d4d7e59bf80efc1d2a62",
+    "time": "2026-12-23T16:52:41.000Z",
+    "source": "eastmoney",
+    "title": "美国参议员要求审查联邦统计机构 指特朗普政府损害经济数据公信力",
+    "content": "美国参议员要求审查联邦统计机构 指特朗普政府损害经济数据公信力美国参议员伊丽莎白·沃伦要求国会无党派监督机构对美国负责发布就业数据、人口普查数据及其他重要经济数据的政府机构的“独立性、能力和诚信”进行审查。沃伦与另外两名民主党参议员在致美国政府问责局(GAO)的信函中表示：“自2025年1月以来，多个统计机构和办公室经历了大幅裁员、可疑且不透明的政策变动以及数据收集规模的缩减，所有这些都损害了联邦统计数据的可信度。”",
+    "url": "https://finance.eastmoney.com/a/202612243962664825.html",
+    "importance": "medium"
+  },
+  {
+    "id": "09c5cda5c731f9228c8f",
+    "time": "2026-12-23T16:52:27.000Z",
+    "source": "jin10",
+    "title": "伊斯兰革命卫队：两艘油轮在未经许可的情况下使用船对船方式转运原油，因触雷发生爆炸并起火。加上这两起事",
+    "content": "伊斯兰革命卫队：两艘油轮在未经许可的情况下使用船对船方式转运原油，因触雷发生爆炸并起火。加上这两起事件，该水道发生爆炸的油轮数量现已达到四艘。",
+    "url": "https://www.jin10.com/flash/20261224005227556800",
+    "importance": "medium"
+  },
+  {
+    "id": "865be83bc11de2a279df",
+    "time": "2026-12-23T16:50:05.000Z",
+    "source": "wallstreetcn",
+    "title": "受AI担忧影响，新兴市场股票恐创2020年以来最差单季表现",
+    "content": "受人工智能（AI）板块持续回调的拖累，新兴市场股票连续第二日下挫。MSCI新兴市场指数下跌0.5%，亚洲科技股（如台积电、世芯电子）领跌，该指数自10月以来累计跌幅近15%，正迈向自2020年以来的最差季度表现。 外汇方面，尽管美国通胀数据强化了美联储继续加息的预期并推高美元，但新兴市场货币表现分化，部分币种有所反弹。 地缘政治方面，特朗普释放暂缓打击伊朗的信号促使布伦特原油回落至90美元下方；同时，随着乌克兰与俄罗斯达成临时停火协议，乌克兰美元债大幅反弹。尽管短期承压，部分交易员对2027年地缘摩擦减少后的新兴市场前景保持乐观。",
+    "url": "https://wallstreetcn.com/livenews/3219919",
+    "importance": "medium"
+  },
+  {
+    "id": "2943f6f2c3e2d1362f91",
+    "time": "2026-12-23T16:50:00.000Z",
+    "source": "jin10",
+    "title": "美国至12月18日当周EIA天然气库存将于十分钟后公布。",
+    "content": "美国至12月18日当周EIA天然气库存将于十分钟后公布。",
+    "url": "https://www.jin10.com/flash/20261224005000000800",
+    "importance": "high"
+  },
+  {
+    "id": "999ac3714ba8ec9cdc92",
+    "time": "2026-12-23T16:45:50.000Z",
+    "source": "jin10",
+    "title": "金十图示：2026年12月23日（周三）球股市指数-欧洲市场",
+    "content": "金十图示：2026年12月23日（周三）球股市指数-欧洲市场",
+    "url": "https://www.jin10.com/flash/20261224004550786800",
+    "importance": "medium"
+  },
+  {
+    "id": "fd360bab0f82356809cc",
+    "time": "2026-12-23T16:45:28.000Z",
+    "source": "sina",
+    "title": "美国参议员要求审查联邦统计机构 指特朗普政府损害经济数据公信",
+    "content": "美国参议员要求审查联邦统计机构 指特朗普政府损害经济数据公信力美国参议员伊丽莎白·沃伦要求国会无党派监督机构对美国负责发布就业数据、人口普查数据及其他重要经济数据的政府机构的“独立性、能力和诚信”进行审查。沃伦与另外两名民主党参议员在致美国政府问责局(GAO)的信函中表示：“自2025年1月以来，多个统计机构和办公室经历了大幅裁员、可疑且不透明的政策变动以及数据收集规模的缩减，所有这些都损害了联邦统计数据的可信度。”",
+    "url": "https://finance.sina.cn/7x24/2026-12-24/detail-inkfcyac6620746.d.html",
+    "importance": "medium"
+  },
+  {
+    "id": "e121c0634002db52a478",
+    "time": "2026-12-23T16:45:13.000Z",
+    "source": "jin10",
+    "title": "Meta Platforms(META.O)敦促YouTube等同行采取同等力度的青少年保护措施。",
+    "content": "Meta Platforms(META.O)敦促YouTube等同行采取同等力度的青少年保护措施。",
+    "url": "https://www.jin10.com/flash/20261224004513565800",
+    "importance": "medium"
+  },
+  {
+    "id": "6f96e35b096aca0e9f4d",
+    "time": "2026-12-23T16:44:55.000Z",
+    "source": "jin10",
+    "title": "Meta Platforms(META.O)将于明年2月为Instagram青少年账户设定默认每日2",
+    "content": "Meta Platforms(META.O)将于明年2月为Instagram青少年账户设定默认每日2小时使用限制。",
+    "url": "https://www.jin10.com/flash/20261224004455823800",
+    "importance": "medium"
+  },
+  {
+    "id": "19fb3d94be659eeaab5b",
+    "time": "2026-12-23T16:44:37.000Z",
+    "source": "sina",
+    "title": "米其林将收购 Impreg Group，交易预计于2027年",
+    "content": "米其林将收购 Impreg Group，交易预计于2027年上半年交割，采用现金方式出资。",
+    "url": "https://finance.sina.cn/7x24/2026-12-24/detail-inkfcyau7668270.d.html",
+    "importance": "medium"
+  },
+  {
+    "id": "7e618f0df645df6aaa25",
+    "time": "2026-12-23T16:43:26.000Z",
+    "source": "jin10",
+    "title": "据纽约时报：美国正加紧策划对古巴可能实施的秘密打击。",
+    "content": "据纽约时报：美国正加紧策划对古巴可能实施的秘密打击。",
+    "url": "https://www.jin10.com/flash/20261224004326010800",
+    "importance": "medium"
+  },
+  {
+    "id": "d72aaaa5f4d96adb99f5",
+    "time": "2026-12-23T16:43:08.000Z",
+    "source": "wallstreetcn",
+    "title": "美国加强了在古巴附近的侦察飞行。（纽约时报）",
+    "content": "美国加强了在古巴附近的侦察飞行。（纽约时报）",
+    "url": "https://wallstreetcn.com/livenews/3219918",
+    "importance": "medium"
+  },
+  {
+    "id": "7005f4cef2823f1c73f6",
+    "time": "2026-12-23T16:42:48.000Z",
+    "source": "wallstreetcn",
+    "title": "荷兰天然气期货跌超6.4%",
+    "content": "周三（12月23日）欧市尾盘，ICE英国天然气期货跌5.57%，刷新日低至163.020便士/千卡，亚太尾盘以来持续走低。 TTF基准荷兰天然气期货跌6.45%，刷新日低至66.103欧元/兆瓦时，亚太时段大致持平、形成日内顶部，北京时间14:40以来也持续下挫。 ICE欧盟碳排放交易许可（期货价格）涨0.76%，报87.09欧元/吨，整体呈现出V形走势。",
+    "url": "https://wallstreetcn.com/livenews/3219917",
+    "importance": "medium"
+  },
+  {
+    "id": "e0e05ea3a5c8ceeb487d",
+    "time": "2026-12-23T16:42:08.000Z",
+    "source": "cls",
+    "title": "财联社12月24日电，Meta将于2月为青少年账户在Inst",
+    "content": "财联社12月24日电，Meta将于2月为青少年账户在Instagram上设置默认每日2小时使用上限，Meta称针该调整源于与52个州总检察长达成的协议。",
+    "url": "https://www.cls.cn/detail/2571014",
+    "importance": "medium"
+  },
+  {
+    "id": "306c2679e927bdfa2de5",
+    "time": "2026-12-23T16:42:08.000Z",
+    "source": "eastmoney",
+    "title": "Meta将于2月为青少年账户在Instagram上设置默认每日2小时使用上限 Meta称该调整源于与52个州总检察长达成的协议",
+    "content": "Meta将于2月为青少年账户在Instagram上设置默认每日2小时使用上限，Meta称该调整源于与52个州总检察长达成的协议。",
+    "url": "https://finance.eastmoney.com/a/202612243962662737.html",
+    "importance": "medium"
+  },
+  {
+    "id": "ba15596cf8c322362089",
+    "time": "2026-12-23T16:42:06.000Z",
+    "source": "sina",
+    "title": "美国媒体：美国加强了在古巴附近的侦察飞行。",
+    "content": "美国媒体：美国加强了在古巴附近的侦察飞行。",
+    "url": "https://finance.sina.cn/7x24/2026-12-24/detail-inkfcyau7666771.d.html",
+    "importance": "medium"
+  },
+  {
+    "id": "aa1c5a4f7af2def5d6fe",
+    "time": "2026-12-23T16:41:51.000Z",
+    "source": "sina",
+    "title": "Meta敦促YouTube等采取同等力度的青少年保护措施。",
+    "content": "Meta敦促YouTube等采取同等力度的青少年保护措施。",
+    "url": "https://finance.sina.cn/7x24/2026-12-24/detail-inkfcyac6618916.d.html",
+    "importance": "medium"
+  },
+  {
+    "id": "f0b483f5db670fc081f2",
+    "time": "2026-12-23T16:41:37.000Z",
+    "source": "jin10",
+    "title": "白俄罗斯总统卢卡申科签署法令，批准2027年立法草案编制计划。",
+    "content": "白俄罗斯总统卢卡申科签署法令，批准2027年立法草案编制计划。",
+    "url": "https://www.jin10.com/flash/20261224004137064800",
+    "importance": "medium"
+  },
+  {
+    "id": "e7e0566d7b66567da6a7",
+    "time": "2026-12-23T16:41:34.000Z",
+    "source": "sina",
+    "title": "美国媒体：美国加紧筹划可能对古巴发动的秘密袭击。",
+    "content": "美国媒体：美国加紧筹划可能对古巴发动的秘密袭击。",
+    "url": "https://finance.sina.cn/7x24/2026-12-24/detail-inkfcyac6618773.d.html",
+    "importance": "medium"
+  },
+  {
+    "id": "b20d00207450156778d2",
+    "time": "2026-12-23T16:41:23.000Z",
+    "source": "sina",
+    "title": "Meta：针对青少年的调整源于与52个州总检察长达成的协议。",
+    "content": "Meta：针对青少年的调整源于与52个州总检察长达成的协议。",
+    "url": "https://finance.sina.cn/7x24/2026-12-24/detail-inkfcyac6618646.d.html",
+    "importance": "medium"
+  },
+  {
+    "id": "6f9ddc9b43010f01959c",
+    "time": "2026-12-23T16:41:23.000Z",
+    "source": "eastmoney",
+    "title": "欧股主要指数收盘普涨",
+    "content": "欧股主要指数收盘普涨欧股主要指数收盘普涨，英国富时100指数涨0.97%，法国CAC40指数涨1.05%，德国DAX30指数涨1.44%，富时意大利MIB指数涨1.10%。",
+    "url": "https://finance.eastmoney.com/a/202612243962662615.html",
+    "importance": "medium"
+  },
+  {
+    "id": "c9d5676debe106f9b83a",
+    "time": "2026-12-23T16:41:07.000Z",
+    "source": "sina",
+    "title": "Meta将于2月为青少年账户在Instagram上设置默认每",
+    "content": "Meta将于2月为青少年账户在Instagram上设置默认每日2小时使用上限。",
+    "url": "https://finance.sina.cn/7x24/2026-12-24/detail-inkfcyaz7364362.d.html",
+    "importance": "medium"
+  },
+  {
+    "id": "00330c426f9039138557",
+    "time": "2026-12-23T16:40:32.000Z",
+    "source": "jin10",
+    "title": "德国DAX30指数12月23日（周三）收盘上涨353.79点，涨幅1.36%，报26305.01点；",
+    "content": "德国DAX30指数12月23日（周三）收盘上涨353.79点，涨幅1.36%，报26305.01点；英国富时100指数12月23日（周三）收盘上涨107.22点，涨幅0.99%，报10909.54点；法国CAC40指数12月23日（周三）收盘上涨88.59点，涨幅1.07%，报8355.68点；欧洲斯托克50指数12月23日（周三）收盘上涨70.12点，涨幅1.14%，报6243.15点；西班牙IBEX35指数12月23日（周三）收盘上涨173.36点，涨幅0.90%，报19472.66点；意大利富时MIB指数12月23日（周三）收盘上涨545.63点，涨幅1.08%，报51181.00点。",
+    "url": "https://www.jin10.com/flash/20261224004032035800",
+    "importance": "medium"
+  },
+  {
+    "id": "26e9ae0bc08751412fee",
+    "time": "2026-12-23T16:40:13.000Z",
+    "source": "cls",
+    "title": "欧股主要指数收盘普涨",
+    "content": "【欧股主要指数收盘普涨】财联社12月24日电，欧股主要指数收盘普涨，英国富时100指数涨0.97%，法国CAC40指数涨1.05%，德国DAX30指数涨1.44%，富时意大利MIB指数涨1.10%。",
+    "url": "https://www.cls.cn/detail/2571013",
+    "importance": "medium"
+  },
+  {
+    "id": "f624e91c5fa241e6b184",
+    "time": "2026-12-23T16:39:28.000Z",
+    "source": "sina",
+    "title": "美国能源信息署（EIA）称，最新一周成品车用汽油出口量降至2",
+    "content": "美国能源信息署（EIA）称，最新一周成品车用汽油出口量降至2025年8月以来最低水平。",
+    "url": "https://finance.sina.cn/7x24/2026-12-24/detail-inkfcyac6617789.d.html",
+    "importance": "medium"
+  },
+  {
+    "id": "4f267f0e10ef1c399aba",
+    "time": "2026-12-23T16:38:51.000Z",
+    "source": "eastmoney",
+    "title": "山西运城新绛县一厂区发生爆炸 已致2人死亡",
+    "content": "山西运城新绛县一厂区发生爆炸 已致2人死亡12月23日22时10分左右山西运城新绛经济技术开发区新绛德鑫化工有限公司发生爆炸，目前至少造成2人死亡。",
+    "url": "https://finance.eastmoney.com/a/202612243962662360.html",
+    "importance": "medium"
+  },
+  {
+    "id": "86a399e02921512f0a18",
+    "time": "2026-12-23T16:38:45.000Z",
+    "source": "wallstreetcn",
+    "title": "明晟公司MSCI北欧国家指数涨1%，连续五个交易日上涨，报4",
+    "content": "明晟公司MSCI北欧国家指数涨1%，连续五个交易日上涨，报409.80点。 在十个板块中，北欧工业板块涨幅最大。 爱立信（Telefonaktiebolaget LM Ericsson）涨2.8%，在一众北欧个股里领跑。",
+    "url": "https://wallstreetcn.com/livenews/3219916",
+    "importance": "medium"
+  },
+  {
+    "id": "7f62cbd449dd24db7c71",
+    "time": "2026-12-23T16:38:39.000Z",
+    "source": "sina",
+    "title": "委内瑞拉航运巨头威尔默·鲁佩尔蒂称，如果举行选举，他计划参选",
+    "content": "委内瑞拉航运巨头威尔默·鲁佩尔蒂称，如果举行选举，他计划参选拉瓜伊拉州州长。",
+    "url": "https://finance.sina.cn/7x24/2026-12-24/detail-inkfcyau7664995.d.html",
+    "importance": "medium"
+  },
+  {
+    "id": "de719f413f2f57416957",
+    "time": "2026-12-23T16:38:25.000Z",
+    "source": "sina",
+    "title": "委内瑞拉航运巨头威尔默·鲁佩尔蒂称，委内瑞拉石油焦月度出口量",
+    "content": "委内瑞拉航运巨头威尔默·鲁佩尔蒂称，委内瑞拉石油焦月度出口量降至5万至10万吨；在他的公司主导这项贸易时，月出口量曾达60万吨。",
+    "url": "https://finance.sina.com.cn/7x24/",
+    "importance": "medium"
+  },
+  {
+    "id": "720b41d2b0c9a5bf8e3a",
+    "time": "2026-12-23T16:38:03.000Z",
+    "source": "sina",
+    "title": "委内瑞拉航运巨头威尔默·鲁佩尔蒂称，他在3月遭到情报部门拘留",
+    "content": "委内瑞拉航运巨头威尔默·鲁佩尔蒂称，他在3月遭到情报部门拘留，起因是他向委内瑞拉国家石油公司（PDVSA）追讨6.1亿美元款项。",
+    "url": "https://finance.sina.cn/7x24/2026-12-24/detail-inkfcyaz7362965.d.html",
+    "importance": "medium"
+  },
+  {
+    "id": "f7997e73dfbbb592a098",
+    "time": "2026-12-23T16:37:52.000Z",
+    "source": "cls",
+    "title": "山西运城新绛县一厂区发生爆炸 已致2人死亡",
+    "content": "【山西运城新绛县一厂区发生爆炸 已致2人死亡】财联社12月24日电，12月23日22时10分左右山西运城新绛经济技术开发区新绛德鑫化工有限公司发生爆炸，目前至少造成2人死亡。 （央视新闻）",
+    "url": "https://www.cls.cn/detail/2571012",
+    "importance": "medium"
+  },
+  {
+    "id": "89a0a138e5afff92b713",
+    "time": "2026-12-23T16:37:33.000Z",
+    "source": "sina",
+    "title": "市场资讯：阿斯麦公司寻求的具体变更，与其维修价值数亿美元设备",
+    "content": "市场资讯：阿斯麦公司寻求的具体变更，与其维修价值数亿美元设备的能力有关。",
+    "url": "https://finance.sina.cn/7x24/2026-12-24/detail-inkfcyac6616871.d.html",
+    "importance": "medium"
+  },
+  {
+    "id": "749fe6a99437d01a19a2",
+    "time": "2026-12-23T16:37:27.000Z",
+    "source": "wallstreetcn",
+    "title": "阿斯麦拟游说美国修改MATCH法案",
+    "content": "荷兰光刻机制造商阿斯麦(ASML)正计划游说美国国会议员，要求修改MATCH法案的实施机制，以保护其已在海外部署的设备。知情人士称，阿斯麦希望获得继续维护海外设备的权利，并争取逐案申请出口许可，而非面临全面销售禁令。MATCH法案目前拟限制阿斯麦向海外出售部分较低端芯片制造设备，并禁止其为现有设备提供维护服务。 分析师指出，相比未来设备销售受限，无法继续维护海外现有设备可能是阿斯麦面临的更大风险。阿斯麦股价周二下跌超4%，第四季度累计下跌超25%。（CNBC）",
+    "url": "https://wallstreetcn.com/livenews/3219915",
+    "importance": "medium"
+  },
+  {
+    "id": "b400d91c48cfd2c396d9",
+    "time": "2026-12-23T16:35:25.000Z",
+    "source": "sina",
+    "title": "阿斯麦计划游说反对美国针对英伟达的人工智能芯片法案。",
+    "content": "阿斯麦计划游说反对美国针对英伟达的人工智能芯片法案。",
+    "url": "https://finance.sina.cn/7x24/2026-12-24/detail-inkfcyac6615502.d.html",
+    "importance": "medium"
+  },
+  {
+    "id": "e2f399bcd8316b7cfade",
+    "time": "2026-12-23T16:34:57.000Z",
+    "source": "sina",
+    "title": "官方通报山西新绛爆炸：事故原因正在进一步核查2026年12月",
+    "content": "官方通报山西新绛爆炸：事故原因正在进一步核查2026年12月23日22时10分左右，山西省运城市新绛县经济技术开发区德鑫化工有限公司发生爆炸。事故发生后，县委、县政府启动应急响应，消防、应急、公安、卫健、生态环境等部门赶赴现场开展抢险救援、人员核查、群众疏散和环境监测等工作。目前，现场处置正在有序进行，相关人员情况、事故原因正在进一步核查。请广大群众远离警戒区域，注意自身安全。后续相关情况将及时向社会公布。（央视新闻）",
+    "url": "https://finance.sina.cn/7x24/2026-12-24/detail-inkfcyaz7361015.d.html",
+    "importance": "medium"
+  },
+  {
+    "id": "6e0d4d3c98ada42801f4",
+    "time": "2026-12-23T16:34:29.000Z",
+    "source": "sina",
+    "title": "孟加拉国前总理哈西娜将于周六经陆路回国。",
+    "content": "孟加拉国前总理哈西娜将于周六经陆路回国。",
+    "url": "https://finance.sina.cn/7x24/2026-12-24/detail-inkfcyac6614840.d.html",
+    "importance": "medium"
+  },
+  {
+    "id": "af4b03c1437ab17233a2",
+    "time": "2026-12-23T16:34:17.000Z",
+    "source": "eastmoney",
+    "title": "平陆运河货运量突破500万吨",
+    "content": "平陆运河货运量突破500万吨记者从广西壮族自治区交通运输厅获悉，12月23日21时5分，通过“水运智慧大脑”广西水运江河海一体化智慧调度平台精准编排、科学调度，载货4955.4吨的“润港068”轮顺利通过平陆运河青年船闸。至此，平陆运河累计货运量突破500万吨。",
+    "url": "https://finance.eastmoney.com/a/202612243962661942.html",
+    "importance": "medium"
+  },
+  {
+    "id": "8d35fe2331266c0db9ad",
+    "time": "2026-12-23T16:33:36.000Z",
+    "source": "cls",
+    "title": "财联社12月24日电，美国财政部拍卖四个月期国债，得标利率4",
+    "content": "财联社12月24日电，美国财政部拍卖四个月期国债，得标利率4.435%，投标倍数2.96。",
+    "url": "https://www.cls.cn/detail/2571010",
+    "importance": "medium"
+  },
+  {
+    "id": "86582f9c6e781a4a50f7",
+    "time": "2026-12-23T16:33:36.000Z",
+    "source": "eastmoney",
+    "title": "美国财政部拍卖四个月期国债 得标利率4.435% 投标倍数2.96",
+    "content": "美国财政部拍卖四个月期国债，得标利率4.435%，投标倍数2.96。",
+    "url": "https://finance.eastmoney.com/a/202612243962662052.html",
+    "importance": "medium"
+  },
+  {
+    "id": "37cf8c288db850d3214f",
+    "time": "2026-12-23T16:32:44.000Z",
+    "source": "wallstreetcn",
+    "title": "山西运城新绛县一厂区发生爆炸，爆炸至少造成2人死亡",
+    "content": "记者从山西省运城市相关部门获悉，12月23日22时许，运城市新绛县一厂区发生爆炸，现场伴随较大火势与浓烟，周围多个建筑窗户被震碎，当地消防应急部门调集周边救援力量赶赴现场增援。 目前造成2人死亡。（新华社）",
+    "url": "https://wallstreetcn.com/livenews/3219914",
+    "importance": "medium"
+  },
+  {
+    "id": "91af21ea8ecf585ed098",
+    "time": "2026-12-23T16:32:42.000Z",
+    "source": "sina",
+    "title": "欧洲主要股指收盘普涨欧洲STOXX 600指数上涨1.02%",
+    "content": "欧洲主要股指收盘普涨欧洲STOXX 600指数上涨1.02%，欧洲斯托克指数上涨1.07%，欧元区蓝筹股上涨1.11%。英国富时100指数上涨0.96%，德国DAX指数上涨1.44%，法国CAC40指数上涨1.05%，西班牙IBEX指数上涨0.95%。",
+    "url": "https://finance.sina.cn/7x24/2026-12-24/detail-inkfcyau7660704.d.html",
+    "importance": "medium"
+  },
+  {
+    "id": "0add3cf710c087af79c4",
+    "time": "2026-12-23T16:32:09.000Z",
+    "source": "sina",
+    "title": "美国财政部拍卖四个月期国债，得标利率4.435%，投标倍数2",
+    "content": "美国财政部拍卖四个月期国债，得标利率4.435%，投标倍数2.96。",
+    "url": "https://finance.sina.cn/7x24/2026-12-24/detail-inkfcyau7660266.d.html",
+    "importance": "medium"
+  },
+  {
+    "id": "9b047b3344141fefd315",
+    "time": "2026-12-23T16:32:05.000Z",
+    "source": "wallstreetcn",
+    "title": "美国财政部拍卖四个月期国债，得标利率4.435%，投标倍数2",
+    "content": "美国财政部拍卖四个月期国债，得标利率4.435%，投标倍数2.96。",
+    "url": "https://wallstreetcn.com/livenews/3219913",
+    "importance": "medium"
+  },
+  {
+    "id": "0b997cba0834075a4716",
+    "time": "2026-12-23T16:32:04.000Z",
+    "source": "sina",
+    "title": "英国海事贸易行动办公室：一艘油轮被一枚不明发射物击中。",
+    "content": "英国海事贸易行动办公室：一艘油轮被一枚不明发射物击中。",
+    "url": "https://finance.sina.cn/7x24/2026-12-24/detail-inkfcyan1481399.d.html",
+    "importance": "medium"
+  },
+  {
+    "id": "15da2f68ceba3a855e81",
+    "time": "2026-12-23T16:31:56.000Z",
+    "source": "wallstreetcn",
+    "title": "美国财政部拍卖两年期浮息国债（FRNS），贴现利率0.075",
+    "content": "美国财政部拍卖两年期浮息国债（FRNS），贴现利率0.075%，投标倍数2.84。",
+    "url": "https://wallstreetcn.com/livenews/3219912",
+    "importance": "medium"
+  },
+  {
+    "id": "5b72deaae8941fe7b3cc",
+    "time": "2026-12-23T16:31:52.000Z",
+    "source": "sina",
+    "title": "英国海事贸易行动办公室：收到伊拉克巴士拉以南发生事件的报告。",
+    "content": "英国海事贸易行动办公室：收到伊拉克巴士拉以南发生事件的报告。",
+    "url": "https://finance.sina.cn/7x24/2026-12-24/detail-inkfcyan1481318.d.html",
+    "importance": "medium"
+  },
+  {
+    "id": "b1f93acff54ea1478a54",
+    "time": "2026-12-23T16:31:48.000Z",
+    "source": "sina",
+    "title": "美国1年期10个月浮动利率票据贴现利润率为0.075%。",
+    "content": "美国1年期10个月浮动利率票据贴现利润率为0.075%。",
+    "url": "https://finance.sina.cn/7x24/2026-12-24/detail-inkfcyan1481287.d.html",
+    "importance": "medium"
+  },
+  {
+    "id": "d1ddda93a626a64d7177",
+    "time": "2026-12-23T16:30:35.000Z",
+    "source": "sina",
+    "title": "新绛爆炸至少造成2人死亡12月23日22时10分左右，新绛经",
+    "content": "新绛爆炸至少造成2人死亡12月23日22时10分左右，新绛经济技术开发区新绛德鑫化工有限公司发生爆炸，目前造成2人死亡。（新华社）",
+    "url": "https://finance.sina.cn/7x24/2026-12-24/detail-inkfcyan1480655.d.html",
+    "importance": "medium"
+  },
+  {
+    "id": "10e50f19b33865566306",
+    "time": "2026-12-23T16:30:26.000Z",
+    "source": "wallstreetcn",
+    "title": "德国DAX 30指数初步收涨1.5%，报26328.10点。",
+    "content": "德国DAX 30指数初步收涨1.5%，报26328.10点。 法国股指初步收涨1.09%，意大利股指初步收涨1.11%、银行指数涨1.41%，英国股指初步收涨1.01%。",
+    "url": "https://wallstreetcn.com/livenews/3219911",
+    "importance": "medium"
+  },
+  {
+    "id": "cf60cfe4eba89e849e71",
+    "time": "2026-12-23T16:30:21.000Z",
+    "source": "wallstreetcn",
+    "title": "欧洲STOXX 600指数初步收涨1.05%，报657.37",
+    "content": "欧洲STOXX 600指数初步收涨1.05%，报657.37点。 欧元区STOXX 50指数初步收涨1.14%，报6243.37点，高开之后平缓地继续上涨。 富时泛欧绩优300指数初步收涨1.1%，报2617.89点。",
+    "url": "https://wallstreetcn.com/livenews/3219910",
+    "importance": "medium"
+  },
+  {
+    "id": "6201395df3a662a68550",
+    "time": "2026-12-23T16:29:24.000Z",
+    "source": "cls",
+    "title": "财联社12月24日电，美国能源信息署消息，墨西哥湾沿岸炼油厂",
+    "content": "财联社12月24日电，美国能源信息署消息，墨西哥湾沿岸炼油厂最新一周开工率升至历史高位。",
+    "url": "https://www.cls.cn/detail/2571009",
+    "importance": "medium"
+  },
+  {
+    "id": "ab1fc41a9adac9995994",
+    "time": "2026-12-23T16:29:24.000Z",
+    "source": "eastmoney",
+    "title": "美国能源信息署消息：墨西哥湾沿岸炼油厂最新一周开工率升至历史高位",
+    "content": "美国能源信息署消息，墨西哥湾沿岸炼油厂最新一周开工率升至历史高位。",
+    "url": "https://finance.eastmoney.com/a/202612243962661898.html",
+    "importance": "medium"
+  },
+  {
+    "id": "eec0f5bc5512fcc4bc3f",
+    "time": "2026-12-23T16:29:14.000Z",
+    "source": "eastmoney",
+    "title": "乌称俄军持续袭击基辅 已致6死多伤",
+    "content": "乌称俄军持续袭击基辅 已致6死多伤当地时间23日，乌克兰基辅市市长克利奇科通报称，自22日晚以来，俄军使用各类无人机和导弹持续袭击乌克兰首都基辅，当地住宅楼及其他基础设施等遭到破坏。",
+    "url": "https://finance.eastmoney.com/a/202612243962661114.html",
+    "importance": "medium"
+  },
+  {
+    "id": "28a60dd966b13e4e3204",
+    "time": "2026-12-23T16:28:02.000Z",
+    "source": "sina",
+    "title": "美国能源信息署（EIA）称，墨西哥湾沿岸炼厂最新一周开工率升",
+    "content": "美国能源信息署（EIA）称，墨西哥湾沿岸炼厂最新一周开工率升至历史最高水平。",
+    "url": "https://finance.sina.cn/7x24/2026-12-24/detail-inkfcyau7658163.d.html",
+    "importance": "medium"
+  },
+  {
+    "id": "157ad2c584e8657b245f",
+    "time": "2026-12-23T16:27:51.000Z",
+    "source": "sina",
+    "title": "加拿大外交部：所有在基辅的加拿大工作人员均安全，已全部确认下",
+    "content": "加拿大外交部：所有在基辅的加拿大工作人员均安全，已全部确认下落。",
+    "url": "https://finance.sina.cn/7x24/2026-12-24/detail-inkfcyan1479304.d.html",
+    "importance": "medium"
+  },
+  {
+    "id": "4fe7dd3d319fef9af602",
+    "time": "2026-12-23T16:25:19.000Z",
+    "source": "cls",
+    "title": "乌称俄军持续袭击基辅 已致6死多伤",
+    "content": "【乌称俄军持续袭击基辅 已致6死多伤】财联社12月24日电，乌克兰基辅市市长克利奇科通报称，自22日晚以来，俄军使用各类无人机和导弹持续袭击乌克兰首都基辅，当地住宅楼及其他基础设施等遭到破坏。克利奇科称，仅23日白天，俄军袭击已导致基辅6人死亡，另有10人受伤。 （央视新闻）",
+    "url": "https://www.cls.cn/detail/2571007",
+    "importance": "medium"
+  },
+  {
+    "id": "ab4b80c674587614434c",
+    "time": "2026-12-23T16:23:31.000Z",
+    "source": "wallstreetcn",
+    "title": "FTAI Aviation Ltd.上涨4.2%，刷新日高。",
+    "content": "FTAI Aviation Ltd.上涨4.2%，刷新日高。 Jefferies称，与马斯克旗下太空探索公SpaceX关联的数据中心许可包含FTAI的产品。",
+    "url": "https://wallstreetcn.com/livenews/3219908",
+    "importance": "medium"
+  },
+  {
     "id": "a42a55f723ad79f3b88f",
     "time": "2026-12-23T16:19:20.000Z",
     "source": "sina",
     "title": "伊拉克方面称，周三在巴士拉港以南有两艘油轮遭到袭击。",
     "content": "伊拉克方面称，周三在巴士拉港以南有两艘油轮遭到袭击。",
     "url": "https://finance.sina.cn/7x24/2026-12-24/detail-inkfcyaz7351315.d.html",
+    "importance": "medium"
+  },
+  {
+    "id": "79401e6b8e9577645798",
+    "time": "2026-12-23T16:19:01.000Z",
+    "source": "eastmoney",
+    "title": "日本执政阵营强推削减议席相关法案引担忧",
+    "content": "日本执政阵营强推削减议席相关法案引担忧日本参议院全体会议23日投票通过削减众议院31个议席的相关法案，该法案此前已在众议院获得通过。此次调整后，众议院中的比例代表席位数将从176个减至145个，总议席数也将从465个减至434个。",
+    "url": "https://finance.eastmoney.com/a/202612243962660338.html",
     "importance": "medium"
   },
   {
@@ -759,7 +1749,7 @@
     "time": "2026-12-23T15:30:09.000Z",
     "source": "wallstreetcn",
     "title": "美国能源信息署（EIA）：美国上周EIA原油库存增加82.8",
-    "content": "美国能源信息署（EIA）：美国上周EIA原油库存增加82.8万桶，分析师预期减少98.4万桶，之前一周下降207.4万桶。 美国西海岸汽油库存创季节性历史新低。",
+    "content": "美国能源信息署（EIA）：美国上周EIA原油库存增加82.8万桶，分析师预期减少98.4万桶，之前一周下降207.4万桶。 美国西海岸汽油库存创季节性历史新低。 美国炼油厂原油净投入量升至2019年12月以来最高水平。 美国炼油厂最新一周开工率升至1998年9月以来最高水平。",
     "url": "https://wallstreetcn.com/livenews/3219897",
     "importance": "medium"
   },
