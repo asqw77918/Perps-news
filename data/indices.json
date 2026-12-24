@@ -2,18 +2,18 @@
   {
     "symbol": "399001.SZ",
     "name": "深证成指",
-    "price": 10458.79,
-    "change": 21.506,
-    "changePercent": 0.21,
-    "timestamp": "2026-12-24T04:21:34.188Z"
+    "price": 10453.39,
+    "change": 16.102,
+    "changePercent": 0.15,
+    "timestamp": "2026-12-24T05:14:31.539Z"
   },
   {
     "symbol": "000001.SS",
     "name": "上证指数",
-    "price": 3574.9298,
-    "change": -3.697,
-    "changePercent": -0.1,
-    "timestamp": "2026-12-24T04:21:34.194Z"
+    "price": 3574.0815,
+    "change": -4.5453,
+    "changePercent": -0.13,
+    "timestamp": "2026-12-24T05:14:31.550Z"
   },
   {
     "symbol": "^IXIC",
@@ -21,30 +21,30 @@
     "price": 22484.07,
     "change": 99.37,
     "changePercent": 0.44,
-    "timestamp": "2026-12-24T04:21:34.186Z"
+    "timestamp": "2026-12-24T05:14:31.560Z"
   },
   {
     "symbol": "000688.SS",
     "name": "科创50",
-    "price": 1247.5848,
-    "change": 1.3718,
-    "changePercent": 0.11,
-    "timestamp": "2026-12-24T04:21:34.192Z"
+    "price": 1242.4471,
+    "change": -3.7659,
+    "changePercent": -0.3,
+    "timestamp": "2026-12-24T05:14:31.561Z"
   },
   {
     "symbol": "000905.SS",
     "name": "中证500",
-    "price": 6399.3016,
-    "change": 22.5996,
+    "price": 6399.3179,
+    "change": 22.6159,
     "changePercent": 0.35,
-    "timestamp": "2026-12-24T04:21:34.193Z"
+    "timestamp": "2026-12-24T05:14:31.543Z"
   },
   {
     "symbol": "000852.SS",
     "name": "中证1000",
-    "price": 6037.216,
-    "change": 42.8757,
-    "changePercent": 0.72,
-    "timestamp": "2026-12-24T04:21:34.189Z"
+    "price": 6043.9537,
+    "change": 49.6134,
+    "changePercent": 0.83,
+    "timestamp": "2026-12-24T05:14:31.540Z"
   }
 ]
