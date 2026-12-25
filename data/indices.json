@@ -5,7 +5,7 @@
     "price": 10310.05,
     "change": -168.004,
     "changePercent": -1.6,
-    "timestamp": "2026-12-25T18:41:38.248Z"
+    "timestamp": "2026-12-25T23:25:57.479Z"
   },
   {
     "symbol": "000001.SS",
@@ -13,7 +13,7 @@
     "price": 3557.7365,
     "change": -25.9876,
     "changePercent": -0.73,
-    "timestamp": "2026-12-25T18:41:38.244Z"
+    "timestamp": "2026-12-25T23:25:57.476Z"
   },
   {
     "symbol": "^IXIC",
@@ -21,7 +21,7 @@
     "price": 22484.07,
     "change": 99.37,
     "changePercent": 0.44,
-    "timestamp": "2026-12-25T18:41:38.249Z"
+    "timestamp": "2026-12-25T23:25:57.480Z"
   },
   {
     "symbol": "000688.SS",
@@ -29,7 +29,7 @@
     "price": 1234.6207,
     "change": -28.4383,
     "changePercent": -2.25,
-    "timestamp": "2026-12-25T18:41:38.251Z"
+    "timestamp": "2026-12-25T23:25:57.478Z"
   },
   {
     "symbol": "000905.SS",
@@ -37,7 +37,7 @@
     "price": 6317.7717,
     "change": -93.8808,
     "changePercent": -1.46,
-    "timestamp": "2026-12-25T18:41:38.247Z"
+    "timestamp": "2026-12-25T23:25:57.482Z"
   },
   {
     "symbol": "000852.SS",
@@ -45,6 +45,6 @@
     "price": 5930.476,
     "change": -133.8951,
     "changePercent": -2.21,
-    "timestamp": "2026-12-25T18:41:38.245Z"
+    "timestamp": "2026-12-25T23:25:57.477Z"
   }
 ]
