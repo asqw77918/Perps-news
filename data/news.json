@@ -1,5 +1,813 @@
 [
   {
+    "id": "6fc91d53e9b9313eac05",
+    "time": "2026-12-29T17:21:15.000Z",
+    "source": "sina",
+    "title": "巴西国家石油公司表示，梅罗油田的产量已超过每日80万桶。",
+    "content": "巴西国家石油公司表示，梅罗油田的产量已超过每日80万桶。",
+    "url": "https://finance.sina.cn/7x24/2026-12-30/detail-inkfvsyu9596930.d.html",
+    "importance": "medium"
+  },
+  {
+    "id": "dbdb552ccdfd3db53c8e",
+    "time": "2026-12-29T17:20:08.000Z",
+    "source": "sina",
+    "title": "美国驻联合国代表：古巴数十年来一直在美国街头、学校和大学校园",
+    "content": "美国驻联合国代表：古巴数十年来一直在美国街头、学校和大学校园中制造分裂。",
+    "url": "https://finance.sina.cn/7x24/2026-12-30/detail-inkfvsyu9596579.d.html",
+    "importance": "medium"
+  },
+  {
+    "id": "e68b5bc2cf3d03518a2f",
+    "time": "2026-12-29T17:19:55.000Z",
+    "source": "jin10",
+    "title": "美国驻联合国代表：我必须说，在我们的近海开发一批包括水下、水面和空中在内的单向自杀式攻击无人机，完全",
+    "content": "美国驻联合国代表：我必须说，在我们的近海开发一批包括水下、水面和空中在内的单向自杀式攻击无人机，完全没有任何理由。拥有这种进攻能力究竟是为了什么？是为了攻击牙买加吗？还是多米尼加共和国？还是巴哈马？",
+    "url": "https://www.jin10.com/flash/20261230011955324800",
+    "importance": "medium"
+  },
+  {
+    "id": "af311e744ddf10d347a1",
+    "time": "2026-12-29T17:19:23.000Z",
+    "source": "wallstreetcn",
+    "title": "WTI原油日内跌幅达1.0%，报79.09美元/桶。 纽约金",
+    "content": "WTI原油日内跌幅达1.0%，报79.09美元/桶。 纽约金日内跌幅达1.0%，报3567.05美元/盎司。",
+    "url": "https://wallstreetcn.com/livenews/3222765",
+    "importance": "medium"
+  },
+  {
+    "id": "4730db3630275502c8f4",
+    "time": "2026-12-29T17:18:22.000Z",
+    "source": "wallstreetcn",
+    "title": "美国中央司令部：美军水兵在罗斯福号航母起飞一架E/A-18G",
+    "content": "美国中央司令部：美军水兵在罗斯福号航母起飞一架E/A-18G咆哮者电子战机。",
+    "url": "https://wallstreetcn.com/livenews/3222764",
+    "importance": "medium"
+  },
+  {
+    "id": "33c02b4c4a76ad60c6be",
+    "time": "2026-12-29T17:18:18.000Z",
+    "source": "sina",
+    "title": "WTI原油日内跌1%，现报79.09美元/桶。",
+    "content": "WTI原油日内跌1%，现报79.09美元/桶。",
+    "url": "https://finance.sina.cn/7x24/2026-12-30/detail-inkfvsyy1069314.d.html",
+    "importance": "medium"
+  },
+  {
+    "id": "092c5cee419596da2c18",
+    "time": "2026-12-29T17:17:59.000Z",
+    "source": "sina",
+    "title": "美国驻联合国代表：我们一再看到无人机技术在全球范围内扩散。该",
+    "content": "美国驻联合国代表：我们一再看到无人机技术在全球范围内扩散。该技术只有一个目的，且已被安理会谴责。凭借正确的技术与错误的意图，胡塞武装在一个关键咽喉要道挟持了商业贸易。",
+    "url": "https://finance.sina.cn/7x24/2026-12-30/detail-inkfvsyy1069244.d.html",
+    "importance": "medium"
+  },
+  {
+    "id": "6b9d7e134a155fe07f92",
+    "time": "2026-12-29T17:17:21.000Z",
+    "source": "sina",
+    "title": "美国中央司令部：美军水兵在罗斯福号航母起飞一架E/A-18G",
+    "content": "美国中央司令部：美军水兵在罗斯福号航母起飞一架E/A-18G咆哮者电子战机。",
+    "url": "https://finance.sina.cn/7x24/2026-12-30/detail-inkfvsyy1069050.d.html",
+    "importance": "medium"
+  },
+  {
+    "id": "9cd5c0adfb758836c132",
+    "time": "2026-12-29T17:15:21.000Z",
+    "source": "jin10",
+    "title": "WTI原油日内跌超1.00%，现报79.31美元/桶。",
+    "content": "WTI原油日内跌超1.00%，现报79.31美元/桶。",
+    "url": "https://www.jin10.com/flash/20261230011521828800",
+    "importance": "medium"
+  },
+  {
+    "id": "61f036150d276c881c59",
+    "time": "2026-12-29T17:15:17.000Z",
+    "source": "sina",
+    "title": "美国驻联合国代表：古巴方面一边宣称物资紧缺，一边却可获取军工",
+    "content": "美国驻联合国代表：古巴方面一边宣称物资紧缺，一边却可获取军工组件。",
+    "url": "https://finance.sina.cn/7x24/2026-12-30/detail-inkfvsyw5442293.d.html",
+    "importance": "medium"
+  },
+  {
+    "id": "ab0cd6c7c56864196760",
+    "time": "2026-12-29T17:14:03.000Z",
+    "source": "sina",
+    "title": "美国驻联合国代表：在古巴海岸附近开发包括水下、水面和空中单向",
+    "content": "美国驻联合国代表：在古巴海岸附近开发包括水下、水面和空中单向自杀式攻击无人机在内的武器库毫无理由。拥有这种进攻性能力的目的是什么？是为了攻击牙买加、多米尼加共和国还是巴哈马？",
+    "url": "https://finance.sina.cn/7x24/2026-12-30/detail-inkfvsyu9594654.d.html",
+    "importance": "medium"
+  },
+  {
+    "id": "8bf1fdeae679125e42e7",
+    "time": "2026-12-29T17:11:52.000Z",
+    "source": "jin10",
+    "title": "以色列总理埃森科特与辛贝特（以色列国家安全局）负责人齐尼一同视察辛贝特总部。",
+    "content": "以色列总理埃森科特与辛贝特（以色列国家安全局）负责人齐尼一同视察辛贝特总部。",
+    "url": "https://www.jin10.com/flash/20261230011152142800",
+    "importance": "medium"
+  },
+  {
+    "id": "b2d50d3dff4fbb1418d7",
+    "time": "2026-12-29T17:10:27.000Z",
+    "source": "jin10",
+    "title": "【英伟达AI芯片市场主导地位面临挑战 客户转向替代芯片】金十数据12月30日讯，英伟达(NVDA.O",
+    "content": "【英伟达AI芯片市场主导地位面临挑战 客户转向替代芯片】金十数据12月30日讯，英伟达(NVDA.O)面临客户转向竞争对手、谷歌(GOOG.O)扩大自研芯片产能及黄仁勋面临国会调查等多重压力。据外媒报道，越来越多客户开始考虑谷歌TPU和AMD(AMD.O)芯片，AI辅助软件开发也降低了企业摆脱英伟达CUDA平台的难度。谷歌预计2027年芯片代工产量将接近英伟达，并向Meta(META.O)出租大部分2027年TPU产能。微软(MSFT.O)也计划推进芯片供应多元化。不过，英伟达目前需求仍超过供应，预计下一财年营收增长75%、超过7000亿美元。短期业绩虽有支撑，但竞争加剧和客户议价能力提升正逐步削弱其市场主导地位。",
+    "url": "https://www.jin10.com/flash/20261230011027927800",
+    "importance": "medium"
+  },
+  {
+    "id": "6be2221e45088fba78c0",
+    "time": "2026-12-29T17:09:54.000Z",
+    "source": "sina",
+    "title": "古巴驻联合国代表：我国军队已处于全面战备状态。",
+    "content": "古巴驻联合国代表：我国军队已处于全面战备状态。",
+    "url": "https://finance.sina.cn/7x24/2026-12-30/detail-inkfvsyy1066290.d.html",
+    "importance": "medium"
+  },
+  {
+    "id": "0f569e4eaac33ef234c6",
+    "time": "2026-12-29T17:09:47.000Z",
+    "source": "sina",
+    "title": "古巴驻联合国代表：我们对胜利抱有绝对信念，必将取得胜利。",
+    "content": "古巴驻联合国代表：我们对胜利抱有绝对信念，必将取得胜利。",
+    "url": "https://finance.sina.cn/7x24/2026-12-30/detail-inkfvsyy1066250.d.html",
+    "importance": "medium"
+  },
+  {
+    "id": "1fce6e2aa8fcd76a6df1",
+    "time": "2026-12-29T17:09:30.000Z",
+    "source": "jin10",
+    "title": "古巴驻联合国代表：古巴武装部队处于全面战备状态。",
+    "content": "古巴驻联合国代表：古巴武装部队处于全面战备状态。",
+    "url": "https://www.jin10.com/flash/20261230010930573800",
+    "importance": "medium"
+  },
+  {
+    "id": "555c721f3be78d425ea0",
+    "time": "2026-12-29T17:09:23.000Z",
+    "source": "sina",
+    "title": "莫德纳股价上涨7%，此前该公司在与Arbutus的专利和解中",
+    "content": "莫德纳股价上涨7%，此前该公司在与Arbutus的专利和解中避免了13亿美元的赔偿。",
+    "url": "https://finance.sina.cn/7x24/2026-12-30/detail-inkfvsyy1066030.d.html",
+    "importance": "medium"
+  },
+  {
+    "id": "1ba10947783145c37d6c",
+    "time": "2026-12-29T17:09:10.000Z",
+    "source": "jin10",
+    "title": "古巴驻联合国代表：古巴不会放弃自卫的主权权利，并将为此采取一切措施。",
+    "content": "古巴驻联合国代表：古巴不会放弃自卫的主权权利，并将为此采取一切措施。",
+    "url": "https://www.jin10.com/flash/20261230010910821800",
+    "importance": "medium"
+  },
+  {
+    "id": "07bfac27bbe3c2827939",
+    "time": "2026-12-29T17:09:00.000Z",
+    "source": "jin10",
+    "title": "美国司法部称，一名与委内瑞拉前总统马杜罗政权有关联的委内瑞拉商人已被国土安全部特别工作组逮捕，其被控",
+    "content": "美国司法部称，一名与委内瑞拉前总统马杜罗政权有关联的委内瑞拉商人已被国土安全部特别工作组逮捕，其被控涉及委内瑞拉食品合同和石油的洗钱罪名。",
+    "url": "https://www.jin10.com/flash/20261230010900287800",
+    "importance": "medium"
+  },
+  {
+    "id": "4eac173e9ba027b7f71e",
+    "time": "2026-12-29T17:08:51.000Z",
+    "source": "sina",
+    "title": "美国司法部表示，一名与马杜罗政权有关联的委内瑞拉商人被国土安",
+    "content": "美国司法部表示，一名与马杜罗政权有关联的委内瑞拉商人被国土安全部特遣队逮捕，罪名是涉嫌参与委内瑞拉食品合同和石油相关的洗钱活动。",
+    "url": "https://finance.sina.cn/7x24/2026-12-30/detail-inkfvsyy1065864.d.html",
+    "importance": "medium"
+  },
+  {
+    "id": "fe7590e585c4fb1fa1a7",
+    "time": "2026-12-29T17:08:33.000Z",
+    "source": "jin10",
+    "title": "古巴驻联合国代表：美国为将袭击合法化而援引的借口纯属诽谤，毫无事实依据。",
+    "content": "古巴驻联合国代表：美国为将袭击合法化而援引的借口纯属诽谤，毫无事实依据。",
+    "url": "https://www.jin10.com/flash/20261230010833290800",
+    "importance": "medium"
+  },
+  {
+    "id": "a784337e8373bd41d779",
+    "time": "2026-12-29T17:08:21.000Z",
+    "source": "jin10",
+    "title": "古巴驻联合国代表：古巴既未获取也未研发用于攻击美国的进攻性武器。",
+    "content": "古巴驻联合国代表：古巴既未获取也未研发用于攻击美国的进攻性武器。",
+    "url": "https://www.jin10.com/flash/20261230010821563800",
+    "importance": "medium"
+  },
+  {
+    "id": "3959b9df0204833eb93a",
+    "time": "2026-12-29T17:08:14.000Z",
+    "source": "eastmoney",
+    "title": "中方在联合国安理会强烈谴责美国军事打击古巴",
+    "content": "中方在联合国安理会强烈谴责美国军事打击古巴中国常驻联合国代表傅聪29日在安理会古巴局势紧急公开会上发言，强烈谴责美国对古巴发动军事打击。",
+    "url": "https://finance.eastmoney.com/a/202612303967257233.html",
+    "importance": "medium"
+  },
+  {
+    "id": "458613039dc995900d66",
+    "time": "2026-12-29T17:07:37.000Z",
+    "source": "sina",
+    "title": "美国参议院民主党领袖舒默：汉密尔顿参议员加入参议院情报委员会",
+    "content": "美国参议院民主党领袖舒默：汉密尔顿参议员加入参议院情报委员会。",
+    "url": "https://finance.sina.cn/7x24/2026-12-30/detail-inkfvsyu9592013.d.html",
+    "importance": "medium"
+  },
+  {
+    "id": "c443f31fae6999d65193",
+    "time": "2026-12-29T17:05:32.000Z",
+    "source": "sina",
+    "title": "古巴常驻联合国代表：古巴完全拒绝这一非法、无理且无端的军事侵",
+    "content": "古巴常驻联合国代表：古巴完全拒绝这一非法、无理且无端的军事侵略行为。此举违反国际法。",
+    "url": "https://finance.sina.cn/7x24/2026-12-30/detail-inkfvsyu9591289.d.html",
+    "importance": "medium"
+  },
+  {
+    "id": "51b49dc050aef11882a7",
+    "time": "2026-12-29T17:04:47.000Z",
+    "source": "jin10",
+    "title": "古巴驻联合国代表：古巴谴责并坚决反对这一完全非法、毫无正当理由且无端发动的军事侵略。",
+    "content": "古巴驻联合国代表：古巴谴责并坚决反对这一完全非法、毫无正当理由且无端发动的军事侵略。",
+    "url": "https://www.jin10.com/flash/20261230010447930800",
+    "importance": "medium"
+  },
+  {
+    "id": "91887e94c76c19e00f69",
+    "time": "2026-12-29T17:02:44.000Z",
+    "source": "jin10",
+    "title": "古巴驻联合国代表：政权更迭永远不会发生。",
+    "content": "古巴驻联合国代表：政权更迭永远不会发生。",
+    "url": "https://www.jin10.com/flash/20261230010244479800",
+    "importance": "medium"
+  },
+  {
+    "id": "8c0710ec7b0123386612",
+    "time": "2026-12-29T17:02:39.000Z",
+    "source": "wallstreetcn",
+    "title": "报道：黄仁勋麻烦不断，英伟达对AI市场的掌控开始松动",
+    "content": "据知情人士透露，Alphabet旗下谷歌预计到2027年在台积电等代工芯片厂的生产规模明年将大致追平英伟达芯片产量。英伟达的另一大客户Meta，近期也已同意租用Crux AI为谷歌张量处理单元（TPU）芯片预留的2027年大部分产能——Crux AI是由谷歌和黑石共同支持的合资公司。 英伟达芯片客户愈发愿意就谷歌和超威半导体（AMD）作为替代方案展开讨论。（路透）",
+    "url": "https://wallstreetcn.com/livenews/3222763",
+    "importance": "medium"
+  },
+  {
+    "id": "07c0ed1eab028d30da35",
+    "time": "2026-12-29T17:02:07.000Z",
+    "source": "eastmoney",
+    "title": "国内部分金属期货夜盘收盘 主力合约涨跌相间",
+    "content": "国内部分金属期货夜盘收盘 主力合约涨跌相间截至01:00，国内部分金属期货夜盘收盘，主力合约涨跌相间。涨幅方面，氧化铝涨1.73%，沪铅涨0.81%，沪锌涨0.71%，不锈钢涨0.45%，铸造铝涨0.20%；跌幅方面，沪镍跌0.95%，沪锡跌0.74%，沪铜跌0.53%，国际铜跌0.46%，沪铝跌0.25%。",
+    "url": "https://finance.eastmoney.com/a/202612303967256918.html",
+    "importance": "medium"
+  },
+  {
+    "id": "fcb6a122c12613ed09f4",
+    "time": "2026-12-29T17:01:52.000Z",
+    "source": "wallstreetcn",
+    "title": "氧化铝夜盘收涨超1.7%",
+    "content": "国际铜夜盘收跌0.46%，沪铜收跌0.53%，沪铝收跌0.25%，沪锌收涨0.71%，沪铅收涨0.81%，沪镍收跌0.95%，沪锡收跌0.74%。 氧化铝夜盘收涨1.73%，铝合金收涨0.2%。 不锈钢夜盘收涨0.45%。",
+    "url": "https://wallstreetcn.com/livenews/3222762",
+    "importance": "medium"
+  },
+  {
+    "id": "f20c70a274fd9f27cf05",
+    "time": "2026-12-29T17:01:44.000Z",
+    "source": "jin10",
+    "title": "消息人士：Alphabet(GOOGL.O)旗下的谷歌预计将在2027年达到与英伟达(NVDA.O)",
+    "content": "消息人士：Alphabet(GOOGL.O)旗下的谷歌预计将在2027年达到与英伟达(NVDA.O)相当的芯片产量。英伟达的芯片客户越来越愿意将谷歌和Advanced Micro Devices视为替代选择。",
+    "url": "https://www.jin10.com/flash/20261230010144531800",
+    "importance": "medium"
+  },
+  {
+    "id": "110a73e1172a7ff70037",
+    "time": "2026-12-29T17:01:43.000Z",
+    "source": "sina",
+    "title": "美国食品药品监督管理局（FDA）表示，多家厂区反复出现不合规",
+    "content": "美国食品药品监督管理局（FDA）表示，多家厂区反复出现不合规问题，说明Medline在药品生产方面的管理监督和管控存在缺陷。",
+    "url": "https://finance.sina.cn/7x24/2026-12-30/detail-inkfvsyw5436589.d.html",
+    "importance": "medium"
+  },
+  {
+    "id": "8ddeb0682f6027d50fdc",
+    "time": "2026-12-29T17:01:20.000Z",
+    "source": "sina",
+    "title": "消息人士称，英伟达芯片的客户越来越愿意讨论将谷歌和超威半导体",
+    "content": "消息人士称，英伟达芯片的客户越来越愿意讨论将谷歌和超威半导体作为替代方案。",
+    "url": "https://finance.sina.cn/7x24/2026-12-30/detail-inkfvsyu9589181.d.html",
+    "importance": "medium"
+  },
+  {
+    "id": "a60f6848d1b197552744",
+    "time": "2026-12-29T17:01:17.000Z",
+    "source": "sina",
+    "title": "消息人士称，Alphabet旗下谷歌预计2027年芯片产量将",
+    "content": "消息人士称，Alphabet旗下谷歌预计2027年芯片产量将与英伟达持平。",
+    "url": "https://finance.sina.cn/7x24/2026-12-30/detail-inkfvsza1643021.d.html",
+    "importance": "medium"
+  },
+  {
+    "id": "29ff99af695819286ff6",
+    "time": "2026-12-29T17:00:33.000Z",
+    "source": "sina",
+    "title": "古巴国家主席：在支持和平、捍卫和平、捍卫各国人民友谊的同时，",
+    "content": "古巴国家主席：在支持和平、捍卫和平、捍卫各国人民友谊的同时，并不意味着面对任何侵略行为时我们会表现出怯懦。",
+    "url": "https://finance.sina.cn/7x24/2026-12-30/detail-inkfvsyy1062169.d.html",
+    "importance": "medium"
+  },
+  {
+    "id": "23494c47744ca59a99e0",
+    "time": "2026-12-29T17:00:24.000Z",
+    "source": "wallstreetcn",
+    "title": "英债收益率普遍上涨",
+    "content": "周二（12月29日，小长假归来）欧市尾盘，英国10年期国债收益率涨4.5个基点，报5.075%，全天处于上涨状态、北京时间19:56刷新日高至5.120%。 两年期英债收益率涨3.1个基点，报4.688%。 30年期英债收益率涨5.6个基点，50年期英债收益率涨5.7个基点。 2/10年期英债收益率利差涨1.379个基点，报+38.196个基点。",
+    "url": "https://wallstreetcn.com/livenews/3222761",
+    "importance": "medium"
+  },
+  {
+    "id": "739530dbd2be22c4981b",
+    "time": "2026-12-29T17:00:19.000Z",
+    "source": "sina",
+    "title": "伊朗与伊拉克外长通话，讨论地区局势及双边关系。",
+    "content": "伊朗与伊拉克外长通话，讨论地区局势及双边关系。",
+    "url": "https://finance.sina.cn/7x24/2026-12-30/detail-inkfvsza1642639.d.html",
+    "importance": "medium"
+  },
+  {
+    "id": "ed1482c2b58e81d38b31",
+    "time": "2026-12-29T17:00:03.000Z",
+    "source": "sina",
+    "title": "夜盘期货收盘国际铜夜盘收跌0.46%，沪铜收跌0.53%，沪",
+    "content": "夜盘期货收盘国际铜夜盘收跌0.46%，沪铜收跌0.53%，沪铝收跌0.31%，沪锌收涨0.71%，沪铅收涨0.81%，沪镍收跌0.95%，沪锡收跌0.74%。氧化铝夜盘收涨1.61%，铝合金收涨0.20%。不锈钢夜盘收涨0.45%。",
+    "url": "https://finance.sina.cn/7x24/2026-12-30/detail-inkfvsyu9588593.d.html",
+    "importance": "medium"
+  },
+  {
+    "id": "af271da569f3f375d0ac",
+    "time": "2026-12-29T16:59:37.000Z",
+    "source": "sina",
+    "title": "美国各大银行的诉求落空，无法将美国货币监理署（OCC）人员排",
+    "content": "美国各大银行的诉求落空，无法将美国货币监理署（OCC）人员排除在上诉委员会之外。",
+    "url": "https://finance.sina.cn/7x24/2026-12-30/detail-inkfvsyy1061759.d.html",
+    "importance": "medium"
+  },
+  {
+    "id": "f61a1b8c07a38a55c207",
+    "time": "2026-12-29T16:59:20.000Z",
+    "source": "wallstreetcn",
+    "title": "巴拉圭大豆协会预计创纪录年份后2027年产量将下降。",
+    "content": "巴拉圭大豆协会预计创纪录年份后2027年产量将下降。",
+    "url": "https://wallstreetcn.com/livenews/3222760",
+    "importance": "medium"
+  },
+  {
+    "id": "0fbba84b65b2431a662b",
+    "time": "2026-12-29T16:57:55.000Z",
+    "source": "eastmoney",
+    "title": "多国政府谴责美国对古巴发动军事行动",
+    "content": "多国政府谴责美国对古巴发动军事行动美国总统特朗普28日下令空袭古巴军事目标。多国政府发声谴责美国发动的这一军事行动。",
+    "url": "https://finance.eastmoney.com/a/202612303967256846.html",
+    "importance": "medium"
+  },
+  {
+    "id": "412c97a5fa6afeb9463c",
+    "time": "2026-12-29T16:57:38.000Z",
+    "source": "jin10",
+    "title": "【多国政府谴责美国对古巴发动军事行动】金十数据12月30日讯，美国总统特朗普28日下令空袭古巴军事目",
+    "content": "【多国政府谴责美国对古巴发动军事行动】金十数据12月30日讯，美国总统特朗普28日下令空袭古巴军事目标。多国政府发声谴责美国发动的这一军事行动。",
+    "url": "https://www.jin10.com/flash/20261230005738174800",
+    "importance": "medium"
+  },
+  {
+    "id": "6fec96d7a64665a49184",
+    "time": "2026-12-29T16:56:38.000Z",
+    "source": "sina",
+    "title": "斯洛伐克批评欧盟未就美国对古巴的非法袭击追究美方责任。",
+    "content": "斯洛伐克批评欧盟未就美国对古巴的非法袭击追究美方责任。",
+    "url": "https://finance.sina.cn/7x24/2026-12-30/detail-inkfvsyy1060703.d.html",
+    "importance": "medium"
+  },
+  {
+    "id": "fb9893d9419162de0cec",
+    "time": "2026-12-29T16:56:06.000Z",
+    "source": "cls",
+    "title": "多国政府谴责美国对古巴发动军事行动",
+    "content": "【多国政府谴责美国对古巴发动军事行动】财联社12月30日电，美国总统特朗普28日下令空袭古巴军事目标。多国政府发声谴责美国发动的这一军事行动。俄罗斯外交部发言人扎哈罗娃29日表示，在对古巴发动军事行动问题上，没有国家会支持美国。古巴无论在其领导层层面还是人民层面，均未对美国构成任何威胁，也未对美方有任何挑衅行为。新加坡外交部29日发表声明，对美国28日对古巴发动军事行动深表关切。声明称，新加坡反对任何违反国际法和《联合国宪章》以及针对任何国家使用武力或以武力相威胁的行为。28日，斯洛文尼亚总统穆萨尔强调，任何国家都不能凌驾于国际法之上。斯洛文尼亚应与欧盟伙伴一道，要求美国政府作出解释。 （央视新闻）",
+    "url": "https://www.cls.cn/detail/2576269",
+    "importance": "medium"
+  },
+  {
+    "id": "de2eca1b36507b136e9d",
+    "time": "2026-12-29T16:55:23.000Z",
+    "source": "jin10",
+    "title": "俄罗斯驻联合国代表：我们呼吁立即停止对古巴的恐吓和挑衅，并将局势拉回政治和外交轨道，以防止事态进一步",
+    "content": "俄罗斯驻联合国代表：我们呼吁立即停止对古巴的恐吓和挑衅，并将局势拉回政治和外交轨道，以防止事态进一步升级。我们坚持要求全面、无条件地解除封锁，取消能源限制，并将古巴从臭名昭著的“支持恐怖主义国家”名单中除名。",
+    "url": "https://www.jin10.com/flash/20261230005523474800",
+    "importance": "medium"
+  },
+  {
+    "id": "1095bb5720a86ba7997f",
+    "time": "2026-12-29T16:54:48.000Z",
+    "source": "jin10",
+    "title": "俄罗斯驻联合国代表：试图将古巴逼入社会经济崩溃的举动，可能会引发大规模移民危机，其后果也可能反噬美国",
+    "content": "俄罗斯驻联合国代表：试图将古巴逼入社会经济崩溃的举动，可能会引发大规模移民危机，其后果也可能反噬美国自身。",
+    "url": "https://www.jin10.com/flash/20261230005448659800",
+    "importance": "medium"
+  },
+  {
+    "id": "bdb2e7ac52dc322caf7d",
+    "time": "2026-12-29T16:54:40.000Z",
+    "source": "sina",
+    "title": "多国政府谴责美国对古巴发动军事行动美国总统特朗普28日下令空",
+    "content": "多国政府谴责美国对古巴发动军事行动美国总统特朗普28日下令空袭古巴军事目标。多国政府发声谴责美国发动的这一军事行动。（新华社）",
+    "url": "https://finance.sina.cn/7x24/2026-12-30/detail-inkfvsyw5433964.d.html",
+    "importance": "medium"
+  },
+  {
+    "id": "6e08a47dc40c945f48bd",
+    "time": "2026-12-29T16:54:24.000Z",
+    "source": "sina",
+    "title": "俄罗斯驻联合国代表：古巴正在发生的一切，将是对那些高喊人权口",
+    "content": "俄罗斯驻联合国代表：古巴正在发生的一切，将是对那些高喊人权口号、极力标榜自身承诺者的考验。如今，他们有机会以实际行动支持古巴人民，兑现其口头声明。",
+    "url": "https://finance.sina.cn/7x24/2026-12-30/detail-inkfvsyw5433851.d.html",
+    "importance": "medium"
+  },
+  {
+    "id": "2ad466c6708600b0aa10",
+    "time": "2026-12-29T16:54:10.000Z",
+    "source": "wallstreetcn",
+    "title": "美国AI公司Anthropic遭全球开发者社区抵制",
+    "content": "据第三方统计，截至12月28日，全球知名代码托管平台上已有超过1.7万个公开代码仓库采用MITNC许可协议，美国人工智能公司Anthropic及其研发的大模型Claude近期遭到全球开发者社区抵制。（央视新闻）",
+    "url": "https://wallstreetcn.com/livenews/3222758",
+    "importance": "medium"
+  },
+  {
+    "id": "f59835680518d45d79e9",
+    "time": "2026-12-29T16:52:16.000Z",
+    "source": "wallstreetcn",
+    "title": "阿联酋预计明年产量增加将推动油气GDP增长19%。",
+    "content": "阿联酋预计明年产量增加将推动油气GDP增长19%。",
+    "url": "https://wallstreetcn.com/livenews/3222757",
+    "importance": "medium"
+  },
+  {
+    "id": "0fdeab3f2cfec30a5758",
+    "time": "2026-12-29T16:52:04.000Z",
+    "source": "sina",
+    "title": "俄罗斯驻联合国代表：华盛顿继续将拉丁美洲视为其“后院”，对主",
+    "content": "俄罗斯驻联合国代表：华盛顿继续将拉丁美洲视为其“后院”，对主权国家强加新殖民主义指令，并推行“以实力求和平”的理念。这种政策旨在破坏该地区稳定与安全，而该区域早在2014年即被宣布为和平区。",
+    "url": "https://finance.sina.cn/7x24/2026-12-30/detail-inkfvsyu9585880.d.html",
+    "importance": "medium"
+  },
+  {
+    "id": "cc91075e75c31fd327f5",
+    "time": "2026-12-29T16:50:14.000Z",
+    "source": "sina",
+    "title": "俄罗斯驻联合国代表：近七十年来，古巴人民一直遭受美国残酷的经",
+    "content": "俄罗斯驻联合国代表：近七十年来，古巴人民一直遭受美国残酷的经济、商业和金融封锁。过去一年，限制措施空前收紧，特别是在能源领域，已将岛上居民推向生存边缘。仅2025年3月至2026年2月期间，封锁造成的损失就超过80亿美元，逾400万人需要人道主义援助。",
+    "url": "https://finance.sina.cn/7x24/2026-12-30/detail-inkfvsyu9585220.d.html",
+    "importance": "medium"
+  },
+  {
+    "id": "064075601646ab56f930",
+    "time": "2026-12-29T16:49:42.000Z",
+    "source": "sina",
+    "title": "联合国秘书长古特雷斯：对快速支援部队对苏丹加达雷夫州境内地点",
+    "content": "联合国秘书长古特雷斯：对快速支援部队对苏丹加达雷夫州境内地点发动跨境地面攻势及无人机袭击的报道深感担忧，关注冲突对边境两侧社区造成的影响。呼吁立即停止敌对行动，敦促各方遵守国际法规定的义务。",
+    "url": "https://finance.sina.cn/7x24/2026-12-30/detail-inkfvsza1638936.d.html",
+    "importance": "medium"
+  },
+  {
+    "id": "1a19ff72ac3da0575210",
+    "time": "2026-12-29T16:49:24.000Z",
+    "source": "jin10",
+    "title": "伊朗外交部：伊朗外长阿拉格齐本周与伊拉克外长福阿德·侯赛因进行了第二次电话交谈。双方讨论了地区最新事",
+    "content": "伊朗外交部：伊朗外长阿拉格齐本周与伊拉克外长福阿德·侯赛因进行了第二次电话交谈。双方讨论了地区最新事态发展及部分双边议题。两国外长还就伊拉克国内最新进展交换了意见。",
+    "url": "https://www.jin10.com/flash/20261230004924649800",
+    "importance": "medium"
+  },
+  {
+    "id": "9478f26f6a986c779a38",
+    "time": "2026-12-29T16:49:05.000Z",
+    "source": "wallstreetcn",
+    "title": "荷兰天然气期货跌约3.6%",
+    "content": "周二（12月29日）欧市尾盘，ICE英国天然气期货涨0.64%，报157.990便士/千卡，跳空高开之际、北京时间14:32刷新日高至168.870便士，随后持续回撤并一度转跌。 TTF基准荷兰天然气期货跌3.57%，报64.121欧元/兆瓦时，14:07涨至69.524欧元刷新日高，之后持续下挫。 ICE欧盟碳排放交易许可（期货价格）跌1.93%，报84.99欧元/吨。",
+    "url": "https://wallstreetcn.com/livenews/3222755",
+    "importance": "medium"
+  },
+  {
+    "id": "0ab07fad8e955fc8fdd1",
+    "time": "2026-12-29T16:45:48.000Z",
+    "source": "eastmoney",
+    "title": "欧股主要指数收盘普涨",
+    "content": "欧股主要指数收盘普涨欧股主要指数收盘普涨，英国富时100指数涨0.07%，法国CAC40指数涨0.03%，德国DAX30指数涨0.22%，富时意大利MIB指数涨0.36%。",
+    "url": "https://finance.eastmoney.com/a/202612303967256468.html",
+    "importance": "medium"
+  },
+  {
+    "id": "a73129bb0653dfe0e3cd",
+    "time": "2026-12-29T16:45:29.000Z",
+    "source": "jin10",
+    "title": "金十图示：2026年12月29日（周二）全球股市指数-欧洲市场",
+    "content": "金十图示：2026年12月29日（周二）全球股市指数-欧洲市场",
+    "url": "https://www.jin10.com/flash/20261230004529265800",
+    "importance": "medium"
+  },
+  {
+    "id": "e715210b695b65eb81d1",
+    "time": "2026-12-29T16:44:49.000Z",
+    "source": "wallstreetcn",
+    "title": "罗斯财长称将要求市场压低飙升的国债收益率",
+    "content": "据俄罗斯媒体周二援引财政部长安东·西卢安诺夫（Anton Siluanov）的话称，俄罗斯政府将向市场表明，政府债券收益率飙升是不可接受的，在政府能够发行更多固定息票债券之前，收益率必须回落。 在今年乌克兰无人机袭击炼油厂推高燃料价格和整体通胀（央行预计2026年通胀率将达到8%）之后，俄央行已连续三次董事会会议将基准利率维持在14%。 西卢安诺夫表示，受此影响，政府债券收益率已飙升至17.5%，政府不会以如此高的利率借款来弥补预算赤字。他说，像2026年初那样的16%的收益率是可以接受的。“我们要么讨论考虑使用浮动息票等可能工具，要么就与市场沟通并达成共识。与其说是达成共识，不如说是说服他们，这样的收益率是不可持续的。”",
+    "url": "https://wallstreetcn.com/livenews/3222754",
+    "importance": "medium"
+  },
+  {
+    "id": "6d20b5728cc5014d536d",
+    "time": "2026-12-29T16:43:57.000Z",
+    "source": "jin10",
+    "title": "德国DAX30指数12月29日（周二）收盘上涨55.62点，涨幅0.21%，报26497.71点；英",
+    "content": "德国DAX30指数12月29日（周二）收盘上涨55.62点，涨幅0.21%，报26497.71点；英国富时100指数12月29日（周二）收盘上涨4.95点，涨幅0.05%，报10942.95点；法国CAC40指数12月29日（周二）收盘下跌5.07点，跌幅0.06%，报8396.09点；欧洲斯托克50指数12月29日（周二）收盘上涨6.41点，涨幅0.10%，报6297.05点；西班牙IBEX35指数12月29日（周二）收盘下跌3.14点，跌幅0.02%，报19534.46点；意大利富时MIB指数12月29日（周二）收盘上涨173.46点，涨幅0.34%，报51570.00点。",
+    "url": "https://www.jin10.com/flash/20261230004357700800",
+    "importance": "medium"
+  },
+  {
+    "id": "62934769ec51cfb38708",
+    "time": "2026-12-29T16:40:11.000Z",
+    "source": "cls",
+    "title": "欧股主要指数收盘普涨",
+    "content": "【欧股主要指数收盘普涨】财联社12月30日电，欧股主要指数收盘普涨，英国富时100指数涨0.07%，法国CAC40指数涨0.03%，德国DAX30指数涨0.22%，富时意大利MIB指数涨0.36%。",
+    "url": "https://www.cls.cn/detail/2576267",
+    "importance": "medium"
+  },
+  {
+    "id": "6229ab85714fe38beb9d",
+    "time": "2026-12-29T16:39:20.000Z",
+    "source": "wallstreetcn",
+    "title": "明晟公司MSCI北欧国家指数涨0.1%，报413.22点，创",
+    "content": "明晟公司MSCI北欧国家指数涨0.1%，报413.22点，创至少一年来收盘新高。 在十个板块中，北欧金融板块涨幅最大。 石油和天然气公司Var Energi ASA涨2.1%，在一众北欧个股里领跑。",
+    "url": "https://wallstreetcn.com/livenews/3222753",
+    "importance": "medium"
+  },
+  {
+    "id": "43884862c4b05bd486a5",
+    "time": "2026-12-29T16:39:14.000Z",
+    "source": "wallstreetcn",
+    "title": "Anthropic工程师就Claude桌面端测试道歉：那完全不可接受",
+    "content": "Anthropic一名工程师就公司在Claude桌面应用中悄然进行的一项反欺诈测试致歉，该测试被部分批评者比作间谍软件。在Anthropic Claude Code项目工作的Addy Osmani表示：“我想说，我们很抱歉。”（Business Insider）",
+    "url": "https://wallstreetcn.com/livenews/3222752",
+    "importance": "medium"
+  },
+  {
+    "id": "d887018e5ea6eb70a790",
+    "time": "2026-12-29T16:38:30.000Z",
+    "source": "sina",
+    "title": "埃塞俄比亚外长：苏丹军方五年来一直与提格雷人民解放阵线密切合",
+    "content": "埃塞俄比亚外长：苏丹军方五年来一直与提格雷人民解放阵线密切合作，埃塞握有证明苏丹军方资助该组织的证据。",
+    "url": "https://finance.sina.cn/7x24/2026-12-30/detail-inkfvsyu9580386.d.html",
+    "importance": "medium"
+  },
+  {
+    "id": "4862c2a19e15c0852f1f",
+    "time": "2026-12-29T16:38:00.000Z",
+    "source": "sina",
+    "title": "埃塞俄比亚外交部长：苏丹军队正试图将其国内部冲突转化为与我国",
+    "content": "埃塞俄比亚外交部长：苏丹军队正试图将其国内部冲突转化为与我国的对抗。",
+    "url": "https://finance.sina.cn/7x24/2026-12-30/detail-inkfvsyu9580141.d.html",
+    "importance": "medium"
+  },
+  {
+    "id": "4a8d4226f5e9be30d9fb",
+    "time": "2026-12-29T16:34:25.000Z",
+    "source": "sina",
+    "title": "欧洲主要股指收盘普涨欧洲STOXX 600指数上涨0.1%，",
+    "content": "欧洲主要股指收盘普涨欧洲STOXX 600指数上涨0.1%，欧洲斯托克指数上涨0.15%，欧元区蓝筹股上涨0.17%。英国富时100指数上涨0.07%，德国DAX指数上涨0.22%，法国CAC 40指数下跌0.01%，西班牙IBEX指数上涨0.05%。",
+    "url": "https://finance.sina.cn/7x24/2026-12-30/detail-inkfvsyw5425918.d.html",
+    "importance": "medium"
+  },
+  {
+    "id": "b2cd378ae5aa90770bd3",
+    "time": "Wed, 30 Dec 2026 00:34:04 +0800",
+    "source": "cctv",
+    "title": "细节里有温度 2026我们这样走过",
+    "content": "财经老王丨细节里有温度 2026我们这样走过",
+    "url": "https://www.chinanews.com.cn/cj/2026/12-30/10756948.shtml"
+  },
+  {
+    "id": "10005d798b33ae332456",
+    "time": "2026-12-29T16:33:42.000Z",
+    "source": "sina",
+    "title": "哥伦比亚常驻联合国代表：我们是古巴政权的受害者。",
+    "content": "哥伦比亚常驻联合国代表：我们是古巴政权的受害者。",
+    "url": "https://finance.sina.cn/7x24/2026-12-30/detail-inkfvsyu9578526.d.html",
+    "importance": "medium"
+  },
+  {
+    "id": "41e31192cf9b2b2babfc",
+    "time": "2026-12-29T16:32:30.000Z",
+    "source": "cls",
+    "title": "财联社12月30日电，现货黄金日内跌幅超1%，报3555.1",
+    "content": "财联社12月30日电，现货黄金日内跌幅超1%，报3555.13美元/盎司。",
+    "url": "https://www.cls.cn/detail/2576265",
+    "importance": "medium"
+  },
+  {
+    "id": "cbef3256107be5464cd4",
+    "time": "2026-12-29T16:32:30.000Z",
+    "source": "eastmoney",
+    "title": "现货黄金日内跌幅超1% 报3555.13美元/盎司",
+    "content": "现货黄金日内跌幅超1%，报3555.13美元/盎司。",
+    "url": "https://finance.eastmoney.com/a/202612303967255511.html",
+    "importance": "medium"
+  },
+  {
+    "id": "5767eb7ed00ce905bf7d",
+    "time": "2026-12-29T16:32:11.000Z",
+    "source": "sina",
+    "title": "美国财政部拍卖六周期国债，得标利率4.24%，投标倍数2.8",
+    "content": "美国财政部拍卖六周期国债，得标利率4.24%，投标倍数2.84。",
+    "url": "https://finance.sina.cn/7x24/2026-12-30/detail-inkfvsyw5425291.d.html",
+    "importance": "medium"
+  },
+  {
+    "id": "4802d38cd0e1aad6d827",
+    "time": "2026-12-29T16:31:59.000Z",
+    "source": "wallstreetcn",
+    "title": "美国财政部拍卖六周期国债，得标利率4.24%，投标倍数2.8",
+    "content": "美国财政部拍卖六周期国债，得标利率4.24%，投标倍数2.84。",
+    "url": "https://wallstreetcn.com/livenews/3222751",
+    "importance": "medium"
+  },
+  {
+    "id": "f5463f5fa6e9fdb59b5e",
+    "time": "2026-12-29T16:31:10.000Z",
+    "source": "sina",
+    "title": "联合国哥伦比亚代表：我们绝不能忘记民族自决原则。",
+    "content": "联合国哥伦比亚代表：我们绝不能忘记民族自决原则。",
+    "url": "https://finance.sina.cn/7x24/2026-12-30/detail-inkfvsyu9577783.d.html",
+    "importance": "medium"
+  },
+  {
+    "id": "63c865623170f879650a",
+    "time": "2026-12-29T16:30:35.000Z",
+    "source": "sina",
+    "title": "古巴副外长：美国民众和国际社会对美国在治理中运用谎言的角色已",
+    "content": "古巴副外长：美国民众和国际社会对美国在治理中运用谎言的角色已有足够经验和认知，美国常驻联合国大使沃尔兹今日在联合国安理会以更大的强调和想象力对此进行了展示。",
+    "url": "https://finance.sina.cn/7x24/2026-12-30/detail-inkfvsyu9577680.d.html",
+    "importance": "medium"
+  },
+  {
+    "id": "5f2b6dc766eb767f6b7f",
+    "time": "2026-12-29T16:30:18.000Z",
+    "source": "eastmoney",
+    "title": "广州白云机场年旅客吞吐量突破9000万人次",
+    "content": "广州白云机场年旅客吞吐量突破9000万人次29日，随着一架南航国产大飞机C919“大美湾区号”降落，广州白云国际机场年旅客吞吐量突破9000万人次，实现历史性跨越。",
+    "url": "https://finance.eastmoney.com/a/202612303967253823.html",
+    "importance": "medium"
+  },
+  {
+    "id": "92c59cdc8fa070b9ccfb",
+    "time": "2026-12-29T16:30:16.000Z",
+    "source": "wallstreetcn",
+    "title": "德国DAX 30指数初步收涨0.32%，报26539.77点",
+    "content": "德国DAX 30指数初步收涨0.32%，报26539.77点。 法国股指初步收涨0.05%，意大利股指初步收涨0.42%、银行指数涨0.88%，英国股指初步收涨0.13%。",
+    "url": "https://wallstreetcn.com/livenews/3222750",
+    "importance": "medium"
+  },
+  {
+    "id": "03f2f6d82f1492b0d527",
+    "time": "2026-12-29T16:30:13.000Z",
+    "source": "wallstreetcn",
+    "title": "欧洲STOXX 600指数初步收涨0.14%，报662.45",
+    "content": "欧洲STOXX 600指数初步收涨0.14%，报662.45点。 欧元区STOXX 50指数初步收涨0.22%，报6304.36点。 富时泛欧绩优300指数初步收涨0.12%，报2637.61点。",
+    "url": "https://wallstreetcn.com/livenews/3222749",
+    "importance": "medium"
+  },
+  {
+    "id": "e27c6f1a08e2c9354a43",
+    "time": "2026-12-29T16:30:03.000Z",
+    "source": "sina",
+    "title": "美驻联合国大使称赞特朗普下令打击古巴的决定正确美国驻联合国大",
+    "content": "美驻联合国大使称赞特朗普下令打击古巴的决定正确美国驻联合国大使迈克·沃尔茨在联合国发言时，称赞特朗普下令对古巴实施军事打击。沃尔茨称，下达这道命令完全没错。佛罗里达海岸外仅90英里处威胁持续上升，特朗普履行了总司令的职责，保卫美国本土。",
+    "url": "https://finance.sina.cn/7x24/2026-12-30/detail-inkfvsyy1050803.d.html",
+    "importance": "medium"
+  },
+  {
+    "id": "27c11f1791e6bfe9a033",
+    "time": "2026-12-29T16:30:01.000Z",
+    "source": "sina",
+    "title": "纽约期金失守3570美元/盎司，日内跌0.92%。",
+    "content": "纽约期金失守3570美元/盎司，日内跌0.92%。",
+    "url": "https://finance.sina.cn/7x24/2026-12-30/detail-inkfvsyw5424699.d.html",
+    "importance": "medium"
+  },
+  {
+    "id": "e338097716a3599489b2",
+    "time": "2026-12-29T16:26:36.000Z",
+    "source": "sina",
+    "title": "伊朗和阿联酋外长讨论地区局势发展。",
+    "content": "伊朗和阿联酋外长讨论地区局势发展。",
+    "url": "https://finance.sina.cn/7x24/2026-12-30/detail-inkfvnsw9707606.d.html",
+    "importance": "medium"
+  },
+  {
+    "id": "f67aa05fe221c313ed07",
+    "time": "2026-12-29T16:26:27.000Z",
+    "source": "sina",
+    "title": "美国常驻联合国代表：我们不会容忍在美国海岸附近进行进攻性军事",
+    "content": "美国常驻联合国代表：我们不会容忍在美国海岸附近进行进攻性军事集结。",
+    "url": "https://finance.sina.cn/7x24/2026-12-30/detail-inkfvnte1761445.d.html",
+    "importance": "medium"
+  },
+  {
+    "id": "d8ed75d300173069fd3a",
+    "time": "Wed, 30 Dec 2026 00:26:22 +0800",
+    "source": "cctv",
+    "title": "企业利润增长14.8%，电子行业利润翻番",
+    "content": "1至11月，规模以上工业企业利润同比增长14.8%；营业收入利润率为5.68%，同比提高0.41个百分点……国家统计局最新数据显示，前11月，我国工业生产平稳，新动能加快成长壮大。",
+    "url": "https://www.chinanews.com.cn/cj/2026/12-30/10756947.shtml"
+  },
+  {
+    "id": "e2bb6dc4d116584c57e1",
+    "time": "2026-12-29T16:25:49.000Z",
+    "source": "cls",
+    "title": "强生推进55亿美元滑石粉和解",
+    "content": "【强生推进55亿美元滑石粉和解】财联社12月30日电，强生公司表示，正推进一项55亿美元的和解协议，以解决数万起指控其婴儿爽身粉及其他滑石粉产品导致卵巢癌的诉讼，并称该和解方案已获得这些案件中几乎所有原告的支持。",
+    "url": "https://www.cls.cn/detail/2576264",
+    "importance": "medium"
+  },
+  {
+    "id": "717f16e2a8748dc7afc7",
+    "time": "2026-12-29T16:25:49.000Z",
+    "source": "eastmoney",
+    "title": "强生推进55亿美元滑石粉和解",
+    "content": "强生推进55亿美元滑石粉和解强生公司表示，正推进一项55亿美元的和解协议，以解决数万起指控其婴儿爽身粉及其他滑石粉产品导致卵巢癌的诉讼，并称该和解方案已获得这些案件中几乎所有原告的支持。",
+    "url": "https://finance.eastmoney.com/a/202612303967253330.html",
+    "importance": "medium"
+  },
+  {
+    "id": "48c8804fb09a9579e42b",
+    "time": "2026-12-29T16:24:46.000Z",
+    "source": "sina",
+    "title": "古巴国家主席：我们还讨论了与两国关系发展和巩固相关的其他议题",
+    "content": "古巴国家主席：我们还讨论了与两国关系发展和巩固相关的其他议题。",
+    "url": "https://finance.sina.cn/7x24/2026-12-30/detail-inkfvnsw9707162.d.html",
+    "importance": "medium"
+  },
+  {
+    "id": "7ee015968074c9b901f5",
+    "time": "2026-12-29T16:24:21.000Z",
+    "source": "sina",
+    "title": "古巴国家主席：我们同意（俄罗斯关于）美国政府针对古巴的军事侵",
+    "content": "古巴国家主席：我们同意（俄罗斯关于）美国政府针对古巴的军事侵略是非法、任意且无正当理由的，明显违反了国际法的基本原则和规范。",
+    "url": "https://finance.sina.cn/7x24/2026-12-30/detail-inkfvnte1760946.d.html",
+    "importance": "medium"
+  },
+  {
+    "id": "6fac5effad713c92a266",
+    "time": "2026-12-29T16:23:57.000Z",
+    "source": "sina",
+    "title": "古巴国家主席：与俄罗斯总统普京进行了电话交谈。代表我国人民，",
+    "content": "古巴国家主席：与俄罗斯总统普京进行了电话交谈。代表我国人民，感谢俄罗斯这一兄弟国家在过去数小时里向我们表达的诸多支持与声援。",
+    "url": "https://finance.sina.cn/7x24/2026-12-30/detail-inkfvnsy5554127.d.html",
+    "importance": "medium"
+  },
+  {
+    "id": "5ba90675a7bfae899a8f",
+    "time": "2026-12-29T16:22:38.000Z",
+    "source": "wallstreetcn",
+    "title": "伊朗外交部：伊朗外长阿拉格齐与阿联酋外长阿卜杜拉·本·扎耶德",
+    "content": "伊朗外交部：伊朗外长阿拉格齐与阿联酋外长阿卜杜拉·本·扎耶德·阿勒纳赫扬于今日（星期三）下午举行电话会谈，就伊阿双边议题及地区最新局势交换意见。",
+    "url": "https://wallstreetcn.com/livenews/3222748",
+    "importance": "medium"
+  },
+  {
+    "id": "fd6263f606935d78f416",
+    "time": "2026-12-29T16:22:26.000Z",
+    "source": "sina",
+    "title": "美国常驻联合国代表：美国刚刚向古巴提供了1亿美元人道主义援助",
+    "content": "美国常驻联合国代表：美国刚刚向古巴提供了1亿美元人道主义援助。",
+    "url": "https://finance.sina.cn/7x24/2026-12-30/detail-inkfvnte1760306.d.html",
+    "importance": "medium"
+  },
+  {
+    "id": "bf4b16950630cff50be1",
+    "time": "2026-12-29T16:22:17.000Z",
+    "source": "sina",
+    "title": "美国常驻联合国代表：古巴正处于历史性的十字路口。",
+    "content": "美国常驻联合国代表：古巴正处于历史性的十字路口。",
+    "url": "https://finance.sina.cn/7x24/2026-12-30/detail-inkfvnsw9706333.d.html",
+    "importance": "medium"
+  },
+  {
+    "id": "634c3803f038acf6eea3",
+    "time": "2026-12-29T16:21:53.000Z",
+    "source": "sina",
+    "title": "美国驻联合国代表对古巴表示，请把人民放在第一位。",
+    "content": "美国驻联合国代表对古巴表示，请把人民放在第一位。",
+    "url": "https://finance.sina.cn/7x24/2026-12-30/detail-inkfvnsw9706160.d.html",
+    "importance": "medium"
+  },
+  {
     "id": "6b737e6d7d61f27a2396",
     "time": "2026-12-29T16:20:46.000Z",
     "source": "sina",
@@ -471,8 +1279,8 @@
     "id": "93d99581e2b6068c90dc",
     "time": "2026-12-29T16:01:26.000Z",
     "source": "wallstreetcn",
-    "title": "美国能源信息署（EIA）：第三季度美国对墨西哥管道天然气出口",
-    "content": "美国能源信息署（EIA）：第三季度美国对墨西哥管道天然气出口创历史新高。",
+    "title": "美国：第三季度对墨西哥管道天然气出口创历史新高",
+    "content": "根据美国能源信息署（EIA）周二发布的一份分析，第三季度美国对墨西哥的管道天然气出口量创下历史新高，达到日均76亿立方英尺（bcf/day）。 EIA指出，2025年墨西哥从美国进口了日均66亿立方英尺的天然气，占其国内需求的71%。",
     "url": "https://wallstreetcn.com/livenews/3222740",
     "importance": "medium"
   },
