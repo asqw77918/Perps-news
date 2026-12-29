@@ -1,5 +1,44 @@
 [
   {
+<<<<<<< Updated upstream
+=======
+    "id": "035c3988bbd9714a7de0",
+    "time": "2026-12-29T15:22:59.000Z",
+    "source": "wallstreetcn",
+    "title": "印度央行计划收紧网络安全监管",
+    "content": "印度央行表示，在经历一连串网络攻击后，该行正探索通过监测和自动化风险评估等方式，加强对贷款机构的网络安全监管。根据周一发布的一份关于该行业的年度报告，印度储备银行还对贷款机构日益依赖第三方技术供应商的情况表示担忧。对59家贷款机构的一项调查发现，银行最常求助于第三方提供商来获取专业的监管技术（RegTech）和专业知识。 彭博援引知情人士报道称，负责政府证券、货币市场和外汇交易清算与结算的印度清算有限公司（Clearing Corporation of India Ltd.）正在加强其网络安全防御，并计划将这一问题作为其董事会级别讨论的关键议题。",
+    "url": "https://wallstreetcn.com/livenews/3222727",
+    "importance": "medium"
+  },
+  {
+    "id": "01c8511a1a7ec67a54b0",
+    "time": "2026-12-29T15:21:54.000Z",
+    "source": "sina",
+    "title": "现货黄金失守3570美元/盎司，日内跌0.77%。",
+    "content": "现货黄金失守3570美元/盎司，日内跌0.77%。",
+    "url": "https://finance.sina.cn/7x24/2026-12-29/detail-inkfvnsw9680442.d.html",
+    "importance": "medium"
+  },
+  {
+    "id": "c753edcd34b63e18cd9b",
+    "time": "2026-12-29T15:21:49.000Z",
+    "source": "sina",
+    "title": "纽约期金失守3580美元/盎司，日内跌0.65%。",
+    "content": "纽约期金失守3580美元/盎司，日内跌0.65%。",
+    "url": "https://finance.sina.cn/7x24/2026-12-29/detail-inkfvnte1734296.d.html",
+    "importance": "medium"
+  },
+  {
+    "id": "05311ac7e1540fb348f2",
+    "time": "2026-12-29T15:21:38.000Z",
+    "source": "cls",
+    "title": "利弗莫尔中概股龙头指数跌幅扩大至1%",
+    "content": "【利弗莫尔中概股龙头指数跌幅扩大至1%】财联社12月29日电，利弗莫尔中概股龙头指数跌幅扩大至1%，报7999.48点。成分股中，麦思智能跌35.96%，哔哩哔哩跌4.02%，传奇生物跌3.06%，慧荣科技跌2.45%，京东跌2.33%。",
+    "url": "https://www.cls.cn/detail/2576231",
+    "importance": "medium"
+  },
+  {
+>>>>>>> Stashed changes
     "id": "2f6982757f21d9e16a30",
     "time": "2026-12-29T15:20:31.000Z",
     "source": "wallstreetcn",
@@ -63,6 +102,7 @@
     "importance": "medium"
   },
   {
+<<<<<<< Updated upstream
     "id": "687cced104763f461b3f",
     "time": "Tue, 29 Dec 2026 23:18:48 +0800",
     "source": "cctv",
@@ -71,6 +111,8 @@
     "url": "https://www.chinanews.com.cn/cj/2026/12-29/10756931.shtml"
   },
   {
+=======
+>>>>>>> Stashed changes
     "id": "db34661119e0c8424735",
     "time": "Tue, 29 Dec 2026 23:17:10 +0800",
     "source": "cctv",
@@ -1031,6 +1073,7 @@
     "importance": "medium"
   },
   {
+<<<<<<< Updated upstream
     "id": "37f35beb65e6c4e6282b",
     "time": "2026-12-29T14:37:30.000Z",
     "source": "sina",
@@ -1049,6 +1092,8 @@
     "importance": "medium"
   },
   {
+=======
+>>>>>>> Stashed changes
     "id": "402d6e4fafd323248493",
     "time": "2026-12-29T14:35:52.000Z",
     "source": "wallstreetcn",
