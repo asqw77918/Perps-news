@@ -1,5 +1,643 @@
 [
   {
+    "id": "845c58f75e9d82208e2e",
+    "time": "2026-12-29T19:20:52.000Z",
+    "source": "sina",
+    "title": "美国天然气期货上涨逾5%，至3.152美元/百万英热单位。",
+    "content": "美国天然气期货上涨逾5%，至3.152美元/百万英热单位。",
+    "url": "https://finance.sina.cn/7x24/2026-12-30/detail-inkfvxhy1564345.d.html",
+    "importance": "medium"
+  },
+  {
+    "id": "06492516b8790a185469",
+    "time": "2026-12-29T19:20:16.000Z",
+    "source": "sina",
+    "title": "市场消息：阿根廷法院禁止总统米莱的前内阁首席部长出境。",
+    "content": "市场消息：阿根廷法院禁止总统米莱的前内阁首席部长出境。",
+    "url": "https://finance.sina.cn/7x24/2026-12-30/detail-inkfvxhs9510332.d.html",
+    "importance": "medium"
+  },
+  {
+    "id": "e616b2651651829b2144",
+    "time": "2026-12-29T19:20:00.000Z",
+    "source": "wallstreetcn",
+    "title": "阿根廷法院禁止总统米莱的前内阁首席部长出境。（TN）",
+    "content": "阿根廷法院禁止总统米莱的前内阁首席部长出境。（TN）",
+    "url": "https://wallstreetcn.com/livenews/3222800",
+    "importance": "medium"
+  },
+  {
+    "id": "2a382a659f9f74b9c45a",
+    "time": "2026-12-29T19:19:17.000Z",
+    "source": "wallstreetcn",
+    "title": "现货白银日内跌幅达2.0%，报41.07美元/盎司。",
+    "content": "现货白银日内跌幅达2.0%，报41.07美元/盎司。",
+    "url": "https://wallstreetcn.com/livenews/3222799",
+    "importance": "medium"
+  },
+  {
+    "id": "cbb13702adc86cdc4c45",
+    "time": "2026-12-29T19:18:51.000Z",
+    "source": "jin10",
+    "title": "现货白银日内跌幅达2.00%，现报41.06美元/盎司。",
+    "content": "现货白银日内跌幅达2.00%，现报41.06美元/盎司。",
+    "url": "https://www.jin10.com/flash/20261230031851144800",
+    "importance": "high"
+  },
+  {
+    "id": "2dc62b901a8c39088f64",
+    "time": "2026-12-29T19:18:12.000Z",
+    "source": "sina",
+    "title": "现货白银日内跌2%，现报41.07美元/盎司。",
+    "content": "现货白银日内跌2%，现报41.07美元/盎司。",
+    "url": "https://finance.sina.cn/7x24/2026-12-30/detail-inkfvxhy1563839.d.html",
+    "importance": "medium"
+  },
+  {
+    "id": "7b5dbd95bba563ffef11",
+    "time": "2026-12-29T19:17:20.000Z",
+    "source": "cls",
+    "title": "财联社12月30日电，FBI据称正在调查谷歌遭受的网络攻击。",
+    "content": "财联社12月30日电，FBI据称正在调查谷歌遭受的网络攻击。",
+    "url": "https://www.cls.cn/detail/2576292",
+    "importance": "medium"
+  },
+  {
+    "id": "f78b360019c864de4d14",
+    "time": "2026-12-29T19:16:24.000Z",
+    "source": "wallstreetcn",
+    "title": "谢里特盼美尽快解除古巴矿场制裁，股价飙升",
+    "content": "谢里特国际公司临时首席执行官彼得·汉考克表示，希望华盛顿能“尽快”批准该公司恢复运营古巴最大镍钴矿所需的许可证。此前一天，美国对哈瓦那的一处军事设施发动了袭击。 谢里特公司通过与古巴政府成立的合资企业持有莫阿矿50%的股份，因华盛顿收紧制裁，该公司于5月暂停了在该合资企业中的参与。5月下旬，谢里特公司与一家由美国总统特朗普盟友经营的美国公司签订了一项非约束性协议，拟以折价出售其控股权。 美国东部时间下午1点21分，谢里特公司在多伦多证券交易所的股价上涨67.5%，至34美分，使该公司市值达到2.358亿加元。",
+    "url": "https://wallstreetcn.com/livenews/3222798",
+    "importance": "medium"
+  },
+  {
+    "id": "7d8d6d442cd954ac664f",
+    "time": "2026-12-29T19:14:18.000Z",
+    "source": "jin10",
+    "title": "据英国金融时报：美国联邦调查局（FBI）正在调查谷歌(GOOG.O)最先进人工智能模型代码副本泄露一",
+    "content": "据英国金融时报：美国联邦调查局（FBI）正在调查谷歌(GOOG.O)最先进人工智能模型代码副本泄露一事。",
+    "url": "https://www.jin10.com/flash/20261230031418484800",
+    "importance": "high"
+  },
+  {
+    "id": "9a49c0e725091c2097b3",
+    "time": "2026-12-29T19:13:42.000Z",
+    "source": "wallstreetcn",
+    "title": "美国联邦调查局（FBI）调查谷歌最先进AI模型失窃案。（英国",
+    "content": "美国联邦调查局（FBI）调查谷歌最先进AI模型失窃案。（英国金融时报）",
+    "url": "https://wallstreetcn.com/livenews/3222797",
+    "importance": "medium"
+  },
+  {
+    "id": "a8d0cdb4f3b97de0765b",
+    "time": "2026-12-29T19:12:43.000Z",
+    "source": "sina",
+    "title": "市场消息：美国联邦调查局（FBI）正在调查谷歌最先进人工智能",
+    "content": "市场消息：美国联邦调查局（FBI）正在调查谷歌最先进人工智能模型代码副本泄露一事。",
+    "url": "https://finance.sina.cn/7x24/2026-12-30/detail-inkfvxhu5355771.d.html",
+    "importance": "medium"
+  },
+  {
+    "id": "dd39299c81266214c3f4",
+    "time": "2026-12-29T19:11:42.000Z",
+    "source": "wallstreetcn",
+    "title": "布伦特原油失守87美元/桶，日内跌1.14%。",
+    "content": "布伦特原油失守87美元/桶，日内跌1.14%。",
+    "url": "https://wallstreetcn.com/livenews/3222796",
+    "importance": "medium"
+  },
+  {
+    "id": "e8b56f4a5290ec47279c",
+    "time": "2026-12-29T19:11:11.000Z",
+    "source": "sina",
+    "title": "布伦特原油失守87美元/桶，日内跌1.14%。",
+    "content": "布伦特原油失守87美元/桶，日内跌1.14%。",
+    "url": "https://finance.sina.cn/7x24/2026-12-30/detail-inkfvxhs9508037.d.html",
+    "importance": "medium"
+  },
+  {
+    "id": "3209f3e990e21ea1f4c3",
+    "time": "2026-12-29T19:08:00.000Z",
+    "source": "wallstreetcn",
+    "title": "美股费城半导体指数日内跌2.00%，英伟达跌1.53%，博通",
+    "content": "美股费城半导体指数日内跌2.00%，英伟达跌1.53%，博通跌1.33%，美光跌4.57%，英特尔跌1.56%，AMD跌1.67%，高通跌1.11%，台积电跌1.52%，阿斯麦跌1.79%。",
+    "url": "https://wallstreetcn.com/livenews/3222795",
+    "importance": "medium"
+  },
+  {
+    "id": "7ab06d38973ac8cdd877",
+    "time": "2026-12-29T19:07:07.000Z",
+    "source": "sina",
+    "title": "费城半导体指数日内跌2%费城半导体指数日内跌2.00%，现报",
+    "content": "费城半导体指数日内跌2%费城半导体指数日内跌2.00%，现报9628.46点。英伟达跌1.53%，博通跌1.33%，美光跌4.57%，英特尔跌1.56%，AMD跌1.67%，高通跌1.11%，台积电跌1.52%，阿斯麦跌1.79%。",
+    "url": "https://finance.sina.cn/7x24/2026-12-30/detail-inkfvxhy1560165.d.html",
+    "importance": "medium"
+  },
+  {
+    "id": "13463b53d7a76ad075d1",
+    "time": "2026-12-29T19:06:51.000Z",
+    "source": "wallstreetcn",
+    "title": "美国众议院民主党人争取1月5日表决古巴战争权力决议。（Pol",
+    "content": "美国众议院民主党人争取1月5日表决古巴战争权力决议。（Politico）",
+    "url": "https://wallstreetcn.com/livenews/3222794",
+    "importance": "medium"
+  },
+  {
+    "id": "b949e9a01b99f21afbcb",
+    "time": "2026-12-29T19:04:35.000Z",
+    "source": "sina",
+    "title": "市场消息：美国众议院民主党人计划于1月5日就古巴战争权力法案",
+    "content": "市场消息：美国众议院民主党人计划于1月5日就古巴战争权力法案进行投票。",
+    "url": "https://finance.sina.cn/7x24/2026-12-30/detail-inkfvxhy1559419.d.html",
+    "importance": "medium"
+  },
+  {
+    "id": "e360562627d7bb75bd3e",
+    "time": "2026-12-29T19:03:59.000Z",
+    "source": "wallstreetcn",
+    "title": "中国代表当场驳斥美方造谣抹黑",
+    "content": "12月29日，联合国安理会就美国对古巴发动军事打击举行紧急会议。面对美国代表的无端指责，中国常驻联合国代表傅聪当场追加发言予以驳斥！傅聪大使强调，美方关于中国利用古巴开展情报活动的说法毫无事实依据，纯属无稽之谈。造谣抹黑不能成为美方对古巴军事打击、制裁封锁的理由。（CCTV国际时讯）",
+    "url": "https://wallstreetcn.com/livenews/3222793",
+    "importance": "medium"
+  },
+  {
+    "id": "de35776c1b8c1434befc",
+    "time": "2026-12-29T19:03:09.000Z",
+    "source": "eastmoney",
+    "title": "恒指期货夜盘收跌0.3% 报22452点 低水44点",
+    "content": "恒指期货夜盘收跌0.3%，报22452点，低水44点。",
+    "url": "https://finance.eastmoney.com/a/202612303967271825.html",
+    "importance": "medium"
+  },
+  {
+    "id": "feb3f4f6eb82c1133636",
+    "time": "2026-12-29T19:03:08.000Z",
+    "source": "sina",
+    "title": "中国代表当场驳斥美方造谣抹黑当地时间12月29日，联合国安理",
+    "content": "中国代表当场驳斥美方造谣抹黑当地时间12月29日，联合国安理会就美国对古巴发动军事打击举行紧急会议。面对美国代表的无端指责，中国常驻联合国代表傅聪当场追加发言予以驳斥！傅聪大使强调，美方关于中国利用古巴开展情报活动的说法毫无事实依据，纯属无稽之谈。造谣抹黑不能成为美方对古巴军事打击、制裁封锁的理由。（CCTV国际时讯）",
+    "url": "https://finance.sina.cn/7x24/2026-12-30/detail-inkfvxhy1558844.d.html",
+    "importance": "medium"
+  },
+  {
+    "id": "0db822de3d454e72e1cc",
+    "time": "2026-12-29T19:01:51.000Z",
+    "source": "cls",
+    "title": "财联社12月30日电，恒指期货夜盘收跌0.3%，报22452",
+    "content": "财联社12月30日电，恒指期货夜盘收跌0.3%，报22452点，低水44点。",
+    "url": "https://www.cls.cn/detail/2576291",
+    "importance": "medium"
+  },
+  {
+    "id": "10e63744603971ba00be",
+    "time": "2026-12-29T19:00:46.000Z",
+    "source": "jin10",
+    "title": "恒指期货夜盘收跌0.3%，报22452点，低水44点。",
+    "content": "恒指期货夜盘收跌0.3%，报22452点，低水44点。",
+    "url": "https://www.jin10.com/flash/20261230030046359800",
+    "importance": "medium"
+  },
+  {
+    "id": "cd46e8e08ab3e6f69ab4",
+    "time": "2026-12-29T19:00:32.000Z",
+    "source": "wallstreetcn",
+    "title": "恒生指数主连夜盘收跌0.24%，报22435点。 恒生科技指",
+    "content": "恒生指数主连夜盘收跌0.24%，报22435点。 恒生科技指数主连夜盘收跌0.54%，报3491点。",
+    "url": "https://wallstreetcn.com/livenews/3222791",
+    "importance": "medium"
+  },
+  {
+    "id": "b594e548a5c4cc3500e6",
+    "time": "2026-12-29T19:00:02.000Z",
+    "source": "sina",
+    "title": "恒指期货夜盘收跌0.31%，报22451.00点，低水45.",
+    "content": "恒指期货夜盘收跌0.31%，报22451.00点，低水45.09点。",
+    "url": "https://finance.sina.cn/7x24/2026-12-30/detail-inkfvxhy1557561.d.html",
+    "importance": "medium"
+  },
+  {
+    "id": "a3aed85556f3eef7b6b2",
+    "time": "Tue, 29 Dec 2026 19:00:00 GMT",
+    "source": "fed",
+    "title": "Agencies release annual asset-size thresholds under Community Reinvestment Act regulations",
+    "content": "Agencies release annual asset-size thresholds under Community Reinvestment Act regulations",
+    "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261229a.htm"
+  },
+  {
+    "id": "6825d417fe971dfe094d",
+    "time": "2026-12-29T18:58:56.000Z",
+    "source": "eastmoney",
+    "title": "AI起草法案反而令律师忙不过来？美国众议院拟扩充立法顾问团队",
+    "content": "AI起草法案反而令律师忙不过来？美国众议院拟扩充立法顾问团队①据媒体报道，AI降低了法案起草门槛，却加重了人工审核负担，美国众议院拟大幅增加立法顾问办公室的工作人员；②美国众议院立法顾问办公室2027财年获得约2371万美元拨款，同比增长26.5%，较此前申请的预算高出约450万美元。",
+    "url": "https://finance.eastmoney.com/a/202612303967271625.html",
+    "importance": "medium"
+  },
+  {
+    "id": "da5aaad4ecbf7cd44e17",
+    "time": "2026-12-29T18:56:56.000Z",
+    "source": "jin10",
+    "title": "【苹果批准三星新一代OLED材料用于iPhone 20周年机型】金十数据12月30日讯，据韩媒The",
+    "content": "【苹果批准三星新一代OLED材料用于iPhone 20周年机型】金十数据12月30日讯，据韩媒The Elec报道，苹果(AAPL.O)已批准三星显示新一代OLED材料M17用于iPhone 20周年机型，预计相关屏幕将于2027年5月至6月获准量产。新材料有望提升屏幕色彩表现和显示效果。苹果计划于2027年下半年推出周年纪念机型，但最终设计和产量尚未确定。",
+    "url": "https://www.jin10.com/flash/20261230025656269800",
+    "importance": "medium"
+  },
+  {
+    "id": "a1a9f4e4f0606c0b7c6f",
+    "time": "2026-12-29T18:54:54.000Z",
+    "source": "sina",
+    "title": "巴西政府任命罗萨诺·马拉尼昂为巴西银行首席执行官。",
+    "content": "巴西政府任命罗萨诺·马拉尼昂为巴西银行首席执行官。",
+    "url": "https://finance.sina.cn/7x24/2026-12-30/detail-inkfvxhs9502194.d.html",
+    "importance": "medium"
+  },
+  {
+    "id": "e798afd99e17d536c21f",
+    "time": "2026-12-29T18:54:53.000Z",
+    "source": "wallstreetcn",
+    "title": "报道：美国新国会开局即拟限制特朗普海外动武",
+    "content": "美国众议院民主党计划于2027年1月5日就古巴战争权力决议进行表决，寻求限制总统特朗普未经国会授权继续对古巴采取军事行动。众议院外交事务委员会民主党首席议员格雷戈里·米克斯（Gregory Meeks）表示，该决议将与参议院联合提出，具有法律约束力，但总统仍可行使否决权。民主党还计划于下周推动针对伊朗军事行动的战争权力决议，可能同样安排在1月5日表决。此次行动旨在通过国会立法程序加强对总统军事行动权限的约束，也将使古巴和伊朗问题成为新一届国会初期国会与白宫权力博弈的焦点。（Politico）",
+    "url": "https://wallstreetcn.com/livenews/3222790",
+    "importance": "medium"
+  },
+  {
+    "id": "83f7e6572bcabf1e2a4d",
+    "time": "2026-12-29T18:52:56.000Z",
+    "source": "eastmoney",
+    "title": "LME金属期货收盘多数下跌",
+    "content": "LME金属期货收盘多数下跌LME金属期货收盘多数下跌，LME期铜跌1.02%，报11882美元/吨。LME期铝跌1.18%，报2552美元/吨。LME期锌跌0.76%，报3633美元/吨。LME期铅涨0.24%，报1890.50美元/吨。LME期镍跌1.61%，报14640美元/吨。LME期锡跌7.29%，报38886美元/吨。",
+    "url": "https://finance.eastmoney.com/a/202612303967271431.html",
+    "importance": "medium"
+  },
+  {
+    "id": "f1b0d30d063caf58bff3",
+    "time": "2026-12-29T18:52:03.000Z",
+    "source": "jin10",
+    "title": "【美国新国会开局即拟限制特朗普海外动武】金十数据12月30日讯，据Politico报道，美国众议院民",
+    "content": "【美国新国会开局即拟限制特朗普海外动武】金十数据12月30日讯，据Politico报道，美国众议院民主党计划于2027年1月5日就古巴战争权力决议进行表决，寻求限制总统特朗普未经国会授权继续对古巴采取军事行动。众议院外交事务委员会民主党首席议员格雷戈里·米克斯（Gregory Meeks）表示，该决议将与参议院联合提出，具有法律约束力，但总统仍可行使否决权。民主党还计划于下周推动针对伊朗军事行动的战争权力决议，可能同样安排在1月5日表决。此次行动旨在通过国会立法程序加强对总统军事行动权限的约束，也将使古巴和伊朗问题成为新一届国会初期国会与白宫权力博弈的焦点。",
+    "url": "https://www.jin10.com/flash/20261230025203752800",
+    "importance": "medium"
+  },
+  {
+    "id": "b25dfe7fddc15ffa37e8",
+    "time": "2026-12-29T18:51:21.000Z",
+    "source": "cls",
+    "title": "LME金属期货收盘多数下跌",
+    "content": "【LME金属期货收盘多数下跌】财联社12月30日电，LME金属期货收盘多数下跌，LME期铜跌1.02%，报11882美元/吨。LME期铝跌1.18%，报2552美元/吨。LME期锌跌0.76%，报3633美元/吨。LME期铅涨0.24%，报1890.50美元/吨。LME期镍跌1.61%，报14640美元/吨。LME期锡跌7.29%，报38886美元/吨。",
+    "url": "https://www.cls.cn/detail/2576289",
+    "importance": "medium"
+  },
+  {
+    "id": "2e8e3c991d8196909124",
+    "time": "2026-12-29T18:50:46.000Z",
+    "source": "eastmoney",
+    "title": "中国地震台网正式测定：12月30日02时38分在西藏那曲市巴青县发生3.6级地震",
+    "content": "中国地震台网正式测定：12月30日02时38分在西藏那曲市巴青县（北纬32.33度，东经93.85度）发生3.6级地震，震源深度10千米。",
+    "url": "https://finance.eastmoney.com/a/202612303967271339.html",
+    "importance": "medium"
+  },
+  {
+    "id": "7ba664d72f19305e49a9",
+    "time": "2026-12-29T18:48:53.000Z",
+    "source": "cls",
+    "title": "财联社12月30日电，中国地震台网正式测定：12月30日02",
+    "content": "财联社12月30日电，中国地震台网正式测定：12月30日02时38分在西藏那曲市巴青县（北纬32.33度，东经93.85度）发生3.6级地震，震源深度10千米。",
+    "url": "https://www.cls.cn/detail/2576288",
+    "importance": "medium"
+  },
+  {
+    "id": "34f0077c3e911f964ae8",
+    "time": "2026-12-29T18:48:45.000Z",
+    "source": "wallstreetcn",
+    "title": "报道：三星显示M17 OLED材料套装获苹果初步批准，将被用于iPhone 20",
+    "content": "苹果已初步批准三星显示（Samsung Display）专为iPhone 20周年机型开发的下一代OLED材料套装“M17”，面板量产审批预计于2027年5-6月进行。M17相较于iPhone 18 Pro使用的M16，核心突破在于绿色发光层引入磷光敏化荧光（PSF）技术，在维持高发光效率的同时实现更纯净的绿色和更宽的色域（目标BT.2020标准）。不过，由于iPhone 20周年款最终形态和出货量尚未敲定，M17能否最终落地仍有变数。三星显示已在同步研发后续M18材料。（TheElec）",
+    "url": "https://wallstreetcn.com/livenews/3222789",
+    "importance": "medium"
+  },
+  {
+    "id": "19fcbaad7af1dd303a23",
+    "time": "2026-12-29T18:45:17.000Z",
+    "source": "jin10",
+    "title": "据Politico：美国众议院民主党人计划于1月5日就古巴战争授权问题进行表决，以此谴责特朗普的军事",
+    "content": "据Politico：美国众议院民主党人计划于1月5日就古巴战争授权问题进行表决，以此谴责特朗普的军事打击行动。",
+    "url": "https://www.jin10.com/flash/20261230024517675800",
+    "importance": "medium"
+  },
+  {
+    "id": "d966593b7e8709b9fb92",
+    "time": "2026-12-29T18:43:16.000Z",
+    "source": "sina",
+    "title": "纽约期金失守3560美元/盎司，日内跌1.20%。",
+    "content": "纽约期金失守3560美元/盎司，日内跌1.20%。",
+    "url": "https://finance.sina.cn/7x24/2026-12-30/detail-inkfvsyu9628575.d.html",
+    "importance": "medium"
+  },
+  {
+    "id": "2de6e998b86528151ed5",
+    "time": "2026-12-29T18:42:42.000Z",
+    "source": "sina",
+    "title": "美国众议院民主党计划在1月5日就古巴相关战争权力决议举行投票",
+    "content": "美国众议院民主党计划在1月5日就古巴相关战争权力决议举行投票，以此反对特朗普发起的军事打击。",
+    "url": "https://finance.sina.cn/7x24/2026-12-30/detail-inkfvsyw5475530.d.html",
+    "importance": "medium"
+  },
+  {
+    "id": "c3ddab1223935a54e074",
+    "time": "2026-12-29T18:42:21.000Z",
+    "source": "eastmoney",
+    "title": "胡塞武装称24小时内沙特对也门多地发动238次袭击",
+    "content": "胡塞武装称24小时内沙特对也门多地发动238次袭击当地时间29日，也门胡塞武装发言人叶海亚·萨雷亚表示，过去24小时内，沙特战机发动238次空袭和导弹袭击，造成数十人死伤，其中包括妇女和儿童。",
+    "url": "https://finance.eastmoney.com/a/202612303967270915.html",
+    "importance": "medium"
+  },
+  {
+    "id": "f1b05241df67b4646cf6",
+    "time": "2026-12-29T18:40:38.000Z",
+    "source": "eastmoney",
+    "title": "2026年巴西大豆出口量将达到创纪录的1.139亿吨，而2025年为1.087亿吨",
+    "content": "据巴西全国谷物出口商协会（ANEC）预测，2026年巴西大豆出口量将达到创纪录的1.139亿吨，而2025年为1.087亿吨。",
+    "url": "https://finance.eastmoney.com/a/202612303967270851.html",
+    "importance": "medium"
+  },
+  {
+    "id": "5bef281009b90b2fcaba",
+    "time": "2026-12-29T18:40:27.000Z",
+    "source": "cls",
+    "title": "胡塞武装称24小时内沙特对也门多地发动238次袭击",
+    "content": "【胡塞武装称24小时内沙特对也门多地发动238次袭击】财联社12月30日电，也门胡塞武装发言人叶海亚·萨雷亚表示，过去24小时内，沙特战机发动238次空袭和导弹袭击，造成数十人死伤，其中包括妇女和儿童。叶海亚·萨雷亚说，沙特方面的袭击目标包括也门首都萨那以及塔伊兹、拉赫季、萨达、哈杰、荷台达、伊卜、阿姆兰、扎马尔和达利阿等省份的民用设施。他表示，沙特战机从海米斯穆谢特和塔伊夫两处空军基地起飞实施空袭，导弹袭击则来自奈季兰和吉赞方向。 （央视新闻）",
+    "url": "https://www.cls.cn/detail/2576287",
+    "importance": "medium"
+  },
+  {
+    "id": "b294846929a1591829f1",
+    "time": "2026-12-29T18:39:42.000Z",
+    "source": "sina",
+    "title": "胡塞武装称24小时内沙特对也门多地发动238次袭击当地时间2",
+    "content": "胡塞武装称24小时内沙特对也门多地发动238次袭击当地时间29日，也门胡塞武装发言人叶海亚·萨雷亚表示，过去24小时内，沙特战机发动238次空袭和导弹袭击，造成数十人死伤，其中包括妇女和儿童。（央视新闻）",
+    "url": "https://finance.sina.cn/7x24/2026-12-30/detail-inkfvsyw5473900.d.html",
+    "importance": "medium"
+  },
+  {
+    "id": "cc0c67a06e94f5f9604f",
+    "time": "2026-12-29T18:39:27.000Z",
+    "source": "sina",
+    "title": "布伦特原油日内跌1%，现报87.11美元/桶。",
+    "content": "布伦特原油日内跌1%，现报87.11美元/桶。",
+    "url": "https://finance.sina.cn/7x24/2026-12-30/detail-inkfvsyy1099823.d.html",
+    "importance": "medium"
+  },
+  {
+    "id": "452994b5edc50bc9b55d",
+    "time": "2026-12-29T18:34:55.000Z",
+    "source": "eastmoney",
+    "title": "国内贵金属及原油期货夜盘收盘 金银油普跌",
+    "content": "国内贵金属及原油期货夜盘收盘 金银油普跌截至02:30，国内贵金属及原油期货夜盘收盘，金银油普跌。沪银跌1.55%，沪金跌1.24%，原油跌1.24%。",
+    "url": "https://finance.eastmoney.com/a/202612303967270339.html",
+    "importance": "medium"
+  },
+  {
+    "id": "04727d8d202e70299d30",
+    "time": "2026-12-29T18:34:42.000Z",
+    "source": "wallstreetcn",
+    "title": "Waymo无人出租车获得美国宾州运营许可",
+    "content": "谷歌母公司Alphabet旗下Waymo无人出租车抢在特斯拉、Zoox之前获得美国宾夕法尼亚州运营许可该许可为宾州首份同类许可，允许车辆在划定区域内实现无人类方向盘驾驶员运行。拿下宾州这一里程碑之前，Waymo过去一年商业布局规模扩大两倍，业务覆盖美国15座城市，为数百万新增用户提供全自动驾驶服务。 Waymo公布的运营地图划定了费城与匹兹堡的作业范围，现阶段不包含主要高速公路。这份许可系宾州首次发放此类资质，允许车辆在指定区域内去掉方向盘人类驾驶员。公司称，未来数周内，费城街头就会出现无人驾驶车辆；匹兹堡紧随其后，当地正在筹备，计划2027年落地全自动驾驶运营。",
+    "url": "https://wallstreetcn.com/livenews/3222788",
+    "importance": "medium"
+  },
+  {
+    "id": "13f7cb80071b94610d11",
+    "time": "2026-12-29T18:33:52.000Z",
+    "source": "sina",
+    "title": "Waymo无人出租车获得宾夕法尼亚州运营许可Alphabet",
+    "content": "Waymo无人出租车获得宾夕法尼亚州运营许可Alphabet旗下Waymo无人出租车抢在特斯拉、Zoox之前获得宾夕法尼亚州运营许可该许可为宾州首份同类许可，允许车辆在划定区域内实现无人类方向盘驾驶员运行。拿下宾州这一里程碑之前，Waymo过去一年商业布局规模扩大两倍，业务覆盖美国15座城市，为数百万新增用户提供全自动驾驶服务。Waymo公布的运营地图划定了费城与匹兹堡的作业范围，现阶段不包含主要高速公路。这份许可系宾州首次发放此类资质，允许车辆在指定区域内去掉方向盘人类驾驶员。公司称，未来数周内，费城街头就会出现无人驾驶车辆；匹兹堡紧随其后，当地正在筹备，计划2027年落地全自动驾驶运营。",
+    "url": "https://finance.sina.cn/7x24/2026-12-30/detail-inkfvsyy1097392.d.html",
+    "importance": "medium"
+  },
+  {
+    "id": "6ccb8dabdf19c4c1ee34",
+    "time": "2026-12-29T18:33:34.000Z",
+    "source": "eastmoney",
+    "title": "上期所原油期货夜盘收跌1.24% 沪金主力合约收跌1.24% 沪银主力合约收跌1.55%",
+    "content": "上期所原油期货夜盘收跌1.24%，报566.5元/桶。沪金主力合约收跌1.24%，报766元/克，沪银主力合约收跌1.55%，报9840元/千克。",
+    "url": "https://finance.eastmoney.com/a/202612303967270723.html",
+    "importance": "medium"
+  },
+  {
+    "id": "4d4062aa2f6d053186b7",
+    "time": "2026-12-29T18:32:20.000Z",
+    "source": "wallstreetcn",
+    "title": "LME期铜跌1.02%，报11882美元/吨。 LME期铝跌",
+    "content": "LME期铜跌1.02%，报11882美元/吨。 LME期铝跌1.18%，报2552美元/吨。 LME期锌跌0.76%，报3633美元/吨。 LME期铅涨0.24%，报1890.50美元/吨。 LME期镍跌1.61%，报14640美元/吨。 LME期锡跌7.29%，报38886美元/吨。",
+    "url": "https://wallstreetcn.com/livenews/3222787",
+    "importance": "medium"
+  },
+  {
+    "id": "01245cf32125989da01d",
+    "time": "2026-12-29T18:31:50.000Z",
+    "source": "jin10",
+    "title": "【中国代表当场驳斥美方恶意抹黑】金十数据12月30日讯，当地时间12月29日，联合国安理会就美国对古",
+    "content": "【中国代表当场驳斥美方恶意抹黑】金十数据12月30日讯，当地时间12月29日，联合国安理会就美国对古巴发动军事打击举行紧急会议。面对美国代表的无端指责，中国常驻联合国代表傅聪当场追加发言予以驳斥！傅聪大使强调，捏造事实、恶意抹黑，不能成为美国对古巴发动军事打击、实施制裁和经济封锁的理由。",
+    "url": "https://www.jin10.com/flash/20261230023150228800",
+    "importance": "medium"
+  },
+  {
+    "id": "587599ee94c6cad94cfa",
+    "time": "2026-12-29T18:31:16.000Z",
+    "source": "cls",
+    "title": "财联社12月30日电，据巴西全国谷物出口商协会（ANEC）预",
+    "content": "财联社12月30日电，据巴西全国谷物出口商协会（ANEC）预测，2026年巴西大豆出口量将达到创纪录的1.139亿吨，而2025年为1.087亿吨。",
+    "url": "https://www.cls.cn/detail/2576286",
+    "importance": "medium"
+  },
+  {
+    "id": "d22c0aff470be4b38c2c",
+    "time": "2026-12-29T18:31:08.000Z",
+    "source": "jin10",
+    "title": "【夜盘主力合约收盘】金十数据12月30日讯，截至2:30收盘，沪金主力合约收跌1.24%，报766元",
+    "content": "【夜盘主力合约收盘】金十数据12月30日讯，截至2:30收盘，沪金主力合约收跌1.24%，报766元/克，沪银主力合约收跌1.55%，报9840元/千克，SC原油主力合约收跌1.24%，报567元/桶。",
+    "url": "https://www.jin10.com/flash/20261230023108856800",
+    "importance": "medium"
+  },
+  {
+    "id": "24a5a198bf78b62bd981",
+    "time": "2026-12-29T18:31:00.000Z",
+    "source": "cls",
+    "title": "财联社12月30日电，Alphabet(GOOG.O)旗下自",
+    "content": "财联社12月30日电，Alphabet(GOOG.O)旗下自动驾驶公司Waymo获准在宾夕法尼亚州启动运营。",
+    "url": "https://www.cls.cn/detail/2576285",
+    "importance": "medium"
+  },
+  {
+    "id": "66c9e9e3f076bd540115",
+    "time": "2026-12-29T18:31:00.000Z",
+    "source": "eastmoney",
+    "title": "Alphabet(GOOG.O)旗下自动驾驶公司Waymo获准在宾夕法尼亚州启动运营",
+    "content": "Alphabet(GOOG.O)旗下自动驾驶公司Waymo获准在宾夕法尼亚州启动运营。",
+    "url": "https://finance.eastmoney.com/a/202612303967270554.html",
+    "importance": "medium"
+  },
+  {
+    "id": "ceaa38b7a4a71eeb620a",
+    "time": "2026-12-29T18:30:34.000Z",
+    "source": "cls",
+    "title": "财联社12月30日电，上期所原油期货夜盘收跌1.24%，报5",
+    "content": "财联社12月30日电，上期所原油期货夜盘收跌1.24%，报566.5元/桶。沪金主力合约收跌1.24%，报766元/克，沪银主力合约收跌1.55%，报9840元/千克。",
+    "url": "https://www.cls.cn/detail/2576284",
+    "importance": "medium"
+  },
+  {
+    "id": "5ceb694e8674fc872f07",
+    "time": "2026-12-29T18:30:25.000Z",
+    "source": "wallstreetcn",
+    "title": "上期所原油期货2702合约夜盘收跌1.24%，报566.50",
+    "content": "上期所原油期货2702合约夜盘收跌1.24%，报566.50元人民币/桶。 沪金夜盘收跌1.24%，沪银收跌1.55%。",
+    "url": "https://wallstreetcn.com/livenews/3222786",
+    "importance": "medium"
+  },
+  {
+    "id": "ee88ec0425ff8e1042c0",
+    "time": "2026-12-29T18:30:24.000Z",
+    "source": "jin10",
+    "title": "上海黄金交易所黄金T+D 12月29日（周二）晚盘收盘下跌1.33%报765.14元/克；上海黄金交",
+    "content": "上海黄金交易所黄金T+D 12月29日（周二）晚盘收盘下跌1.33%报765.14元/克；上海黄金交易所白银T+D 12月29日（周二）晚盘收盘下跌2.17%报9810.0元/千克。",
+    "url": "https://www.jin10.com/flash/20261230023024482800",
+    "importance": "medium"
+  },
+  {
+    "id": "55d2a925bb6c3a438b60",
+    "time": "2026-12-29T18:30:20.000Z",
+    "source": "jin10",
+    "title": "据华尔街日报：Alphabet(GOOG.O)旗下自动驾驶公司Waymo获准在宾夕法尼亚州启动运营。",
+    "content": "据华尔街日报：Alphabet(GOOG.O)旗下自动驾驶公司Waymo获准在宾夕法尼亚州启动运营。",
+    "url": "https://www.jin10.com/flash/20261230023020519800",
+    "importance": "medium"
+  },
+  {
+    "id": "257b466bbe8e74fd1a2a",
+    "time": "2026-12-29T18:30:04.000Z",
+    "source": "sina",
+    "title": "上期所原油期货夜盘收跌1.24%，报566.50元人民币/桶",
+    "content": "上期所原油期货夜盘收跌1.24%，报566.50元人民币/桶。沪金夜盘收跌1.24%，沪银收跌1.55%。",
+    "url": "https://finance.sina.cn/7x24/2026-12-30/detail-inkfvsyy1096102.d.html",
+    "importance": "medium"
+  },
+  {
+    "id": "bc57246298885f0e3732",
+    "time": "2026-12-29T18:29:12.000Z",
+    "source": "sina",
+    "title": "中国代表当场驳斥美方恶意抹黑当地时间12月29日，联合国安理",
+    "content": "中国代表当场驳斥美方恶意抹黑当地时间12月29日，联合国安理会就美国对古巴发动军事打击举行紧急会议。面对美国代表的无端指责，中国常驻联合国代表傅聪当场追加发言予以驳斥！傅聪大使强调，捏造事实、恶意抹黑，不能成为美国对古巴发动军事打击、实施制裁和经济封锁的理由。（央视新闻）",
+    "url": "https://finance.sina.cn/7x24/2026-12-30/detail-inkfvsza1676522.d.html",
+    "importance": "medium"
+  },
+  {
+    "id": "ed25e839c5a9607dfd49",
+    "time": "2026-12-29T18:28:47.000Z",
+    "source": "jin10",
+    "title": "WTI原油跌破79美元/桶，日内跌1.40%。布伦特原油日内跌超1.00%，现报89.33美元/桶。",
+    "content": "WTI原油跌破79美元/桶，日内跌1.40%。布伦特原油日内跌超1.00%，现报89.33美元/桶。",
+    "url": "https://www.jin10.com/flash/20261230022847444800",
+    "importance": "medium"
+  },
+  {
+    "id": "db8116cf4dbd57fbc312",
+    "time": "2026-12-29T18:28:22.000Z",
+    "source": "jin10",
+    "title": "据巴西全国谷物出口商协会（ANEC）预测，2026年巴西大豆出口量将达到创纪录的1.139亿吨，而2",
+    "content": "据巴西全国谷物出口商协会（ANEC）预测，2026年巴西大豆出口量将达到创纪录的1.139亿吨，而2025年为1.087亿吨。",
+    "url": "https://www.jin10.com/flash/20261230022822033800",
+    "importance": "medium"
+  },
+  {
+    "id": "4b47e4c6d0b6a9856ced",
+    "time": "2026-12-29T18:28:10.000Z",
+    "source": "jin10",
+    "title": "【古巴称绝不放弃自卫权 武装部队处于全面战备状态】金十数据12月30日讯，联合国安理会就美国对古巴发",
+    "content": "【古巴称绝不放弃自卫权 武装部队处于全面战备状态】金十数据12月30日讯，联合国安理会就美国对古巴发动军事打击举行紧急会议。古巴常驻联合国代表索韦龙在会上以最强烈的措辞谴责美方此次袭击，称这是一次毫无正当理由的军事侵略，严重违反国际法和《联合国宪章》的宗旨和原则。索韦龙称，美国为军事行动提出的理由“完全是诽谤和虚假的”。古方同时强调，古巴既未获取也未研发任何用于攻击美国的进攻性武器，否认相关指控。",
+    "url": "https://www.jin10.com/flash/20261230022810579800",
+    "importance": "medium"
+  },
+  {
+    "id": "9e48cdcfb082ebc1a0c8",
+    "time": "2026-12-29T18:28:02.000Z",
+    "source": "sina",
+    "title": "WTI原油失守79美元/桶，日内跌1.11%。",
+    "content": "WTI原油失守79美元/桶，日内跌1.11%。",
+    "url": "https://finance.sina.cn/7x24/2026-12-30/detail-inkfvsyy1095612.d.html",
+    "importance": "medium"
+  },
+  {
+    "id": "59bd239d8a649c86ab27",
+    "time": "2026-12-29T18:27:43.000Z",
+    "source": "wallstreetcn",
+    "title": "古巴称绝不放弃自卫权，武装部队处于全面战备状态",
+    "content": "联合国安理会就美国对古巴发动军事打击举行紧急会议。古巴常驻联合国代表索韦龙在会上以最强烈的措辞谴责美方此次袭击，称这是一次毫无正当理由的军事侵略，严重违反国际法和《联合国宪章》的宗旨和原则。索韦龙称，美国为军事行动提出的理由“完全是诽谤和虚假的”。古方同时强调，古巴既未获取也未研发任何用于攻击美国的进攻性武器，否认相关指控。（央视）",
+    "url": "https://wallstreetcn.com/livenews/3222785",
+    "importance": "medium"
+  },
+  {
+    "id": "03858bbb23ef2554e58c",
+    "time": "2026-12-29T18:27:16.000Z",
+    "source": "eastmoney",
+    "title": "古巴称绝不放弃自卫权 武装部队处于全面战备状态",
+    "content": "古巴称绝不放弃自卫权 武装部队处于全面战备状态当地时间12月29日，联合国安理会就美国对古巴发动军事打击举行紧急会议。古巴常驻联合国代表索韦龙在会上以最强烈的措辞谴责美方此次袭击，称这是一次毫无正当理由的军事侵略，严重违反国际法和《联合国宪章》的宗旨和原则。",
+    "url": "https://finance.eastmoney.com/a/202612303967270255.html",
+    "importance": "medium"
+  },
+  {
+    "id": "2a81c4c539873f587689",
+    "time": "2026-12-29T18:26:42.000Z",
+    "source": "sina",
+    "title": "古巴称绝不放弃自卫权 武装部队处于全面战备状态联合国安理会就",
+    "content": "古巴称绝不放弃自卫权 武装部队处于全面战备状态联合国安理会就美国对古巴发动军事打击举行紧急会议。古巴常驻联合国代表索韦龙在会上以最强烈的措辞谴责美方此次袭击，称这是一次毫无正当理由的军事侵略，严重违反国际法和《联合国宪章》的宗旨和原则。索韦龙称，美国为军事行动提出的理由“完全是诽谤和虚假的”。古方同时强调，古巴既未获取也未研发任何用于攻击美国的进攻性武器，否认相关指控。 (央视新闻)",
+    "url": "https://finance.sina.cn/7x24/2026-12-30/detail-inkfvsyy1095301.d.html",
+    "importance": "medium"
+  },
+  {
+    "id": "ed1f0edf0b014a192d91",
+    "time": "2026-12-29T18:26:15.000Z",
+    "source": "cls",
+    "title": "古巴称绝不放弃自卫权 武装部队处于全面战备状态",
+    "content": "【古巴称绝不放弃自卫权 武装部队处于全面战备状态】财联社12月30日电，联合国安理会就美国对古巴发动军事打击举行紧急会议。古巴常驻联合国代表索韦龙在会上以最强烈的措辞谴责美方此次袭击，称这是一次毫无正当理由的军事侵略，严重违反国际法和《联合国宪章》的宗旨和原则。索韦龙称，美国为军事行动提出的理由“完全是诽谤和虚假的”。古方同时强调，古巴既未获取也未研发任何用于攻击美国的进攻性武器，否认相关指控。 （央视新闻）",
+    "url": "https://www.cls.cn/detail/2576283",
+    "importance": "medium"
+  },
+  {
+    "id": "b40c9d11fc1284db9ba9",
+    "time": "2026-12-29T18:25:51.000Z",
+    "source": "jin10",
+    "title": "美联储在固定利率逆回购操作中总计接纳了1个对手方的7.25亿美元。",
+    "content": "美联储在固定利率逆回购操作中总计接纳了1个对手方的7.25亿美元。",
+    "url": "https://www.jin10.com/flash/20261230022551464800",
+    "importance": "medium"
+  },
+  {
+    "id": "2a6393658afb22ac3c50",
+    "time": "2026-12-29T18:24:49.000Z",
+    "source": "jin10",
+    "title": "纳斯达克中国金龙指数扩大跌幅至4%，麦思智能(MAAS.O)跌超44%，哔哩哔哩(BILI.O)跌超",
+    "content": "纳斯达克中国金龙指数扩大跌幅至4%，麦思智能(MAAS.O)跌超44%，哔哩哔哩(BILI.O)跌超4%，京东(JD.O)、迅雷(XNET.O)和百度(BIDU.O)跌超2%。",
+    "url": "https://www.jin10.com/flash/20261230022449399800",
+    "importance": "high"
+  },
+  {
+    "id": "068ddc2777ab592898e3",
+    "time": "2026-12-29T18:24:20.000Z",
+    "source": "wallstreetcn",
+    "title": "纳斯达克金龙中国指数跌超4%，美团跌超2.7%，京东、百度跌",
+    "content": "纳斯达克金龙中国指数跌超4%，美团跌超2.7%，京东、百度跌2.3%，阿里巴巴跌1.6%，腾讯、拼多多跌1.5%，网易跌0.7%，日月光半导体跌0.6%，小米跌0.3%，蔚来目前持平，理想涨0.37%，比亚迪涨2.57%，小鹏涨2.8%，联想涨5.34%。 ETF中，KWEB跌超1.5%，CQQQ跌1%。",
+    "url": "https://wallstreetcn.com/livenews/3222784",
+    "importance": "medium"
+  },
+  {
+    "id": "716b467b0ae47d7c4189",
+    "time": "2026-12-29T18:23:53.000Z",
+    "source": "sina",
+    "title": "纳斯达克中国金龙指数跌超4%，MAAS跌44.76%，世纪互",
+    "content": "纳斯达克中国金龙指数跌超4%，MAAS跌44.76%，世纪互联跌5.34%，天演药业跌4.55%，阿特斯跌4.20%，哔哩哔哩跌4.16%。",
+    "url": "https://finance.sina.cn/7x24/2026-12-30/detail-inkfvsyw5468403.d.html",
+    "importance": "medium"
+  },
+  {
     "id": "c82ef525829995f64ce4",
     "time": "2026-12-29T18:19:06.000Z",
     "source": "jin10",
@@ -15,6 +653,15 @@
     "title": "财联社12月30日电，美元指数扩大涨幅至106.78，续创2",
     "content": "财联社12月30日电，美元指数扩大涨幅至106.78，续创2025年3月以来最高水平。",
     "url": "https://www.cls.cn/detail/2576282",
+    "importance": "medium"
+  },
+  {
+    "id": "d5a42d200fb40a9aa103",
+    "time": "2026-12-29T18:18:51.000Z",
+    "source": "eastmoney",
+    "title": "美元指数扩大涨幅至106.78 续创2025年3月以来最高水平",
+    "content": "美元指数扩大涨幅至106.78，续创2025年3月以来最高水平。",
+    "url": "https://finance.eastmoney.com/a/202612303967270132.html",
     "importance": "medium"
   },
   {
@@ -1792,7 +2439,7 @@
     "id": "a0fe836ddd0f85e6d004",
     "time": "2026-12-29T16:04:21.000Z",
     "source": "eastmoney",
-    "title": "SpaceX：LunarLink将为地月之间提供通信服务",
+    "title": "SpaceX申请部署月球通信卫星网络 计划发射605颗卫星",
     "content": "SpaceX消息：正在开发LunarLink以连接未来的探索者和自我发展的城市SpaceX消息，正在开发LunarLink以连接未来的探索者和自我发展的城市；LunarLink将为地球与月球之间提供通信骨干，实现月球表面任意地点及地月空间的互联互通。",
     "url": "https://finance.eastmoney.com/a/202612303967246916.html",
     "importance": "medium"
