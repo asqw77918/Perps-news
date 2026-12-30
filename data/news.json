@@ -1,5 +1,976 @@
 [
   {
+    "id": "af00cf24227e04411f7b",
+    "time": "2026-12-30T19:17:51.000Z",
+    "source": "eastmoney",
+    "title": "俄称库尔斯克州遭袭已致18死40伤",
+    "content": "俄称库尔斯克州遭袭已致18死40伤当地时间12月30日，俄罗斯边境州库尔斯克州州长欣施泰因称，该州利戈夫市遭乌军袭击造成的死亡人数升至18人，另有40人受伤。截至目前，乌军对此暂无回应。",
+    "url": "https://finance.eastmoney.com/a/202612313968502335.html",
+    "importance": "medium"
+  },
+  {
+    "id": "dcbb7816fd158e17e2f1",
+    "time": "2026-12-30T19:17:40.000Z",
+    "source": "wallstreetcn",
+    "title": "WTI原油日内跌幅达3.0%，报76.56美元/桶。",
+    "content": "WTI原油日内跌幅达3.0%，报76.56美元/桶。",
+    "url": "https://wallstreetcn.com/livenews/3223757",
+    "importance": "medium"
+  },
+  {
+    "id": "525bfcac0dc3707a2c97",
+    "time": "2026-12-30T19:17:10.000Z",
+    "source": "jin10",
+    "title": "恒指期货夜盘收跌0.74%，报22599点，低水125点。",
+    "content": "恒指期货夜盘收跌0.74%，报22599点，低水125点。",
+    "url": "https://www.jin10.com/flash/20261231031710398800",
+    "importance": "medium"
+  },
+  {
+    "id": "83f9789ce15a232a3344",
+    "time": "2026-12-30T19:17:08.000Z",
+    "source": "jin10",
+    "title": "美股三大指数延续此前跌势，均跌超1%，英伟达(NVDA.O)扩大跌幅至3%。",
+    "content": "美股三大指数延续此前跌势，均跌超1%，英伟达(NVDA.O)扩大跌幅至3%。",
+    "url": "https://www.jin10.com/flash/20261231031708706800",
+    "importance": "medium"
+  },
+  {
+    "id": "7fb7eb0fdc6ac36329c2",
+    "time": "2026-12-30T19:17:07.000Z",
+    "source": "sina",
+    "title": "墨西哥方面：愿意向古巴官员提供庇护，以帮助解决美国打击古巴后",
+    "content": "墨西哥方面：愿意向古巴官员提供庇护，以帮助解决美国打击古巴后引发的危机。任何安排都需要与华盛顿达成谅解，但目前尚未收到相关请求。",
+    "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfyafw0602571.d.html",
+    "importance": "medium"
+  },
+  {
+    "id": "3aabdebe9db28b49fc2d",
+    "time": "2026-12-30T19:15:45.000Z",
+    "source": "cls",
+    "title": "俄称库尔斯克州遭袭已致18死40伤",
+    "content": "【俄称库尔斯克州遭袭已致18死40伤】财联社12月31日电，俄罗斯边境州库尔斯克州州长欣施泰因当地时间12月30日称，该州利戈夫市遭乌军袭击造成的死亡人数升至18人，另有40人受伤。截至目前，乌军对此暂无回应。",
+    "url": "https://www.cls.cn/detail/2577807",
+    "importance": "medium"
+  },
+  {
+    "id": "cadb4e71924088fd1a37",
+    "time": "2026-12-30T19:15:22.000Z",
+    "source": "sina",
+    "title": "美国机密情报评估，尽管美国和以色列进行了数月的军事行动，伊朗",
+    "content": "美国机密情报评估，尽管美国和以色列进行了数月的军事行动，伊朗仍保留了战前70%以上的导弹和移动发射装置库存。",
+    "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfyafw0601896.d.html",
+    "importance": "medium"
+  },
+  {
+    "id": "c8c899c462bf63e3a5b8",
+    "time": "2026-12-30T19:12:33.000Z",
+    "source": "wallstreetcn",
+    "title": "“新美联储通讯社”Nick Timiraos：联邦公开市场委",
+    "content": "“新美联储通讯社”Nick Timiraos：联邦公开市场委员会（FOMC）会议纪要指出，“几位与会者讨论了如何最好地传达委员会从会议间期收到的数据中获得的认识，并指出在会后声明中提及相关动态有助于阐明采取政策行动的依据。”",
+    "url": "https://wallstreetcn.com/livenews/3223756",
+    "importance": "medium"
+  },
+  {
+    "id": "e0f2ad74f4c8dad73c08",
+    "time": "2026-12-30T19:12:06.000Z",
+    "source": "wallstreetcn",
+    "title": "恒生指数主连夜盘收跌0.74%，报22599点。 恒生科技指",
+    "content": "恒生指数主连夜盘收跌0.74%，报22599点。 恒生科技指数主连夜盘收跌1.27%，报3488点。",
+    "url": "https://wallstreetcn.com/livenews/3223755",
+    "importance": "medium"
+  },
+  {
+    "id": "4179e60e0e511f9fb821",
+    "time": "2026-12-30T19:11:13.000Z",
+    "source": "sina",
+    "title": "“美联储传声筒”Nick Timiraos评论美联储会议纪要",
+    "content": "“美联储传声筒”Nick Timiraos评论美联储会议纪要：数位与会委员探讨了应当如何就两次会议间隔期获取的经济数据所带来的启示进行沟通，并指出，在会后声明中承认相关事态变化，有助于阐明政策行动背后的逻辑依据。",
+    "url": "https://finance.sina.com.cn/7x24/",
+    "importance": "medium"
+  },
+  {
+    "id": "dd0c16967c78e8734499",
+    "time": "2026-12-30T19:10:15.000Z",
+    "source": "sina",
+    "title": "俄称库尔斯克州遭袭已致18死40伤当地时间12月30日，俄罗",
+    "content": "俄称库尔斯克州遭袭已致18死40伤当地时间12月30日，俄罗斯边境州库尔斯克州州长欣施泰因称，该州利戈夫市遭乌军袭击造成的死亡人数升至18人，另有40人受伤。截至目前，乌军对此暂无回应。（央视新闻）",
+    "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfyafy1180861.d.html",
+    "importance": "medium"
+  },
+  {
+    "id": "b4c4b73ae77620fb4e13",
+    "time": "2026-12-30T19:09:59.000Z",
+    "source": "sina",
+    "title": "WTI原油日内跌3%，现报76.56美元/桶。",
+    "content": "WTI原油日内跌3%，现报76.56美元/桶。",
+    "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfyafw0600169.d.html",
+    "importance": "medium"
+  },
+  {
+    "id": "321f894f231255de6e3b",
+    "time": "2026-12-30T19:09:30.000Z",
+    "source": "jin10",
+    "title": "“美联储传声筒”Nick Timiraos：联邦公开市场委员会（FOMC）会议纪要指出，“几位与会者",
+    "content": "“美联储传声筒”Nick Timiraos：联邦公开市场委员会（FOMC）会议纪要指出，“几位与会者讨论了如何最好地传达委员会从会议间期收到的数据中获得的认识，并指出在会后声明中提及相关动态有助于阐明采取政策行动的依据。”",
+    "url": "https://www.jin10.com/flash/20261231030930781800",
+    "importance": "medium"
+  },
+  {
+    "id": "68e3f9d7a674f41f8688",
+    "time": "2026-12-30T19:08:26.000Z",
+    "source": "eastmoney",
+    "title": "恒指期货夜盘收跌0.74% 报22599点 低水125点",
+    "content": "恒指期货夜盘收跌0.74%，报22599点，低水125点。",
+    "url": "https://finance.eastmoney.com/a/202612313968500569.html",
+    "importance": "medium"
+  },
+  {
+    "id": "16f9041894e0ab4dfef7",
+    "time": "2026-12-30T19:07:42.000Z",
+    "source": "cls",
+    "title": "财联社12月31日电，恒指期货夜盘收跌0.74%，报2259",
+    "content": "财联社12月31日电，恒指期货夜盘收跌0.74%，报22599点，低水125点。",
+    "url": "https://www.cls.cn/detail/2577806",
+    "importance": "medium"
+  },
+  {
+    "id": "d797ffda9dbb7f36c196",
+    "time": "2026-12-30T19:07:06.000Z",
+    "source": "sina",
+    "title": "乌克兰总统泽连斯基：如果你反对战争，那就诚实、始终如一地反对",
+    "content": "乌克兰总统泽连斯基：如果你反对战争，那就诚实、始终如一地反对一切战争，而不只是在对你来说更容易的时候才反对。",
+    "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfyafs9125948.d.html",
+    "importance": "medium"
+  },
+  {
+    "id": "fdef5cbbc376acc0d6e8",
+    "time": "2026-12-30T19:06:55.000Z",
+    "source": "sina",
+    "title": "美联储12月会议纪要：通胀回落停滞，加息预期进一步抬升美联储",
+    "content": "美联储12月会议纪要：通胀回落停滞，加息预期进一步抬升美联储公布12月议息会议纪要，与会者一致同意加息25个基点，联邦基金利率目标区间上调至4%-4.25%。纪要显示，通胀近三个月持续超预期，涨价范围扩大，数据中心投资、能源、关税共同带来通胀压力，通胀风险向上。美国经济动能强劲，消费与企业资本开支支撑增长，劳动力市场接近充分就业。多数委员上调中性利率判断，认为需要更高利率形成限制性政策。金融条件虽有所收紧，但尚未压制总需求。几乎所有委员的基准预测都支持后续继续加息，通胀若无明显改善，单次加息幅度可能加大。美联储计划进行100亿美元准备金购买以维持充足流动性，政策决策将取决于后续全部经济数据与风险变化。",
+    "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfyafy1179740.d.html",
+    "importance": "medium"
+  },
+  {
+    "id": "c72fb5e7b225613b6b11",
+    "time": "2026-12-30T19:04:55.000Z",
+    "source": "sina",
+    "title": "美联储会议纪要公布后，美股维持跌势，标普500指数最新下跌0",
+    "content": "美联储会议纪要公布后，美股维持跌势，标普500指数最新下跌0.96%。",
+    "url": "https://finance.sina.com.cn/7x24/",
+    "importance": "medium"
+  },
+  {
+    "id": "a3e9703b7f7b08c61bfa",
+    "time": "2026-12-30T19:04:44.000Z",
+    "source": "jin10",
+    "title": "【美联储会议纪要显示进一步加息的强烈倾向 对通胀的担忧加剧】金十数据12月31日讯，美联储12月会议",
+    "content": "【美联储会议纪要显示进一步加息的强烈倾向 对通胀的担忧加剧】金十数据12月31日讯，美联储12月会议纪要显示，绝大多数与会官员认为2027年有必要进一步加息。其理由在于：通胀仍处于高位，经济预计将持续增长，且当前的货币政策尚未紧缩到足以抑制需求的程度。会议纪要指出：“几乎所有与会者都认为，根据他们的基准预测，进一步提高联邦基金利率目标区间可能是合适的。”这反映出决策者之间正逐渐形成共识：通胀之所以持续，更多是源于经济的强劲表现，尤其是企业在人工智能技术领域的大规模投资，而非仅仅是此前油价波动或关税冲击等暂时性因素所致。纪要还提到，有几位与会者表示，如果通胀未能显示出向2%目标迈进的令人信服的进展，他们准备支持以超过25个基点的幅度进行加息。这份纪要进一步强化了投资者对美联储12月会议“相对鹰派”的解读。市场普遍预期，美联储将在1月会议上再次加息，并可能在3月或4月继续加息。",
+    "url": "https://www.jin10.com/flash/20261231030444031800",
+    "importance": "high"
+  },
+  {
+    "id": "663bb2e37598b8f15e42",
+    "time": "2026-12-30T19:03:48.000Z",
+    "source": "jin10",
+    "title": "美联储会议纪要：官员们认为整体而言金融条件并不紧缩。",
+    "content": "美联储会议纪要：官员们认为整体而言金融条件并不紧缩。",
+    "url": "https://www.jin10.com/flash/20261231030348031800",
+    "importance": "medium"
+  },
+  {
+    "id": "6b2e2e400b0aee87cad5",
+    "time": "2026-12-30T19:03:25.000Z",
+    "source": "jin10",
+    "title": "美元指数维持此前涨幅，最新上涨0.13%，报106.93。",
+    "content": "美元指数维持此前涨幅，最新上涨0.13%，报106.93。",
+    "url": "https://www.jin10.com/flash/20261231030325168800",
+    "importance": "medium"
+  },
+  {
+    "id": "fab51654a51983b9da59",
+    "time": "2026-12-30T19:03:04.000Z",
+    "source": "jin10",
+    "title": "美联储会议纪要公布后，现货黄金变动不大，最新下跌0.46%，报每盎司3,526.86美元。",
+    "content": "美联储会议纪要公布后，现货黄金变动不大，最新下跌0.46%，报每盎司3,526.86美元。",
+    "url": "https://www.jin10.com/flash/20261231030304858800",
+    "importance": "medium"
+  },
+  {
+    "id": "9dbe1f774ac49cffcc23",
+    "time": "2026-12-30T19:03:02.000Z",
+    "source": "eastmoney",
+    "title": "美联储会议纪要：所有与会者均支持在12月会议上提高利率",
+    "content": "美联储会议纪要：所有与会者均支持在12月会议上提高利率美联储会议纪要显示，所有与会者均支持在12月会议上提高利率，几乎所有与会者都认为进一步加息是恰当的。",
+    "url": "https://finance.eastmoney.com/a/202612313968497183.html",
+    "importance": "medium"
+  },
+  {
+    "id": "d916d4f8e97c68f142b0",
+    "time": "2026-12-30T19:03:00.000Z",
+    "source": "wallstreetcn",
+    "title": "美联储会议纪要：几乎所有人认为继续加息可能适宜，少数人谈及加息幅度超过25个基点的可能性",
+    "content": "美联储会议纪要：在12月8-9日FOMC货币政策会议上，几乎所有人都认为，在其基准展望下，进一步加息可能是合适的。 所有与会者都支持加息。 部分与会者较9月（经济预期概要SEP所给）预测上调了利率路径展望，理由是经济活动更为强劲、通胀范围更广且更具粘性，以及通胀存在上行风险。 少数与会者认为，如果通胀未能展现出向2%目标迈进的令人信服的进展，加息幅度超过25个基点可能会变得合适。 与会者指出，能源价格走低以及人工智能（AI）投资放缓能在多大程度上帮助降低通胀，仍存在“相当大的不确定性”。 与会者同时指出，科技板块前景重新评估、金融市场波动以及地缘政治局势发展均带来了下行风险。 少数与会者指出，足以实现2%通胀目标的限制性政策立场可能会伴随着劳动力市场状况的走软。 多位与会者指出，网络安全事件可能会加剧下行风险。 大多数与会者评估认为，实现2%通胀目标的进展已陷入停滞。 数位与会者指出，近期的物价压力已在各个行业变得更加普遍。 许多与会者观察到，金融状况已有所收紧，但总体上并未抑制总需求。 美联储幕僚团队对通胀的预测高于为10月会议准备的预测，对2026年和2027年美国国内生产总值（GDP）增长的展望略显强劲。",
+    "url": "https://wallstreetcn.com/livenews/3223752",
+    "importance": "medium"
+  },
+  {
+    "id": "d401ebc789a898ea116e",
+    "time": "2026-12-30T19:02:51.000Z",
+    "source": "sina",
+    "title": "英镑下跌0.18%，报1.2706美元。",
+    "content": "英镑下跌0.18%，报1.2706美元。",
+    "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfyafu4971653.d.html",
+    "importance": "medium"
+  },
+  {
+    "id": "cf3337f0d5d34db9e644",
+    "time": "2026-12-30T19:02:39.000Z",
+    "source": "sina",
+    "title": "纳斯达克中国金龙指数跌超1%，MAAS跌14.25%，文远知",
+    "content": "纳斯达克中国金龙指数跌超1%，MAAS跌14.25%，文远知行跌7.65%，晶科能源跌6.04%，大全新能源跌5.84%，阿特斯跌5.41%。",
+    "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfyafy1178280.d.html",
+    "importance": "medium"
+  },
+  {
+    "id": "7612d003cb1a0ce425c8",
+    "time": "2026-12-30T19:02:37.000Z",
+    "source": "wallstreetcn",
+    "title": "美联储会议纪要发布后，10年期美债收益率维持大约0.6个基点",
+    "content": "美联储会议纪要发布后，10年期美债收益率维持大约0.6个基点的跌幅。 美国三大股指维持大约1%的跌幅。",
+    "url": "https://wallstreetcn.com/livenews/3223751",
+    "importance": "medium"
+  },
+  {
+    "id": "4645906aebdd23886e14",
+    "time": "2026-12-30T19:02:32.000Z",
+    "source": "sina",
+    "title": "美联储会议纪要公布后，美元指数维持此前涨幅，最新上涨0.15",
+    "content": "美联储会议纪要公布后，美元指数维持此前涨幅，最新上涨0.15%，报106.93。",
+    "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfyafw0597619.d.html",
+    "importance": "medium"
+  },
+  {
+    "id": "43197675c480604f1f45",
+    "time": "2026-12-30T19:02:30.000Z",
+    "source": "jin10",
+    "title": "美联储会议纪要：美联储工作人员的通胀预测高于为10月会议准备的预测；对2026年和2027年GDP增",
+    "content": "美联储会议纪要：美联储工作人员的通胀预测高于为10月会议准备的预测；对2026年和2027年GDP增长的展望略强。",
+    "url": "https://www.jin10.com/flash/20261231030230032800",
+    "importance": "medium"
+  },
+  {
+    "id": "c81f983507aa26272b39",
+    "time": "2026-12-30T19:02:24.000Z",
+    "source": "sina",
+    "title": "美元/日元下跌0.25%，报162.36。",
+    "content": "美元/日元下跌0.25%，报162.36。",
+    "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfyafu4971462.d.html",
+    "importance": "medium"
+  },
+  {
+    "id": "cd4678e352ebd4a282e6",
+    "time": "2026-12-30T19:02:18.000Z",
+    "source": "sina",
+    "title": "欧元下跌0.22%，报1.0602美元。",
+    "content": "欧元下跌0.22%，报1.0602美元。",
+    "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfyafu4971412.d.html",
+    "importance": "medium"
+  },
+  {
+    "id": "ae15fea8a811d9532361",
+    "time": "2026-12-30T19:02:13.000Z",
+    "source": "jin10",
+    "title": "美联储会议纪要：几位与会者指出，近期价格压力已在各行业变得更加普遍。",
+    "content": "美联储会议纪要：几位与会者指出，近期价格压力已在各行业变得更加普遍。",
+    "url": "https://www.jin10.com/flash/20261231030213754800",
+    "importance": "medium"
+  },
+  {
+    "id": "397e26a697cd61d128f9",
+    "time": "2026-12-30T19:02:07.000Z",
+    "source": "jin10",
+    "title": "美联储会议纪要：许多官员担心高企的通胀可能变得根深蒂固。",
+    "content": "美联储会议纪要：许多官员担心高企的通胀可能变得根深蒂固。",
+    "url": "https://www.jin10.com/flash/20261231030207411800",
+    "importance": "medium"
+  },
+  {
+    "id": "14f32d91de622d32adfc",
+    "time": "2026-12-30T19:02:05.000Z",
+    "source": "jin10",
+    "title": "美联储会议纪要：与会者还指出，科技行业前景重新评估、金融市场波动以及地缘政治事态发展带来下行风险。",
+    "content": "美联储会议纪要：与会者还指出，科技行业前景重新评估、金融市场波动以及地缘政治事态发展带来下行风险。",
+    "url": "https://www.jin10.com/flash/20261231030205854800",
+    "importance": "medium"
+  },
+  {
+    "id": "39b16f9621b28ec7dfdd",
+    "time": "2026-12-30T19:02:00.000Z",
+    "source": "jin10",
+    "title": "美联储会议纪要：官员们表示劳动力市场接近充分就业。",
+    "content": "美联储会议纪要：官员们表示劳动力市场接近充分就业。",
+    "url": "https://www.jin10.com/flash/20261231030200842800",
+    "importance": "medium"
+  },
+  {
+    "id": "1dfd94736bc0d4bd56e1",
+    "time": "2026-12-30T19:01:59.000Z",
+    "source": "jin10",
+    "title": "美联储会议纪要：多位与会者指出，网络安全事件可能加剧下行风险。",
+    "content": "美联储会议纪要：多位与会者指出，网络安全事件可能加剧下行风险。",
+    "url": "https://www.jin10.com/flash/20261231030159435800",
+    "importance": "high"
+  },
+  {
+    "id": "a9faef5b570eba333d2e",
+    "time": "2026-12-30T19:01:54.000Z",
+    "source": "sina",
+    "title": "现货黄金在美国联邦储备委员会会议纪要公布后几乎没有变化，最后",
+    "content": "现货黄金在美国联邦储备委员会会议纪要公布后几乎没有变化，最后下跌0.4%，至每盎司3,527.53美元。",
+    "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfyafw0597347.d.html",
+    "importance": "medium"
+  },
+  {
+    "id": "ba162da884280cd775b7",
+    "time": "2026-12-30T19:01:48.000Z",
+    "source": "sina",
+    "title": "美联储会议纪要公布后，美股维持跌势，标普500指数最新下跌0",
+    "content": "美联储会议纪要公布后，美股维持跌势，标普500指数最新下跌0.96%。",
+    "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfyafs9124046.d.html",
+    "importance": "medium"
+  },
+  {
+    "id": "36a04cd98dfb5cb5c735",
+    "time": "2026-12-30T19:01:42.000Z",
+    "source": "jin10",
+    "title": "美联储会议纪要：许多官员表示，紧缩的金融环境并未抑制需求。",
+    "content": "美联储会议纪要：许多官员表示，紧缩的金融环境并未抑制需求。",
+    "url": "https://www.jin10.com/flash/20261231030142527800",
+    "importance": "medium"
+  },
+  {
+    "id": "a600645db23592ee8639",
+    "time": "2026-12-30T19:01:39.000Z",
+    "source": "jin10",
+    "title": "美联储会议纪要：一些与会者指出，若要及时实现委员会设定的2%通胀目标，货币政策立场需足够紧缩，但这可",
+    "content": "美联储会议纪要：一些与会者指出，若要及时实现委员会设定的2%通胀目标，货币政策立场需足够紧缩，但这可能会导致劳动力市场状况出现一定程度的趋缓。",
+    "url": "https://www.jin10.com/flash/20261231030139209800",
+    "importance": "high"
+  },
+  {
+    "id": "71abb2be547837506089",
+    "time": "2026-12-30T19:01:39.000Z",
+    "source": "sina",
+    "title": "美联储会议纪要：所有与会者均支持加息25个基点。",
+    "content": "美联储会议纪要：所有与会者均支持加息25个基点。",
+    "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfyafy1177852.d.html",
+    "importance": "medium"
+  },
+  {
+    "id": "67d30846e44e6998f9bb",
+    "time": "2026-12-30T19:01:31.000Z",
+    "source": "sina",
+    "title": "美联储会议纪要：部分与会者上调了利率路径预期，理由是经济活动",
+    "content": "美联储会议纪要：部分与会者上调了利率路径预期，理由是经济活动增强、通胀范围更广且更持久，以及通胀存在上行风险。",
+    "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfyafw0597195.d.html",
+    "importance": "medium"
+  },
+  {
+    "id": "842b64d88bfea59ad400",
+    "time": "2026-12-30T19:01:27.000Z",
+    "source": "sina",
+    "title": "美联储会议纪要：所有官员均支持12月加息。",
+    "content": "美联储会议纪要：所有官员均支持12月加息。",
+    "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfyafy1177771.d.html",
+    "importance": "medium"
+  },
+  {
+    "id": "57e295c4292ac5d14204",
+    "time": "2026-12-30T19:01:22.000Z",
+    "source": "sina",
+    "title": "美联储会议纪要：几位官员认为加息50个基点有其价值。",
+    "content": "美联储会议纪要：几位官员认为加息50个基点有其价值。",
+    "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfyafu4971013.d.html",
+    "importance": "medium"
+  },
+  {
+    "id": "fafa38052c0f69f8a49b",
+    "time": "2026-12-30T19:01:21.000Z",
+    "source": "jin10",
+    "title": "美联储会议纪要：多数官员表示，降低通胀的进展已经停滞。",
+    "content": "美联储会议纪要：多数官员表示，降低通胀的进展已经停滞。",
+    "url": "https://www.jin10.com/flash/20261231030121671800",
+    "importance": "medium"
+  },
+  {
+    "id": "15373fb746d894794811",
+    "time": "2026-12-30T19:01:11.000Z",
+    "source": "jin10",
+    "title": "美联储会议纪要：几乎所有官员都认为通胀风险偏向上行。",
+    "content": "美联储会议纪要：几乎所有官员都认为通胀风险偏向上行。",
+    "url": "https://www.jin10.com/flash/20261231030111843800",
+    "importance": "medium"
+  },
+  {
+    "id": "bfebbb05a512c4bb21a7",
+    "time": "2026-12-30T19:01:10.000Z",
+    "source": "jin10",
+    "title": "美联储会议纪要：与会者指出，能源价格下跌以及人工智能投资放缓能在多大程度上有助于降低通胀，存在“相当",
+    "content": "美联储会议纪要：与会者指出，能源价格下跌以及人工智能投资放缓能在多大程度上有助于降低通胀，存在“相当大的不确定性”。",
+    "url": "https://www.jin10.com/flash/20261231030110329800",
+    "importance": "medium"
+  },
+  {
+    "id": "ee7e83b821b5e9ec06c7",
+    "time": "2026-12-30T19:01:02.000Z",
+    "source": "jin10",
+    "title": "美联储会议纪要：少数与会者认为，如果通胀未能展现出令人信服地向2%回落的进展，加息幅度超过25个基点",
+    "content": "美联储会议纪要：少数与会者认为，如果通胀未能展现出令人信服地向2%回落的进展，加息幅度超过25个基点可能变得合适。",
+    "url": "https://www.jin10.com/flash/20261231030102906800",
+    "importance": "high"
+  },
+  {
+    "id": "81de1d8f387a55c69359",
+    "time": "2026-12-30T19:01:01.000Z",
+    "source": "wallstreetcn",
+    "title": "在岸人民币兑美元（CNY）北京时间03:00收报6.6620",
+    "content": "在岸人民币兑美元（CNY）北京时间03:00收报6.6620，元，较周二夜盘收盘涨103点。成交量352.23亿美元。",
+    "url": "https://wallstreetcn.com/livenews/3223750",
+    "importance": "medium"
+  },
+  {
+    "id": "542fff3f560063d97b9f",
+    "time": "2026-12-30T19:01:01.000Z",
+    "source": "sina",
+    "title": "美联储会议纪要显示，几乎所有官员都表示，进一步加息可能是合适",
+    "content": "美联储会议纪要显示，几乎所有官员都表示，进一步加息可能是合适的。",
+    "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfyafs9123746.d.html",
+    "importance": "medium"
+  },
+  {
+    "id": "47b44cb2ebddeee9e67a",
+    "time": "2026-12-30T19:00:53.000Z",
+    "source": "sina",
+    "title": "美联储会议纪要：几位与会者认为，如果通胀未能显示出向2%目标",
+    "content": "美联储会议纪要：几位与会者认为，如果通胀未能显示出向2%目标迈进的令人信服的进展，加息幅度超过25个基点可能会变得合适。",
+    "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfyafy1177588.d.html",
+    "importance": "medium"
+  },
+  {
+    "id": "ef00cea78a50f9f85c54",
+    "time": "2026-12-30T19:00:50.000Z",
+    "source": "sina",
+    "title": "美联储会议纪要：多位官员表示，收紧的条件尚未抑制需求。",
+    "content": "美联储会议纪要：多位官员表示，收紧的条件尚未抑制需求。",
+    "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfyafw0596961.d.html",
+    "importance": "medium"
+  },
+  {
+    "id": "a1cda613ce7e3c66d0db",
+    "time": "2026-12-30T19:00:46.000Z",
+    "source": "cls",
+    "title": "美联储会议纪要：所有与会者均支持在12月会议上提高利率",
+    "content": "【美联储会议纪要：所有与会者均支持在12月会议上提高利率】财联社12月31日电，美联储会议纪要显示，所有与会者均支持在12月会议上提高利率，几乎所有与会者都认为进一步加息是恰当的。少数与会者认为，如果通胀未能显示出向2%目标迈进的令人信服的进展，加息幅度超过25个基点可能会变得合适。大多数与会者评估认为，实现2%通胀目标的进展已陷入停滞。许多与会者观察到，金融状况已有所收紧，但总体上并未抑制总需求。",
+    "url": "https://www.cls.cn/detail/2577805",
+    "importance": "high"
+  },
+  {
+    "id": "69f4d652e4605541e67b",
+    "time": "2026-12-30T19:00:45.000Z",
+    "source": "sina",
+    "title": "美联储会议纪要：官员们认为金融状况总体上不具有限制性。",
+    "content": "美联储会议纪要：官员们认为金融状况总体上不具有限制性。",
+    "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfyafy1177544.d.html",
+    "importance": "medium"
+  },
+  {
+    "id": "e2b4ea89b60e8f56ebc7",
+    "time": "2026-12-30T19:00:43.000Z",
+    "source": "jin10",
+    "title": "美联储会议纪要：部分与会者上调利率路径预期，较9月预测更为鹰派，理由是经济活动走强、通胀范围更广且更",
+    "content": "美联储会议纪要：部分与会者上调利率路径预期，较9月预测更为鹰派，理由是经济活动走强、通胀范围更广且更具持续性，以及通胀面临上行风险。",
+    "url": "https://www.jin10.com/flash/20261231030043843800",
+    "importance": "medium"
+  },
+  {
+    "id": "6de6cb3bd44f1be9ad4d",
+    "time": "2026-12-30T19:00:39.000Z",
+    "source": "sina",
+    "title": "美联储会议纪要：多位与会者指出，网络安全事件可能会加剧下行风",
+    "content": "美联储会议纪要：多位与会者指出，网络安全事件可能会加剧下行风险。",
+    "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfyafy1177512.d.html",
+    "importance": "medium"
+  },
+  {
+    "id": "6fbc952b129a49fef1f0",
+    "time": "2026-12-30T19:00:36.000Z",
+    "source": "sina",
+    "title": "美联储会议纪要显示，多位官员担忧高通胀可能持续存在。",
+    "content": "美联储会议纪要显示，多位官员担忧高通胀可能持续存在。",
+    "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfyafs9123612.d.html",
+    "importance": "medium"
+  },
+  {
+    "id": "f3de79729e4cfdbcc04f",
+    "time": "2026-12-30T19:00:31.000Z",
+    "source": "sina",
+    "title": "美联储会议纪要显示，官员们称劳动力市场接近充分就业。",
+    "content": "美联储会议纪要显示，官员们称劳动力市场接近充分就业。",
+    "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfyafy1177451.d.html",
+    "importance": "medium"
+  },
+  {
+    "id": "0565127172cc8cb59ffb",
+    "time": "2026-12-30T19:00:26.000Z",
+    "source": "sina",
+    "title": "美联储会议纪要：多数与会者评估，向2%通胀目标迈进的进程已陷",
+    "content": "美联储会议纪要：多数与会者评估，向2%通胀目标迈进的进程已陷入停滞。",
+    "url": "https://finance.sina.com.cn/7x24/",
+    "importance": "medium"
+  },
+  {
+    "id": "c5f18c7c8cbe9f62e7e7",
+    "time": "2026-12-30T19:00:18.000Z",
+    "source": "sina",
+    "title": "美联储会议纪要：多位与会者指出，近期价格压力已在各行业间变得",
+    "content": "美联储会议纪要：多位与会者指出，近期价格压力已在各行业间变得更为普遍。",
+    "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfyafy1177354.d.html",
+    "importance": "medium"
+  },
+  {
+    "id": "4d2599e4b9c3dd25e514",
+    "time": "2026-12-30T19:00:15.000Z",
+    "source": "sina",
+    "title": "美联储会议纪要：多位与会者观察到金融状况有所收紧，但总体而言",
+    "content": "美联储会议纪要：多位与会者观察到金融状况有所收紧，但总体而言并未抑制总需求。",
+    "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfyafs9123466.d.html",
+    "importance": "medium"
+  },
+  {
+    "id": "56a0e5f04bcd1cc751fd",
+    "time": "2026-12-30T19:00:08.000Z",
+    "source": "sina",
+    "title": "美联储：几乎所有官员都认为通胀风险偏向上行。",
+    "content": "美联储：几乎所有官员都认为通胀风险偏向上行。",
+    "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfyafs9123421.d.html",
+    "importance": "medium"
+  },
+  {
+    "id": "942982dbfdc48b52b0ab",
+    "time": "2026-12-30T19:00:03.000Z",
+    "source": "sina",
+    "title": "恒指期货夜盘收跌0.74%，报22598.46点，低水125",
+    "content": "恒指期货夜盘收跌0.74%，报22598.46点，低水125.35点。",
+    "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfyafu4970567.d.html",
+    "importance": "medium"
+  },
+  {
+    "id": "edd1dff65c0c7fa3a30b",
+    "time": "Wed, 30 Dec 2026 19:00:00 GMT",
+    "source": "fed",
+    "title": "Minutes of the Federal Open Market Committee, December 8-9, 2026",
+    "content": "Minutes of the Federal Open Market Committee, December 8-9, 2026",
+    "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm"
+  },
+  {
+    "id": "c732ac0d0a826b4a9cce",
+    "time": "2026-12-30T18:59:57.000Z",
+    "source": "cls",
+    "title": "财联社12月31日电，标普500指数跌幅扩大至1%。",
+    "content": "财联社12月31日电，标普500指数跌幅扩大至1%。",
+    "url": "https://www.cls.cn/detail/2577804",
+    "importance": "medium"
+  },
+  {
+    "id": "e11783ace2cbc0382c8b",
+    "time": "2026-12-30T18:59:29.000Z",
+    "source": "sina",
+    "title": "美股三大指数均跌超1%道指跌1.01%，现报49946.66",
+    "content": "美股三大指数均跌超1%道指跌1.01%，现报49946.660点；纳指跌1.16%，现报24648.030点；标普500指数跌1.03%，现报7317.380点。",
+    "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfyafy1177140.d.html",
+    "importance": "medium"
+  },
+  {
+    "id": "0aae2eecc39ebc091a50",
+    "time": "2026-12-30T18:59:00.000Z",
+    "source": "sina",
+    "title": "美股三大股指期货均跌超1%道琼斯指数期货跌1.00%，现报5",
+    "content": "美股三大股指期货均跌超1%道琼斯指数期货跌1.00%，现报50302.110点；纳斯达克指数期货跌1.02%，现报27733.760点；标普500指数期货跌1.05%，现报7377.000点。",
+    "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfyafy1176994.d.html",
+    "importance": "medium"
+  },
+  {
+    "id": "c5eeba58681132bee8d1",
+    "time": "2026-12-30T18:58:33.000Z",
+    "source": "eastmoney",
+    "title": "美联储即将发布会议纪要 纳斯达克100指数指数跌幅扩大至1%",
+    "content": "美联储即将发布会议纪要，纳斯达克100指数指数跌幅扩大至1%，标普跌1%，纳指跌1.2%，半导体指数跌1.6%。CoreWeave跌超4.7%，Cerebras跌3.6%，Nebius跌2.9%，英伟达跌2.8%，蔚来跌2.2%，美光跌2%，谷歌A跌1.7%，苹果跌1.4%，Lumentum、SK海力士ADR、闪迪、阿斯麦ADR至少跌0.5%，理想涨0.4%，Anthropic涨0.7%，Ionq涨6.6%。",
+    "url": "https://finance.eastmoney.com/a/202612313968495740.html",
+    "importance": "medium"
+  },
+  {
+    "id": "f0a7ee4842228d82dc53",
+    "time": "2026-12-30T18:57:42.000Z",
+    "source": "eastmoney",
+    "title": "开云CEO为称古驰豪客是“疯子”的言论公开道歉 承认自己言辞过火",
+    "content": "开云CEO为称古驰豪客是“疯子”的言论公开道歉 承认自己言辞过火法国奢侈品巨头开云集团首席执行官Luca de Meo就其涉及高端客户的言论道歉，承认自己的言辞过火且有失妥当。De Meo在其主页发布的视频中表示，对暗示富裕客户是“等着被挤奶的奶牛”的言论“深感抱歉”。这位去年接掌古驰母公司的首席执行官表示，自己当时其实是要批评公司对待这些客户的方式。“",
+    "url": "https://finance.eastmoney.com/a/202612313968495673.html",
+    "importance": "medium"
+  },
+  {
+    "id": "db353d27feee832a8e42",
+    "time": "2026-12-30T18:56:22.000Z",
+    "source": "cls",
+    "title": "开云CEO为称古驰豪客是“疯子”的言论公开道歉 承认自己言辞过火",
+    "content": "【开云CEO为称古驰豪客是“疯子”的言论公开道歉 承认自己言辞过火】财联社12月31日电，法国奢侈品巨头开云集团首席执行官Luca de Meo就其涉及高端客户的言论道歉，承认自己的言辞过火且有失妥当。De Meo在其主页发布的视频中表示，对暗示富裕客户是“等着被挤奶的奶牛”的言论“深感抱歉”。这位去年接掌古驰母公司的首席执行官表示，自己当时其实是要批评公司对待这些客户的方式。“我们常常把最忠实客户的支持视为理所当然，却给予他们太少的回馈；这种情况必须改变，”他说。“我说话一向直截了当，当时古驰正处于艰难时期，我们在进行一场艰难的对话。但那天我的话说得太过火了。”",
+    "url": "https://www.cls.cn/detail/2577803",
+    "importance": "medium"
+  },
+  {
+    "id": "c70411403dad8c382b40",
+    "time": "2026-12-30T18:55:13.000Z",
+    "source": "wallstreetcn",
+    "title": "美联储即将发布会议纪要，美国三大股指、纳斯达克100指数指数",
+    "content": "美联储即将发布会议纪要，美国三大股指、纳斯达克100指数指数跌幅扩大至1%，半导体指数跌1.6%。 CoreWeave跌超4.7%，Cerebras跌3.6%，Nebius跌2.9%，英伟达跌2.8%，蔚来跌2.2%，美光跌2%，谷歌A跌1.7%，苹果跌1.4%，Lumentum、SK海力士ADR、闪迪、阿斯麦ADR至少跌0.5%，理想涨0.4%，Anthropic涨0.7%，Ionq涨6.6%。 纳斯达克金龙中国指数跌1%，麦思智能跌逾14%，比特小鹿跌逾8%，POLIBELI跌逾8%，亚盛医药跌逾7%，小马智行跌逾5%。",
+    "url": "https://wallstreetcn.com/livenews/3223749",
+    "importance": "medium"
+  },
+  {
+    "id": "fca3e45bcadbdfc41656",
+    "time": "2026-12-30T18:55:11.000Z",
+    "source": "sina",
+    "title": "标普500指数跌1.00%，现报7319.400点；道指跌0",
+    "content": "标普500指数跌1.00%，现报7319.400点；道指跌0.96%，现报49972.121点；纳指跌1.16%，现报24646.836点。",
+    "url": "https://finance.sina.com.cn/7x24/",
+    "importance": "medium"
+  },
+  {
+    "id": "79d40359f33d72b46867",
+    "time": "2026-12-30T18:54:33.000Z",
+    "source": "eastmoney",
+    "title": "欧洲股市连涨九日 有望连续第四年上涨",
+    "content": "欧洲股市连涨九日 有望连续第四年上涨欧洲股市在2026年最后一个完整交易日连续第九日上涨，有望连续第四年录得年度涨幅，为十多年来首次。斯托克欧洲600指数收盘上涨0.2%，较早盘涨幅有所收窄，早前该指数一度升穿11月13日创下的纪录高位。旅游股表现最为突出，房地产和零售股表现落后。这一欧洲基准指数已从12月早些时候的跌幅中反弹。",
+    "url": "https://finance.eastmoney.com/a/202612313968495530.html",
+    "importance": "medium"
+  },
+  {
+    "id": "89163eaf850f481f30f4",
+    "time": "2026-12-30T18:54:31.000Z",
+    "source": "sina",
+    "title": "标普500指数期货跌1.00%，现报7380.250点；道琼",
+    "content": "标普500指数期货跌1.00%，现报7380.250点；道琼斯指数期货跌0.95%，现报50327.000点；纳斯达克指数期货跌1.00%，现报27740.260点。",
+    "url": "https://finance.sina.com.cn/7x24/",
+    "importance": "medium"
+  },
+  {
+    "id": "6646bc26e3b0c1a1492b",
+    "time": "2026-12-30T18:54:12.000Z",
+    "source": "wallstreetcn",
+    "title": "两架美国航空公司飞机穿越古巴领空",
+    "content": "据美国方面12月30日消息，两架隶属于美国航空公司的飞机当天从佛罗里达州迈阿密国际机场起飞，飞越古巴领空前往牙买加。消息称，这是自美军28日对古巴发动军事打击以来，首次有美国航空公司客机穿越古巴领空。（央视）",
+    "url": "https://wallstreetcn.com/livenews/3223748",
+    "importance": "medium"
+  },
+  {
+    "id": "2969ff228744c7b79f02",
+    "time": "2026-12-30T18:53:58.000Z",
+    "source": "cls",
+    "title": "欧洲股市连涨九日 有望连续第四年上涨",
+    "content": "【欧洲股市连涨九日 有望连续第四年上涨】财联社12月31日电，欧洲股市在2026年最后一个完整交易日连续第九日上涨，有望连续第四年录得年度涨幅，为十多年来首次。斯托克欧洲600指数收盘上涨0.2%，较早盘涨幅有所收窄，早前该指数一度升穿11月13日创下的纪录高位。旅游股表现最为突出，房地产和零售股表现落后。这一欧洲基准指数已从12月早些时候的跌幅中反弹。目前的连涨行情是2025年5月以来最长的一波。斯托克欧洲600指数今年累计上涨12%，按当地货币计算有望跑赢标普500指数。",
+    "url": "https://www.cls.cn/detail/2577802",
+    "importance": "high"
+  },
+  {
+    "id": "75d5e726d770ae1c3e7b",
+    "time": "2026-12-30T18:52:09.000Z",
+    "source": "sina",
+    "title": "两架美国航空公司飞机穿越古巴领空据美国方面12月30日消息，",
+    "content": "两架美国航空公司飞机穿越古巴领空据美国方面12月30日消息，两架隶属于美国航空公司的飞机当天从佛罗里达州迈阿密国际机场起飞，飞越古巴领空前往牙买加。消息称，这是自美军28日对古巴发动军事打击以来，首次有美国航空公司客机穿越古巴领空。（央视新闻）",
+    "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfyafs9120757.d.html",
+    "importance": "medium"
+  },
+  {
+    "id": "54cdfc80f7319854fed8",
+    "time": "2026-12-30T18:51:48.000Z",
+    "source": "sina",
+    "title": "黎巴嫩军方称未在遭以军袭击的车辆上发现武器弹药黎巴嫩军方当地",
+    "content": "黎巴嫩军方称未在遭以军袭击的车辆上发现武器弹药黎巴嫩军方当地时间12月30日发布声明称，以色列一架无人机当天在黎巴嫩北部城市的黎波里袭击了一辆叙利亚民用客车，经现场初步勘查，车内未发现武器或军用弹药。（央视）",
+    "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfyafy1174510.d.html",
+    "importance": "medium"
+  },
+  {
+    "id": "9bceeed56530d3d293cf",
+    "time": "2026-12-30T18:50:05.000Z",
+    "source": "wallstreetcn",
+    "title": "提醒：北京时间03:00，美联储将发布会议纪要。",
+    "content": "提醒：北京时间03:00，美联储将发布会议纪要。",
+    "url": "https://wallstreetcn.com/livenews/3223747",
+    "importance": "medium"
+  },
+  {
+    "id": "a4b40217c1084ce9cb31",
+    "time": "2026-12-30T18:48:35.000Z",
+    "source": "wallstreetcn",
+    "title": "等待融资，Aclara推迟智利及美国的稀土生产计划",
+    "content": "Aclara Resources Inc.正推迟其在智利和美国启动稀土业务的目标时间。目前，该公司正努力落实融资并签订具有约束力的供应协议，以作为替代中国产能的方案。这位在加拿大多伦多上市的公司首席执行官Ramón Barúa通过短信表示，公司预计将在2027年第二季度获得资金，并于同年下半年开始建设。（彭博）",
+    "url": "https://wallstreetcn.com/livenews/3223746",
+    "importance": "medium"
+  },
+  {
+    "id": "07d9b9ad1db1ec68bd9d",
+    "time": "2026-12-30T18:47:06.000Z",
+    "source": "sina",
+    "title": "乌克兰方面消息称，海军击落又一架苏 - 34 战机，并袭击位",
+    "content": "乌克兰方面消息称，海军击落又一架苏 - 34 战机，并袭击位于塞瓦斯托波尔的基地。",
+    "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfyafs9119396.d.html",
+    "importance": "medium"
+  },
+  {
+    "id": "9f9df4dca9c543d69030",
+    "time": "2026-12-30T18:45:23.000Z",
+    "source": "eastmoney",
+    "title": "以军袭击加沙地带多地致2人死亡10人受伤",
+    "content": "以军袭击加沙地带多地致2人死亡10人受伤当地时间30日，据巴勒斯坦方面消息，以军当天在加沙地带中部和北部多地发动袭击，造成2人死亡、10人受伤，另有一名此前受伤的人员当天伤重不治。",
+    "url": "https://finance.eastmoney.com/a/202612313968494871.html",
+    "importance": "medium"
+  },
+  {
+    "id": "f0fd9e4eed6ae9793235",
+    "time": "2026-12-30T18:43:23.000Z",
+    "source": "eastmoney",
+    "title": "美国再延长古巴东部部分空域飞行限制",
+    "content": "美国再延长古巴东部部分空域飞行限制美国联邦航空局30日发布通告称，对古巴东部部分空域的飞行限制延长至美国东部时间2027年1月1日14时。",
+    "url": "https://finance.eastmoney.com/a/202612313968494511.html",
+    "importance": "medium"
+  },
+  {
+    "id": "85fdde608f9d09f1909c",
+    "time": "2026-12-30T18:42:35.000Z",
+    "source": "sina",
+    "title": "美国再延长古巴东部部分空域飞行限制美国联邦航空局30日发布通",
+    "content": "美国再延长古巴东部部分空域飞行限制美国联邦航空局30日发布通告称，对古巴东部部分空域的飞行限制延长至美国东部时间2027年1月1日14时。（央视新闻）",
+    "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfyafs9118192.d.html",
+    "importance": "medium"
+  },
+  {
+    "id": "9827b9d1b5c7a133d4b6",
+    "time": "2026-12-30T18:40:22.000Z",
+    "source": "eastmoney",
+    "title": "黎巴嫩军方称未在遭以军袭击的车辆上发现武器弹药",
+    "content": "黎巴嫩军方称未在遭以军袭击的车辆上发现武器弹药黎巴嫩军方当地时间12月30日发布声明称，以色列一架无人机当天在黎巴嫩北部城市的黎波里袭击了一辆叙利亚民用客车，经现场初步勘查，车内未发现武器或军用弹药。",
+    "url": "https://finance.eastmoney.com/a/202612313968494229.html",
+    "importance": "medium"
+  },
+  {
+    "id": "35a408934f8f749fb6a5",
+    "time": "2026-12-30T18:40:08.000Z",
+    "source": "cls",
+    "title": "以军袭击加沙地带多地致2人死亡10人受伤",
+    "content": "【以军袭击加沙地带多地致2人死亡10人受伤】财联社12月31日电，据巴勒斯坦方面30日消息，以军当天在加沙地带中部和北部多地发动袭击，造成2人死亡、10人受伤，另有一名此前受伤的人员当天伤重不治。消息称，当天傍晚，以军武装直升机袭击加沙地带中部布赖杰难民营附近地区一处房屋，造成2人死亡、9人受伤。当天早些时候，一名老人在加沙地带中部代尔拜拉赫以东遭以军开枪击伤。此外，一名数日前在以军袭击加沙地带北部杰巴利耶难民营附近地区时受伤的人员，于30日伤重不治身亡。 （央视新闻）",
+    "url": "https://www.cls.cn/detail/2577801",
+    "importance": "medium"
+  },
+  {
+    "id": "46d1124aab4ff507435d",
+    "time": "2026-12-30T18:39:17.000Z",
+    "source": "cls",
+    "title": "美国再延长古巴东部部分空域飞行限制",
+    "content": "【美国再延长古巴东部部分空域飞行限制】财联社12月31日电，美国联邦航空局30日发布通告称，对古巴东部部分空域的飞行限制延长至美国东部时间2027年1月1日14时。",
+    "url": "https://www.cls.cn/detail/2577799",
+    "importance": "medium"
+  },
+  {
+    "id": "5d669d85fefe3ae2428e",
+    "time": "2026-12-30T18:38:45.000Z",
+    "source": "cls",
+    "title": "黎巴嫩军方称未在遭以军袭击的车辆上发现武器弹药",
+    "content": "【黎巴嫩军方称未在遭以军袭击的车辆上发现武器弹药】财联社12月31日电，黎巴嫩军方当地时间12月30日发布声明称，以色列一架无人机当天在黎巴嫩北部城市的黎波里袭击了一辆叙利亚民用客车，经现场初步勘查，车内未发现武器或军用弹药。黎军方表示，袭击未造成人员伤亡。客车遭袭前不久，两名叙利亚籍人员从车内逃离，随后被黎巴嫩军方拘捕，目前正对二人进行调查。军方一支专业部队正在对该客车进行勘查，有关方面正继续跟进调查，以查明事件详情。",
+    "url": "https://www.cls.cn/detail/2577798",
+    "importance": "medium"
+  },
+  {
+    "id": "78ae40ae657d3db4c947",
+    "time": "2026-12-30T18:38:22.000Z",
+    "source": "eastmoney",
+    "title": "两架美国航空公司飞机穿越古巴领空",
+    "content": "两架美国航空公司飞机穿越古巴领空据美国方面12月30日消息，两架隶属于美国航空公司的飞机当天从佛罗里达州迈阿密国际机场起飞，飞越古巴领空前往牙买加。消息称，这是自美军28日对古巴发动军事打击以来，首次有美国航空公司客机穿越古巴领空。",
+    "url": "https://finance.eastmoney.com/a/202612313968493086.html",
+    "importance": "medium"
+  },
+  {
+    "id": "f0705f7391823e339009",
+    "time": "2026-12-30T18:37:23.000Z",
+    "source": "eastmoney",
+    "title": "LVMH与爱马仕继承人尼古拉·皮埃什达成和解",
+    "content": "LVMH与爱马仕继承人尼古拉·皮埃什达成和解。",
+    "url": "https://finance.eastmoney.com/a/202612313968493820.html",
+    "importance": "medium"
+  },
+  {
+    "id": "7f3174f27f66d3f49d4e",
+    "time": "2026-12-30T18:36:22.000Z",
+    "source": "eastmoney",
+    "title": "消息人士称 黑客在入侵谷歌的同时曾试图攻破Anthropic 但未能成功",
+    "content": "消息人士称，黑客在入侵谷歌的同时曾试图攻破Anthropic，但未能成功。",
+    "url": "https://finance.eastmoney.com/a/202612313968493553.html",
+    "importance": "medium"
+  },
+  {
+    "id": "5c5aad916236a516436f",
+    "time": "2026-12-30T18:35:24.000Z",
+    "source": "cls",
+    "title": "财联社12月31日电，LVMH与爱马仕继承人尼古拉·皮埃什达",
+    "content": "财联社12月31日电，LVMH与爱马仕继承人尼古拉·皮埃什达成和解。",
+    "url": "https://www.cls.cn/detail/2577797",
+    "importance": "medium"
+  },
+  {
+    "id": "f500bba33b6bad794da5",
+    "time": "2026-12-30T18:34:53.000Z",
+    "source": "cls",
+    "title": "财联社12月31日电，消息人士称，黑客在入侵谷歌的同时曾试图",
+    "content": "财联社12月31日电，消息人士称，黑客在入侵谷歌的同时曾试图攻破Anthropic，但未能成功。",
+    "url": "https://www.cls.cn/detail/2577796",
+    "importance": "medium"
+  },
+  {
+    "id": "55576f20a4e740f97b33",
+    "time": "2026-12-30T18:34:27.000Z",
+    "source": "wallstreetcn",
+    "title": "报道：Anthropic遭遇类似谷歌AI的网络攻击，但黑客并未得逞",
+    "content": "据知情人士透露，Anthropic检测并挫败了 针对其系统的入侵企图，这些企图与谷歌周二披露的事件类似。Anthropic 目前没有迹象表明有任何数据被窃取。Anthropic未发现源代码、客户和员工数据、模型或模型权重受到任何影响。（路透）",
+    "url": "https://wallstreetcn.com/livenews/3223745",
+    "importance": "medium"
+  },
+  {
+    "id": "5be280e6aff8d8e85a80",
+    "time": "2026-12-30T18:34:26.000Z",
+    "source": "sina",
+    "title": "LVMH与爱马仕继承人尼古拉·皮埃什达成和解。",
+    "content": "LVMH与爱马仕继承人尼古拉·皮埃什达成和解。",
+    "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfyafu4963141.d.html",
+    "importance": "medium"
+  },
+  {
+    "id": "8d98dda587e8c26d3c3f",
+    "time": "2026-12-30T18:34:10.000Z",
+    "source": "cls",
+    "title": "两架美国航空公司飞机穿越古巴领空",
+    "content": "【两架美国航空公司飞机穿越古巴领空】财联社12月31日电，据美国方面12月30日消息，两架隶属于美国航空公司的飞机当天从佛罗里达州迈阿密国际机场起飞，飞越古巴领空前往牙买加。消息称，这是自美军28日对古巴发动军事打击以来，首次有美国航空公司客机穿越古巴领空。",
+    "url": "https://www.cls.cn/detail/2577795",
+    "importance": "medium"
+  },
+  {
+    "id": "3d20e36e20d9ec1f4d88",
+    "time": "2026-12-30T18:32:24.000Z",
+    "source": "sina",
+    "title": "一名消息人士透露，在谷歌遭入侵的同时，黑客也曾试图攻破Ant",
+    "content": "一名消息人士透露，在谷歌遭入侵的同时，黑客也曾试图攻破Anthropic，但未能成功。",
+    "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfyafy1169251.d.html",
+    "importance": "medium"
+  },
+  {
+    "id": "5c576cd7c15814e77e19",
+    "time": "2026-12-30T18:32:21.000Z",
+    "source": "eastmoney",
+    "title": "上期所原油期货夜盘收跌3.16% 沪金主力合约收跌1.26% 沪银主力合约收跌2.71%",
+    "content": "上期所原油期货夜盘收跌3.16%，报549元/桶。沪金主力合约收跌1.26%，报759元/克，沪银主力合约收跌2.71%，报9632元/千克。",
+    "url": "https://finance.eastmoney.com/a/202612313968492781.html",
+    "importance": "medium"
+  },
+  {
+    "id": "3698baa61f5134d3e952",
+    "time": "2026-12-30T18:31:51.000Z",
+    "source": "cls",
+    "title": "财联社12月31日电，上期所原油期货夜盘收跌3.16%，报5",
+    "content": "财联社12月31日电，上期所原油期货夜盘收跌3.16%，报549元/桶。沪金主力合约收跌1.26%，报759元/克，沪银主力合约收跌2.71%，报9632元/千克。",
+    "url": "https://www.cls.cn/detail/2577794",
+    "importance": "medium"
+  },
+  {
+    "id": "08becacdeee60e934cb5",
+    "time": "2026-12-30T18:30:59.000Z",
+    "source": "wallstreetcn",
+    "title": "美联储会议纪要关注点",
+    "content": "1、美联储官员们对政策利率路径的讨论情况。 2、美联储官员们对美国经济形势（通胀+就业）的看法。 3、美联储官员们对金融条件的看法。",
+    "url": "https://wallstreetcn.com/livenews/3223661",
+    "importance": "medium"
+  },
+  {
+    "id": "a8fffc2a30f4143522c1",
+    "time": "2026-12-30T18:30:23.000Z",
+    "source": "wallstreetcn",
+    "title": "上期所原油期货2702合约夜盘收跌3.16%，报549元人民",
+    "content": "上期所原油期货2702合约夜盘收跌3.16%，报549元人民币/桶。 沪金夜盘收跌1.26%，沪银收跌2.71%。",
+    "url": "https://wallstreetcn.com/livenews/3223744",
+    "importance": "medium"
+  },
+  {
+    "id": "3765d4eb2b94441eeb68",
+    "time": "2026-12-30T18:30:04.000Z",
+    "source": "sina",
+    "title": "上期所原油期货夜盘收跌3.16%，报549.00元人民币/桶",
+    "content": "上期所原油期货夜盘收跌3.16%，报549.00元人民币/桶。沪金夜盘收跌1.26%，沪银收跌2.71%。",
+    "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfyafy1168636.d.html",
+    "importance": "medium"
+  },
+  {
+    "id": "d68ff5b73aacd067f788",
+    "time": "2026-12-30T18:28:12.000Z",
+    "source": "eastmoney",
+    "title": "几内亚比绍首批野生水产品启运中国",
+    "content": "几内亚比绍首批野生水产品启运中国比绍消息：几内亚比绍30日在首都比绍举行野生水产品对华出口启动仪式，首批野生水产品当天启运中国。几内亚比绍过渡政府总理兼财政部长伊利迪奥·维埃拉·特和中国驻几内亚比绍大使杨仁火出席仪式。",
+    "url": "https://finance.eastmoney.com/a/202612313968492534.html",
+    "importance": "medium"
+  },
+  {
+    "id": "d003d3723d1c415a8e02",
+    "time": "2026-12-30T18:23:48.000Z",
+    "source": "wallstreetcn",
+    "title": "布伦特原油日内跌幅达3.0%，报84.56美元/桶。",
+    "content": "布伦特原油日内跌幅达3.0%，报84.56美元/桶。",
+    "url": "https://wallstreetcn.com/livenews/3223743",
+    "importance": "medium"
+  },
+  {
+    "id": "94c776ae3d5d2f3e4eab",
+    "time": "2026-12-30T18:23:13.000Z",
+    "source": "cls",
+    "title": "财联社12月31日电，布伦特原油期货日内跌3%，报84.6美",
+    "content": "财联社12月31日电，布伦特原油期货日内跌3%，报84.6美元/桶。",
+    "url": "https://www.cls.cn/detail/2577793",
+    "importance": "medium"
+  },
+  {
+    "id": "419bdd2cf948ec1edbb2",
+    "time": "2026-12-30T18:23:13.000Z",
+    "source": "eastmoney",
+    "title": "布伦特原油期货日内跌3% 报84.6美元/桶",
+    "content": "布伦特原油期货日内跌3%，报84.6美元/桶。",
+    "url": "https://finance.eastmoney.com/a/202612313968492449.html",
+    "importance": "medium"
+  },
+  {
+    "id": "0c50b8feecc5856fed30",
+    "time": "2026-12-30T18:23:01.000Z",
+    "source": "wallstreetcn",
+    "title": "报道：IT服务商遇袭波及数十家意金融机构",
+    "content": "据知情人士及公司文件显示，数月前，一家共享IT服务提供商遭遇网络攻击，导致数十家意大利金融机构受影响，但这些机构直到最近才通知客户其数据已被窃取。针对Xchanging意大利公司的攻击发生在9月底至10月初左右，其中一位人士表示，约有30家金融机构受到影响。受影响机构包括德意志银行的意大利业务，以及意联圣保罗银行 旗下的Eurizon，它是意大利最大的资产管理公司之一。 此次数据泄露事件的完整范围此次首次被披露，凸显了金融机构在依赖服务于多个客户的外部IT供应商时所面临的风险。（路透）",
+    "url": "https://wallstreetcn.com/livenews/3223742",
+    "importance": "medium"
+  },
+  {
+    "id": "f7a79d67b3d561642df2",
+    "time": "2026-12-30T18:21:49.000Z",
+    "source": "sina",
+    "title": "布伦特原油日内跌3%，现报84.56美元/桶。",
+    "content": "布伦特原油日内跌3%，现报84.56美元/桶。",
+    "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfyafs9112460.d.html",
+    "importance": "medium"
+  },
+  {
     "id": "e136698c438ec3e72b0f",
     "time": "2026-12-30T18:20:21.000Z",
     "source": "jin10",
@@ -30,17 +1001,17 @@
     "id": "5e4fd91cdf8c34b64d26",
     "time": "2026-12-30T18:18:00.000Z",
     "source": "cls",
-    "title": "财联社12月31日电，马斯克称曾在SpaceX和特斯拉短暂暂",
-    "content": "财联社12月31日电，马斯克称曾在SpaceX和特斯拉短暂暂停使用Anthropic服务，与Anthropic的争端已迅速解决。",
+    "title": "马斯克：曾短暂暂停使用Anthropic服务 双方争端已迅速解决",
+    "content": "【马斯克：曾短暂暂停使用Anthropic服务 双方争端已迅速解决】财联社12月31日电， 针对《纽约时报》的报道，马斯克做出回应，称由于“受污染数据”存在争议，他近期曾短暂叫停SpaceX和特斯拉对Anthropic模型的使用。他说：“我要澄清一下，不是他们切断了我们的访问权限，而是我主动停用了他们的服务”。马斯克表示，与Anthropic的争端“以符合常理的方式迅速得到解决，我在几天内就恢复了访问权限”。他表示，特斯拉上周与Anthropic签署了长期使用协议，双方关系“非常融洽”。",
     "url": "https://www.cls.cn/detail/2577791",
-    "importance": "medium"
+    "importance": "high"
   },
   {
     "id": "afbd4207408cd1868220",
     "time": "2026-12-30T18:18:00.000Z",
     "source": "eastmoney",
-    "title": "马斯克称曾在SpaceX和特斯拉短暂暂停使用Anthropic服务 与Anthropic的争端已迅速解决",
-    "content": "马斯克称曾在SpaceX和特斯拉短暂暂停使用Anthropic服务，与Anthropic的争端已迅速解决。",
+    "title": "马斯克：曾短暂暂停使用Anthropic服务 争端已迅速解决",
+    "content": "马斯克：曾短暂暂停使用Anthropic服务 争端已迅速解决马斯克称曾在SpaceX和特斯拉短暂暂停使用Anthropic服务，与Anthropic的争端已迅速解决，数日内就恢复了Anthropic产品访问权限。特斯拉上周与Anthropic签署了使用协议，关系是“非常积极的”。",
     "url": "https://finance.eastmoney.com/a/202612313968492255.html",
     "importance": "medium"
   },
@@ -75,7 +1046,7 @@
     "id": "d51e2e697dcd7abdcbcb",
     "time": "2026-12-30T18:16:40.000Z",
     "source": "wallstreetcn",
-    "title": "马斯克：是我中断了与Anthropic的联系，而不是被对方掐断产品服务",
+    "title": "马斯克回应：纽约时报撒谎，是我方主动暂停使用Anthropic",
     "content": "马斯克：我短暂地切断SpaceX和特斯拉对Anthropic（AI大模型）的使用。 与Anthropic的争议迅速得到了解决。 我在数日内就恢复了接触Anthropic产品的权限。 特斯拉上周就与Anthropic签署了使用协议。 我们之间的关系是“非常正面的”。 确切地说，是我中断了与Anthropic的联系，而不是被对方掐断。",
     "url": "https://wallstreetcn.com/livenews/3223741",
     "importance": "medium"
