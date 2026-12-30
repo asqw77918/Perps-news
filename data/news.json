@@ -1,5 +1,716 @@
 [
   {
+    "id": "e136698c438ec3e72b0f",
+    "time": "2026-12-30T18:20:21.000Z",
+    "source": "jin10",
+    "title": "【马斯克否认Anthropic切断合作 称是自己短暂暂停SpaceX和特斯拉使用其服务】金十数据12",
+    "content": "【马斯克否认Anthropic切断合作 称是自己短暂暂停SpaceX和特斯拉使用其服务】金十数据12月31日讯，马斯克发文驳斥《纽约时报》相关报道，称其充斥半真半假的信息和谎言。他表示，Grok使用约130万亿Token进行训练，Anthropic(ANT.O)提供的少量编程示例并不重要。马斯克还澄清，近期是他因所谓“数据污染”争议，短暂暂停SpaceX(SPCX.O)和特斯拉使用Anthropic服务，而非Anthropic主动切断合作。他认为，企业使用Anthropic、OpenAI或谷歌的AI工具处理数据，不应因此丧失对相关数据及知识产权的所有权，否则将导致企业数据无法正常使用。马斯克称，双方已迅速解决争议，他在几天内恢复了服务权限，特斯拉上周也与Anthropic签署了长期使用协议，目前双方合作关系良好。",
+    "url": "https://www.jin10.com/flash/20261231022021933800",
+    "importance": "high"
+  },
+  {
+    "id": "81182890ef9f3d4e0b1a",
+    "time": "2026-12-30T18:18:33.000Z",
+    "source": "jin10",
+    "title": "马斯克：特斯拉(TSLA.O)上周与Anthropic(ANT.O)签署了长期使用协议，与Anthr",
+    "content": "马斯克：特斯拉(TSLA.O)上周与Anthropic(ANT.O)签署了长期使用协议，与Anthropic的关系非常积极。",
+    "url": "https://www.jin10.com/flash/20261231021833150800",
+    "importance": "medium"
+  },
+  {
+    "id": "d89d1e70b9e8b5952719",
+    "time": "2026-12-30T18:18:13.000Z",
+    "source": "jin10",
+    "title": "马斯克：与Anthropic(ANT.O)的纠纷已本着常识迅速解决，我已在几天内恢复访问。",
+    "content": "马斯克：与Anthropic(ANT.O)的纠纷已本着常识迅速解决，我已在几天内恢复访问。",
+    "url": "https://www.jin10.com/flash/20261231021813498800",
+    "importance": "medium"
+  },
+  {
+    "id": "5e4fd91cdf8c34b64d26",
+    "time": "2026-12-30T18:18:00.000Z",
+    "source": "cls",
+    "title": "财联社12月31日电，马斯克称曾在SpaceX和特斯拉短暂暂",
+    "content": "财联社12月31日电，马斯克称曾在SpaceX和特斯拉短暂暂停使用Anthropic服务，与Anthropic的争端已迅速解决。",
+    "url": "https://www.cls.cn/detail/2577791",
+    "importance": "medium"
+  },
+  {
+    "id": "afbd4207408cd1868220",
+    "time": "2026-12-30T18:18:00.000Z",
+    "source": "eastmoney",
+    "title": "马斯克称曾在SpaceX和特斯拉短暂暂停使用Anthropic服务 与Anthropic的争端已迅速解决",
+    "content": "马斯克称曾在SpaceX和特斯拉短暂暂停使用Anthropic服务，与Anthropic的争端已迅速解决。",
+    "url": "https://finance.eastmoney.com/a/202612313968492255.html",
+    "importance": "medium"
+  },
+  {
+    "id": "9fdcc23d3f0f744ccb02",
+    "time": "2026-12-30T18:17:43.000Z",
+    "source": "sina",
+    "title": "马斯克回应纽约时报报道：是我方主动暂停使用 Anthropi",
+    "content": "马斯克回应纽约时报报道：是我方主动暂停使用 Anthropic，少量样本不影响 Grok 训练马斯克表示，《纽约时报》充斥半真半假的说法与彻头彻尾的谎言。2013 年，该报刊发了一篇关于特斯拉电量耗尽、需要拖车施救的完全捏造报道，车辆日志已经证实报道不实，这家媒体完全就是垃圾。 关于 Grok，我们使用约 130 万亿 token 数据开展训练，少量 Anthropic 代码样本根本无关紧要。近期因为一项我称之为 “污染数据” 的争议，是我本人短暂叫停了 SpaceX 和特斯拉对 Anthropic 的使用。明确一点：不是他们切断我们，是我切断了他们。 不能说 SpaceX、特斯拉的数据只要经过 Anthropic、OpenAI 或是谷歌模型处理，这些公司就以任何形式拥有这批数据。就像工程师使用别的软件做开发，不代表软件厂商就能拥有你的知识产权。 这套逻辑对所有人都行不通。未来所有数据都会被多个人工智能模型处理，按这套说法，后续谁都无法使用数据，显然十分荒谬。 我们和 Anthropic 的争议很快以合乎常理的方式解决，我几天内就恢复了访问权限。特斯拉上周和 Anthropic 签署长期使用协议，目前双方关系十分融洽。",
+    "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfyafw0584415.d.html",
+    "importance": "medium"
+  },
+  {
+    "id": "6e080227f40b18862f9a",
+    "time": "2026-12-30T18:17:41.000Z",
+    "source": "jin10",
+    "title": "马斯克：最近，由于在所谓“受污染数据”相关问题上存在分歧，我曾短暂切断了SpaceX(SPCX.O)",
+    "content": "马斯克：最近，由于在所谓“受污染数据”相关问题上存在分歧，我曾短暂切断了SpaceX(SPCX.O)和特斯拉(TSLA.O)对Anthropic(ANT.O)的使用。",
+    "url": "https://www.jin10.com/flash/20261231021741351800",
+    "importance": "medium"
+  },
+  {
+    "id": "56123c3155e39bbbfba5",
+    "time": "2026-12-30T18:16:45.000Z",
+    "source": "jin10",
+    "title": "巴西最高法院大法官莫拉埃斯驳回了减轻前总统博索纳罗刑期的请求。",
+    "content": "巴西最高法院大法官莫拉埃斯驳回了减轻前总统博索纳罗刑期的请求。",
+    "url": "https://www.jin10.com/flash/20261231021645003800",
+    "importance": "medium"
+  },
+  {
+    "id": "d51e2e697dcd7abdcbcb",
+    "time": "2026-12-30T18:16:40.000Z",
+    "source": "wallstreetcn",
+    "title": "马斯克：是我中断了与Anthropic的联系，而不是被对方掐断产品服务",
+    "content": "马斯克：我短暂地切断SpaceX和特斯拉对Anthropic（AI大模型）的使用。 与Anthropic的争议迅速得到了解决。 我在数日内就恢复了接触Anthropic产品的权限。 特斯拉上周就与Anthropic签署了使用协议。 我们之间的关系是“非常正面的”。 确切地说，是我中断了与Anthropic的联系，而不是被对方掐断。",
+    "url": "https://wallstreetcn.com/livenews/3223741",
+    "importance": "medium"
+  },
+  {
+    "id": "2ca6ae05b3d6d6e8e497",
+    "time": "2026-12-30T18:16:35.000Z",
+    "source": "cls",
+    "title": "财联社12月31日电，美联储周三隔夜逆回购协议（RRP）使用",
+    "content": "财联社12月31日电，美联储周三隔夜逆回购协议（RRP）使用规模为6亿美元。",
+    "url": "https://www.cls.cn/detail/2577790",
+    "importance": "medium"
+  },
+  {
+    "id": "a257d4682a770d31911d",
+    "time": "2026-12-30T18:16:35.000Z",
+    "source": "eastmoney",
+    "title": "美联储周三隔夜逆回购协议（RRP）使用规模为6亿美元",
+    "content": "美联储周三隔夜逆回购协议（RRP）使用规模为6亿美元。",
+    "url": "https://finance.eastmoney.com/a/202612313968492391.html",
+    "importance": "medium"
+  },
+  {
+    "id": "c3ecb90bf5d878d0e91f",
+    "time": "2026-12-30T18:16:20.000Z",
+    "source": "sina",
+    "title": "周三（12月30日），美联储隔夜逆回购协议（RRP）使用规模",
+    "content": "周三（12月30日），美联储隔夜逆回购协议（RRP）使用规模为6亿美元（交易对手1家），上个交易日报7.25亿美元。",
+    "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfyafu4957613.d.html",
+    "importance": "medium"
+  },
+  {
+    "id": "34633402be105d2ba4c5",
+    "time": "2026-12-30T18:16:18.000Z",
+    "source": "sina",
+    "title": "马斯克表示，他曾在SpaceX和特斯拉短暂减少对Anthro",
+    "content": "马斯克表示，他曾在SpaceX和特斯拉短暂减少对Anthropic的使用。",
+    "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfyafu4957606.d.html",
+    "importance": "medium"
+  },
+  {
+    "id": "6887e4512cf79477ec35",
+    "time": "2026-12-30T18:16:16.000Z",
+    "source": "cls",
+    "title": "财联社12月31日电，据报道，空中客车料将实现2026年交付",
+    "content": "财联社12月31日电，据报道，空中客车料将实现2026年交付超过850架飞机的目标。",
+    "url": "https://www.cls.cn/detail/2577789",
+    "importance": "medium"
+  },
+  {
+    "id": "cb269211136b96e76ebc",
+    "time": "2026-12-30T18:16:16.000Z",
+    "source": "eastmoney",
+    "title": "据报道 空中客车料将实现2026年交付超过850架飞机的目标",
+    "content": "据报道，空中客车料将实现2026年交付超过850架飞机的目标。",
+    "url": "https://finance.eastmoney.com/a/202612313968492120.html",
+    "importance": "medium"
+  },
+  {
+    "id": "e52b0af56b88d3ae8767",
+    "time": "2026-12-30T18:16:07.000Z",
+    "source": "wallstreetcn",
+    "title": "周三（12月30日），美联储隔夜逆回购协议（RRP）使用规模",
+    "content": "周三（12月30日），美联储隔夜逆回购协议（RRP）使用规模为6亿美元（交易对手1家），上个交易日报7.25亿美元。",
+    "url": "https://wallstreetcn.com/livenews/3223740",
+    "importance": "medium"
+  },
+  {
+    "id": "11217bb41f56e8b45bfd",
+    "time": "2026-12-30T18:15:35.000Z",
+    "source": "sina",
+    "title": "纳斯达克指数期货跌1.00%，现报27740.170点；道琼",
+    "content": "纳斯达克指数期货跌1.00%，现报27740.170点；道琼斯指数期货跌0.90%，现报50355.300点；标普500指数期货跌0.95%，现报7383.972点。",
+    "url": "https://finance.sina.com.cn/7x24/",
+    "importance": "medium"
+  },
+  {
+    "id": "d1f5c5f4757c0e88b884",
+    "time": "2026-12-30T18:14:57.000Z",
+    "source": "sina",
+    "title": "空中客车料将实现2026年交付超过850架飞机的目标。",
+    "content": "空中客车料将实现2026年交付超过850架飞机的目标。",
+    "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfyafy1163671.d.html",
+    "importance": "medium"
+  },
+  {
+    "id": "6da11726378f89ec6951",
+    "time": "2026-12-30T18:14:27.000Z",
+    "source": "wallstreetcn",
+    "title": "空中客车料将实现2026年交付超过850架飞机的目标。（彭博",
+    "content": "空中客车料将实现2026年交付超过850架飞机的目标。（彭博）",
+    "url": "https://wallstreetcn.com/livenews/3223739",
+    "importance": "medium"
+  },
+  {
+    "id": "7ce2563d5d0e10349224",
+    "time": "2026-12-30T18:14:25.000Z",
+    "source": "jin10",
+    "title": "美国联邦航空管理局（FAA）禁止美国航空公司飞越古巴东部空域，禁令持续至北京时间1月2日凌晨3:00",
+    "content": "美国联邦航空管理局（FAA）禁止美国航空公司飞越古巴东部空域，禁令持续至北京时间1月2日凌晨3:00（美国东部时间1月1日下午2:00，格林威治时间19:00）。",
+    "url": "https://www.jin10.com/flash/20261231021425071800",
+    "importance": "medium"
+  },
+  {
+    "id": "929c6b3fb57efb63b184",
+    "time": "2026-12-30T18:13:34.000Z",
+    "source": "sina",
+    "title": "美国联邦航空管理局（FAA）禁止美国航空公司飞入古巴东部空域",
+    "content": "美国联邦航空管理局（FAA）禁止美国航空公司飞入古巴东部空域，禁令有效期至美国东部时间 1 月 1 日 14 时，即格林尼治标准时间 19 时。",
+    "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfyafs9109002.d.html",
+    "importance": "medium"
+  },
+  {
+    "id": "ac3ce6a99a7cfbe7746f",
+    "time": "2026-12-30T18:12:46.000Z",
+    "source": "jin10",
+    "title": "金十图示：贝克休斯油服钻井数据亮点一览",
+    "content": "金十图示：贝克休斯油服钻井数据亮点一览",
+    "url": "https://www.jin10.com/flash/20261231021246023800",
+    "importance": "medium"
+  },
+  {
+    "id": "68917751ca69fac575cc",
+    "time": "2026-12-30T18:12:28.000Z",
+    "source": "sina",
+    "title": "哥伦比亚De La Espriella下令打击非法矿业活动。",
+    "content": "哥伦比亚De La Espriella下令打击非法矿业活动。",
+    "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfyafu4955434.d.html",
+    "importance": "medium"
+  },
+  {
+    "id": "b19d7838a5f3a073075a",
+    "time": "2026-12-30T18:11:33.000Z",
+    "source": "wallstreetcn",
+    "title": "哥伦比亚De La Espriella下令打击非法矿业活动。",
+    "content": "哥伦比亚De La Espriella下令打击非法矿业活动。",
+    "url": "https://wallstreetcn.com/livenews/3223738",
+    "importance": "medium"
+  },
+  {
+    "id": "29479fc331fc50ead5c1",
+    "time": "2026-12-30T18:11:16.000Z",
+    "source": "sina",
+    "title": "美国联邦航空管理局延长对美国航空公司在古巴东部空域的限制，该",
+    "content": "美国联邦航空管理局延长对美国航空公司在古巴东部空域的限制，该限制与早前美国军事打击有关。",
+    "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfyafy1161238.d.html",
+    "importance": "medium"
+  },
+  {
+    "id": "7f96879d4f01fab9ec16",
+    "time": "2026-12-30T18:11:01.000Z",
+    "source": "sina",
+    "title": "印度发布通知，划界委员会任期为两年。任命首席选举专员贾内什・",
+    "content": "印度发布通知，划界委员会任期为两年。任命首席选举专员贾内什・库马尔为划界委员会当然成员。任命最高法院退休法官萨蒂什・钱德拉・夏尔马为划界委员会主席。",
+    "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfyafy1161103.d.html",
+    "importance": "medium"
+  },
+  {
+    "id": "61a57a962e1a29f6ae45",
+    "time": "2026-12-30T18:11:00.000Z",
+    "source": "jin10",
+    "title": "美国联邦航空管理局（FAA）延长了针对美国航空公司飞越古巴东部空域的飞行限制，该限制与此前美国军方的",
+    "content": "美国联邦航空管理局（FAA）延长了针对美国航空公司飞越古巴东部空域的飞行限制，该限制与此前美国军方的空袭行动有关。",
+    "url": "https://www.jin10.com/flash/20261231021100336800",
+    "importance": "medium"
+  },
+  {
+    "id": "0834bbb8cf7d17b1a453",
+    "time": "2026-12-30T18:10:37.000Z",
+    "source": "wallstreetcn",
+    "title": "巴西最高法院大法官莫赖斯驳回减轻前总统博索纳罗刑期的请求。",
+    "content": "巴西最高法院大法官莫赖斯驳回减轻前总统博索纳罗刑期的请求。",
+    "url": "https://wallstreetcn.com/livenews/3223737",
+    "importance": "medium"
+  },
+  {
+    "id": "58e91bc3e2cf08d7ce8e",
+    "time": "2026-12-30T18:10:05.000Z",
+    "source": "jin10",
+    "title": "胡塞武装：在过去24小时内，沙特阿拉伯的战斗机进行了244次空袭和导弹攻击。自冲突升级以来，沙特和美",
+    "content": "胡塞武装：在过去24小时内，沙特阿拉伯的战斗机进行了244次空袭和导弹攻击。自冲突升级以来，沙特和美国的空袭总数已达到10316次。",
+    "url": "https://www.jin10.com/flash/20261231021005283800",
+    "importance": "medium"
+  },
+  {
+    "id": "58540f14bf8bd064e4c3",
+    "time": "2026-12-30T18:09:37.000Z",
+    "source": "jin10",
+    "title": "印度政府任命已退休的最高法院法官萨蒂什·钱德拉·夏尔马为选区划分委员会主席。",
+    "content": "印度政府任命已退休的最高法院法官萨蒂什·钱德拉·夏尔马为选区划分委员会主席。",
+    "url": "https://www.jin10.com/flash/20261231020937427800",
+    "importance": "medium"
+  },
+  {
+    "id": "7abf5da639bc8653b2ef",
+    "time": "2026-12-30T18:09:28.000Z",
+    "source": "sina",
+    "title": "市场消息：巴西最高法院大法官莫赖斯驳回减轻前总统博索纳罗刑期",
+    "content": "市场消息：巴西最高法院大法官莫赖斯驳回减轻前总统博索纳罗刑期的请求。",
+    "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfyafw0579405.d.html",
+    "importance": "medium"
+  },
+  {
+    "id": "daca68d12e03eed430cf",
+    "time": "2026-12-30T18:09:18.000Z",
+    "source": "jin10",
+    "title": "据CNN：巴西最高法院大法官莫拉埃斯驳回了减轻前总统博索纳罗刑期的请求。",
+    "content": "据CNN：巴西最高法院大法官莫拉埃斯驳回了减轻前总统博索纳罗刑期的请求。",
+    "url": "https://www.jin10.com/flash/20261231020918146800",
+    "importance": "medium"
+  },
+  {
+    "id": "792d5410963077552a93",
+    "time": "2026-12-30T18:07:55.000Z",
+    "source": "wallstreetcn",
+    "title": "工会：融雪限产结束后，Codelco矿山恢复正常产量",
+    "content": "据主要工会消息，智利国家铜业公司（Codelco）位于智利的安迪纳（Andina）铜矿已恢复正常运营。此前，异常强降雪及随后的融雪曾导致该矿运营中断。 工会表示，此次运营中断导致这家国有矿业公司损失了约2万吨铜产量。 工会称，在启用第二座水处理设施后，该矿已解除对工厂处理量的限制，目前能够处理高达每秒2000升的融水流量。",
+    "url": "https://wallstreetcn.com/livenews/3223735",
+    "importance": "medium"
+  },
+  {
+    "id": "74fdc8b209d22eb02344",
+    "time": "2026-12-30T18:07:42.000Z",
+    "source": "sina",
+    "title": "印度政府发布公告，宣布成立选区划分委员会。",
+    "content": "印度政府发布公告，宣布成立选区划分委员会。",
+    "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfyafw0578475.d.html",
+    "importance": "medium"
+  },
+  {
+    "id": "763a1a3ac95530a44e36",
+    "time": "2026-12-30T18:07:26.000Z",
+    "source": "jin10",
+    "title": "印度政府成立选区划分委员会。",
+    "content": "印度政府成立选区划分委员会。",
+    "url": "https://www.jin10.com/flash/20261231020726911800",
+    "importance": "medium"
+  },
+  {
+    "id": "af5aec73654864b29df1",
+    "time": "2026-12-30T18:06:20.000Z",
+    "source": "eastmoney",
+    "title": "普京与特朗普就乌克兰、古巴等问题进行电话交谈",
+    "content": "普京与特朗普就乌克兰、古巴等问题进行电话交谈俄罗斯总统助理乌沙科夫12月30日在新闻发布会上表示，俄总统普京与美国总统特朗普当日通话，就俄乌冲突、古巴等问题进行交谈。",
+    "url": "https://finance.eastmoney.com/a/202612313968491187.html",
+    "importance": "medium"
+  },
+  {
+    "id": "abddd4621194356580f6",
+    "time": "2026-12-30T18:04:42.000Z",
+    "source": "wallstreetcn",
+    "title": "哥伦比亚监管机构否决加拿大法院允许Canacol终止天然气合同的裁决",
+    "content": "哥伦比亚企业监管局否决了加拿大一家法庭的裁决，该裁决原允许天然气生产商Canacol Energy在正在进行的重组过程中，终止与CoreX和Petromil的两份天然气供应及运输合同。 加拿大艾伯塔省王座法院在6月的一项裁决中，授权Canacol终止与包括CoreX和Petromil在内的12家公司的19份合同。",
+    "url": "https://wallstreetcn.com/livenews/3223734",
+    "importance": "medium"
+  },
+  {
+    "id": "02952bb3634116366d93",
+    "time": "2026-12-30T18:02:35.000Z",
+    "source": "wallstreetcn",
+    "title": "普京与特朗普就乌克兰、古巴等问题进行电话交谈",
+    "content": "俄罗斯总统助理乌沙科夫12月30日在新闻发布会上表示，俄总统普京与美国总统特朗普当日通话，就俄乌冲突、古巴等问题进行交谈。 乌沙科夫介绍，此次通话是应俄方要求举行，持续了40分钟。在通话中，普京与特朗普对在中国深圳举行的俄美双边会晤和中俄美三方会晤给予积极评价，认为这些会晤对确保国际关系的可预见性和稳定性具有特别重要的意义。",
+    "url": "https://wallstreetcn.com/livenews/3223656",
+    "importance": "medium"
+  },
+  {
+    "id": "0a72ebe61d0102748936",
+    "time": "2026-12-30T18:02:12.000Z",
+    "source": "cls",
+    "title": "财联社12月31日电，美国至1月1日当周石油钻井总数报477",
+    "content": "财联社12月31日电，美国至1月1日当周石油钻井总数报477口，前值477口。",
+    "url": "https://www.cls.cn/detail/2577788",
+    "importance": "medium"
+  },
+  {
+    "id": "12f20019726b6a879217",
+    "time": "2026-12-30T18:02:12.000Z",
+    "source": "eastmoney",
+    "title": "美国至1月1日当周石油钻井总数报477口 前值477口",
+    "content": "美国至1月1日当周石油钻井总数报477口，前值477口。",
+    "url": "https://finance.eastmoney.com/a/202612313968490453.html",
+    "importance": "medium"
+  },
+  {
+    "id": "d2ffa3ea92e3b1b81bad",
+    "time": "2026-12-30T18:02:10.000Z",
+    "source": "wallstreetcn",
+    "title": "美国石油钻井数 477，前值 477。",
+    "content": "美国石油钻井数 477，前值 477。",
+    "url": "https://wallstreetcn.com/livenews/3223733",
+    "importance": "medium"
+  },
+  {
+    "id": "d58acf0e6820274f5576",
+    "time": "2026-12-30T18:01:57.000Z",
+    "source": "sina",
+    "title": "贝克休斯数据显示，美国能源企业本周活跃钻机总数维持不变。",
+    "content": "贝克休斯数据显示，美国能源企业本周活跃钻机总数维持不变。",
+    "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfyafw0575916.d.html",
+    "importance": "medium"
+  },
+  {
+    "id": "63d4ad0e0bd9bb4bd141",
+    "time": "2026-12-30T18:01:55.000Z",
+    "source": "jin10",
+    "title": "美国至1月1日当周总钻井总数 614口，前值614口。",
+    "content": "美国至1月1日当周总钻井总数 614口，前值614口。",
+    "url": "https://www.jin10.com/flash/20261231020155326800",
+    "importance": "medium"
+  },
+  {
+    "id": "fecedf30730170714127",
+    "time": "2026-12-30T18:01:54.000Z",
+    "source": "cls",
+    "title": "普京与特朗普就乌克兰、古巴等问题进行电话交谈",
+    "content": "【普京与特朗普就乌克兰、古巴等问题进行电话交谈】财联社12月31日电，俄罗斯总统助理乌沙科夫12月30日在新闻发布会上表示，俄总统普京与美国总统特朗普当日通话，就俄乌冲突、古巴等问题进行交谈。乌沙科夫介绍，此次通话是应俄方要求举行，持续了40分钟。在通话中，普京与特朗普对在中国深圳举行的俄美双边会晤和中俄美三方会晤给予积极评价，认为这些会晤对确保国际关系的可预见性和稳定性具有特别重要的意义。 （新华社）",
+    "url": "https://www.cls.cn/detail/2577787",
+    "importance": "medium"
+  },
+  {
+    "id": "39f29ddd331ef9c450a4",
+    "time": "2026-12-30T18:01:44.000Z",
+    "source": "jin10",
+    "title": "美国至1月1日当周天然气钻井总数 127口，前值127口。",
+    "content": "美国至1月1日当周天然气钻井总数 127口，前值127口。",
+    "url": "https://www.jin10.com/flash/20261231020144057800",
+    "importance": "medium"
+  },
+  {
+    "id": "19e37b5a0c02c76bd082",
+    "time": "2026-12-30T18:01:40.000Z",
+    "source": "jin10",
+    "title": "美国至1月1日当周石油钻井总数 477口，前值477口。",
+    "content": "美国至1月1日当周石油钻井总数 477口，前值477口。",
+    "url": "https://www.jin10.com/flash/20261231020140547800",
+    "importance": "high"
+  },
+  {
+    "id": "cdab3d936d2ef1dd6a2c",
+    "time": "2026-12-30T18:01:32.000Z",
+    "source": "wallstreetcn",
+    "title": "美国总钻井数 614，前值 614。",
+    "content": "美国总钻井数 614，前值 614。",
+    "url": "https://wallstreetcn.com/livenews/3223732",
+    "importance": "medium"
+  },
+  {
+    "id": "240c87fdd325583e027c",
+    "time": "2026-12-30T18:01:32.000Z",
+    "source": "wallstreetcn",
+    "title": "美国天然气钻井数 127，前值 127。",
+    "content": "美国天然气钻井数 127，前值 127。",
+    "url": "https://wallstreetcn.com/livenews/3223731",
+    "importance": "medium"
+  },
+  {
+    "id": "858c95f191eb65bbd2a6",
+    "time": "2026-12-30T18:01:20.000Z",
+    "source": "jin10",
+    "title": "【普京与特朗普就乌克兰、古巴等问题进行电话交谈】金十数据12月31日讯，俄罗斯总统助理乌沙科夫12月",
+    "content": "【普京与特朗普就乌克兰、古巴等问题进行电话交谈】金十数据12月31日讯，俄罗斯总统助理乌沙科夫12月30日在新闻发布会上表示，俄总统普京与美国总统特朗普当日通话，就俄乌冲突、古巴等问题进行交谈。乌沙科夫介绍，此次通话是应俄方要求举行，持续了40分钟。在通话中，普京与特朗普对在中国深圳举行的俄美双边会晤和中俄美三方会晤给予积极评价，认为这些会晤对确保国际关系的可预见性和稳定性具有特别重要的意义。",
+    "url": "https://www.jin10.com/flash/20261231020120548800",
+    "importance": "medium"
+  },
+  {
+    "id": "2502143f26d27bbdf4dc",
+    "time": "2026-12-30T18:01:19.000Z",
+    "source": "sina",
+    "title": "贝克休斯数据显示，截至12月30日当周，美国天然气钻井平台数",
+    "content": "贝克休斯数据显示，截至12月30日当周，美国天然气钻井平台数量维持在127座不变。",
+    "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfyafs9102335.d.html",
+    "importance": "medium"
+  },
+  {
+    "id": "0bb717dcf7cc3f40a27e",
+    "time": "2026-12-30T18:01:13.000Z",
+    "source": "sina",
+    "title": "贝克休斯：截至12月30日当周，美国石油钻井数维持在477座",
+    "content": "贝克休斯：截至12月30日当周，美国石油钻井数维持在477座不变，较去年同期增加65座。",
+    "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfyafw0575559.d.html",
+    "importance": "medium"
+  },
+  {
+    "id": "5d29c212b981062bd9b5",
+    "time": "2026-12-30T18:00:51.000Z",
+    "source": "sina",
+    "title": "美国参议院Sanders要求AI行业的CEO们出席听证会。",
+    "content": "美国参议院Sanders要求AI行业的CEO们出席听证会。",
+    "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfyafs9102170.d.html",
+    "importance": "medium"
+  },
+  {
+    "id": "41ffa8f58e21929c3a72",
+    "time": "2026-12-30T18:00:36.000Z",
+    "source": "wallstreetcn",
+    "title": "美国参议院Sanders要求AI行业的CEO们出席听证会。",
+    "content": "美国参议院Sanders要求AI行业的CEO们出席听证会。",
+    "url": "https://wallstreetcn.com/livenews/3223730",
+    "importance": "medium"
+  },
+  {
+    "id": "ae143920dd1a491619cd",
+    "time": "2026-12-30T17:54:37.000Z",
+    "source": "wallstreetcn",
+    "title": "纳指跌超1%，道指跌0.88%，标普500指数跌0.87%。",
+    "content": "纳指跌超1%，道指跌0.88%，标普500指数跌0.87%。英伟达跌2.62%，Meta跌2.45%。",
+    "url": "https://wallstreetcn.com/livenews/3223729",
+    "importance": "medium"
+  },
+  {
+    "id": "5a9f5319ff4f26fad411",
+    "time": "2026-12-30T17:54:05.000Z",
+    "source": "cls",
+    "title": "LME金属期货多数收跌",
+    "content": "【LME金属期货多数收跌】财联社12月31日电，LME金属期货多数收跌，LME期铜收涨86美元，报12005美元/吨。LME期铝收跌44美元，报2506美元/吨。LME期锌收跌24美元，报3599美元/吨。LME期铅收跌19美元，报1874美元/吨。LME期镍收跌64美元，报14572美元/吨。LME期锡收跌886美元，报38524美元/吨。",
+    "url": "https://www.cls.cn/detail/2577786",
+    "importance": "medium"
+  },
+  {
+    "id": "30ce83242a6cc95c0b4a",
+    "time": "2026-12-30T17:53:23.000Z",
+    "source": "cls",
+    "title": "纳斯达克综合指数跌超1%",
+    "content": "【纳斯达克综合指数跌超1%】财联社12月31日电，美股持续走低，纳斯达克综合指数跌超1%，道指跌0.9%，标普500指数跌0.85%。SPaceX跌超3%，英伟达、Meta跌超2%，苹果、谷歌跌超1%。",
+    "url": "https://www.cls.cn/detail/2577785",
+    "importance": "high"
+  },
+  {
+    "id": "a4be5060562875af9f51",
+    "time": "2026-12-30T17:53:23.000Z",
+    "source": "eastmoney",
+    "title": "纳斯达克综合指数跌超1%",
+    "content": "纳斯达克综合指数跌超1%美股持续走低，纳斯达克综合指数跌超1%，道指跌0.9%，标普500指数跌0.85%。SpaceX跌超3%，英伟达、Meta跌超2%，苹果、谷歌跌超1%。",
+    "url": "https://finance.eastmoney.com/a/202612313968490193.html",
+    "importance": "medium"
+  },
+  {
+    "id": "6107744efa5d065c3426",
+    "time": "2026-12-30T17:51:39.000Z",
+    "source": "sina",
+    "title": "纳指跌1.00%，现报24686.892点；道指跌0.86%",
+    "content": "纳指跌1.00%，现报24686.892点；道指跌0.86%，现报50019.660点；标普500指数跌0.85%，现报7330.230点。",
+    "url": "https://finance.sina.com.cn/7x24/",
+    "importance": "medium"
+  },
+  {
+    "id": "80a2582329ba4ac6cb7f",
+    "time": "2026-12-30T17:51:18.000Z",
+    "source": "sina",
+    "title": "LME期铜收涨86美元，报12005美元/吨。LME期铝收跌",
+    "content": "LME期铜收涨86美元，报12005美元/吨。LME期铝收跌44美元，报2506美元/吨。LME期锌收跌24美元，报3599美元/吨。LME期铅收跌19美元，报1874美元/吨。LME期镍收跌64美元，报14572美元/吨。LME期锡收跌886美元，报38524美元/吨。LME期钴收平，报49585美元/吨。",
+    "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfyafy1152835.d.html",
+    "importance": "medium"
+  },
+  {
+    "id": "b37bfddc352ea95551b5",
+    "time": "2026-12-30T17:50:59.000Z",
+    "source": "wallstreetcn",
+    "title": "LME期铜收涨86美元，报12005美元/吨。 LME期铝收",
+    "content": "LME期铜收涨86美元，报12005美元/吨。 LME期铝收跌44美元，报2506美元/吨。 LME期锌收跌24美元，报3599美元/吨。 LME期铅收跌19美元，报1874美元/吨。 LME期镍收跌64美元，报14572美元/吨。 LME期锡收跌886美元，报38524美元/吨。 LME期钴收平，报49585美元/吨。",
+    "url": "https://wallstreetcn.com/livenews/3223728",
+    "importance": "medium"
+  },
+  {
+    "id": "3e9bfd6ede8a7555f5ed",
+    "time": "2026-12-30T17:49:51.000Z",
+    "source": "cls",
+    "title": "财联社12月31日电，美国联邦航空管理局（FAA）报告称，由",
+    "content": "财联社12月31日电，美国联邦航空管理局（FAA）报告称，由于人员配备不足，旧金山机场出现30至60分钟的航班延误。",
+    "url": "https://www.cls.cn/detail/2577784",
+    "importance": "medium"
+  },
+  {
+    "id": "50056618d8f65b310dc4",
+    "time": "2026-12-30T17:49:51.000Z",
+    "source": "eastmoney",
+    "title": "美国联邦航空管理局（FAA）报告称：由于人员配备不足 旧金山机场出现30至60分钟的航班延误",
+    "content": "美国联邦航空管理局（FAA）报告称，由于人员配备不足，旧金山机场出现30至60分钟的航班延误。",
+    "url": "https://finance.eastmoney.com/a/202612313968489959.html",
+    "importance": "medium"
+  },
+  {
+    "id": "6ec29848b2bd05e331a6",
+    "time": "2026-12-30T17:49:09.000Z",
+    "source": "sina",
+    "title": "2026年全球超4400名难民和移民海上遇难或失踪联合国难民",
+    "content": "2026年全球超4400名难民和移民海上遇难或失踪联合国难民署12月30日发布数据显示，尽管2026年部分海上移民路线抵达人数有所下降，但海上死亡和失踪人数在一些地区不降反升。今年全球六条主要海上路线至少有4400名难民和移民遇难或失踪，平均每周近90人。（央视新闻）",
+    "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfyafu4945382.d.html",
+    "importance": "medium"
+  },
+  {
+    "id": "a34e66b53cd562be240c",
+    "time": "2026-12-30T17:46:15.000Z",
+    "source": "eastmoney",
+    "title": "年内公募基金分红超1900亿元",
+    "content": "年内公募基金分红超1900亿元公募排排网数据显示，截至12月29日，今年以来共有3186只基金实施分红，合计分红6818次，分红金额达1906.77亿元。",
+    "url": "https://finance.eastmoney.com/a/202612313968488198.html",
+    "importance": "medium"
+  },
+  {
+    "id": "6ad9c5105d5e771066db",
+    "time": "2026-12-30T17:45:45.000Z",
+    "source": "wallstreetcn",
+    "title": "美国国务卿鲁比奥今天与加拿大外交部长通话。",
+    "content": "美国国务卿鲁比奥今天与加拿大外交部长通话。",
+    "url": "https://wallstreetcn.com/livenews/3223727",
+    "importance": "medium"
+  },
+  {
+    "id": "c05e6b0662d564ee005b",
+    "time": "2026-12-30T17:45:41.000Z",
+    "source": "sina",
+    "title": "美国联邦航空管理局预计，旧金山机场将因人员配备问题出现延误，",
+    "content": "美国联邦航空管理局预计，旧金山机场将因人员配备问题出现延误，将出现30至60分钟的延误。",
+    "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfyafs9097055.d.html",
+    "importance": "medium"
+  },
+  {
+    "id": "239503489fb4e02f3c50",
+    "time": "2026-12-30T17:44:51.000Z",
+    "source": "sina",
+    "title": "美国国务卿鲁比奥今天与加拿大外交部长通话，讨论了古巴及西半球",
+    "content": "美国国务卿鲁比奥今天与加拿大外交部长通话，讨论了古巴及西半球面临的挑战。",
+    "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfyafu4943952.d.html",
+    "importance": "medium"
+  },
+  {
+    "id": "e14eebf3a82e1832f095",
+    "time": "2026-12-30T17:42:51.000Z",
+    "source": "sina",
+    "title": "调查显示，预计美国能源信息署周四发布的报告将显示，上周美国天",
+    "content": "调查显示，预计美国能源信息署周四发布的报告将显示，上周美国天然气库存减少920亿立方英尺。",
+    "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfyafu4943395.d.html",
+    "importance": "medium"
+  },
+  {
+    "id": "acc1139eef7c9c130f51",
+    "time": "2026-12-30T17:39:00.000Z",
+    "source": "wallstreetcn",
+    "title": "马斯克：《纽约时报》堪称地球上最糟糕的垃圾报纸，其可信度应为",
+    "content": "马斯克：《纽约时报》堪称地球上最糟糕的垃圾报纸，其可信度应为负。",
+    "url": "https://wallstreetcn.com/livenews/3223726",
+    "importance": "medium"
+  },
+  {
+    "id": "e205f1db7225fd8f013d",
+    "time": "2026-12-30T17:35:46.000Z",
+    "source": "cls",
+    "title": "财联社12月31日电，巴西财政部表示，11月联邦公共债务环比",
+    "content": "财联社12月31日电，巴西财政部表示，11月联邦公共债务环比增长1.82%。",
+    "url": "https://www.cls.cn/detail/2577783",
+    "importance": "medium"
+  },
+  {
+    "id": "834b931992d8efb04e00",
+    "time": "2026-12-30T17:35:46.000Z",
+    "source": "eastmoney",
+    "title": "巴西财政部表示：11月联邦公共债务环比增长1.82%",
+    "content": "巴西财政部表示，11月联邦公共债务环比增长1.82%。",
+    "url": "https://finance.eastmoney.com/a/202612313968488976.html",
+    "importance": "medium"
+  },
+  {
+    "id": "3aa5d1d46c5e8aab2264",
+    "time": "2026-12-30T17:34:54.000Z",
+    "source": "sina",
+    "title": "马斯克：《纽约时报》堪称地球上最糟糕的垃圾报纸，其可信度应为",
+    "content": "马斯克：《纽约时报》堪称地球上最糟糕的垃圾报纸，其可信度应为负。",
+    "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfyafu4940689.d.html",
+    "importance": "medium"
+  },
+  {
+    "id": "8c95852f0743c56b6fed",
+    "time": "2026-12-30T17:31:51.000Z",
+    "source": "sina",
+    "title": "巴西财政部：11月联邦公共债务总额为9.67万亿雷亚尔。",
+    "content": "巴西财政部：11月联邦公共债务总额为9.67万亿雷亚尔。",
+    "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfyafw0565807.d.html",
+    "importance": "medium"
+  },
+  {
+    "id": "f37133d49e3a332d55b8",
+    "time": "2026-12-30T17:31:44.000Z",
+    "source": "sina",
+    "title": "巴西央行：上周巴西资金净流出总额为21.79亿美元。本月截至",
+    "content": "巴西央行：上周巴西资金净流出总额为21.79亿美元。本月截至12月24日，巴西资金净流出总额为48.14亿美元。",
+    "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfyafw0565772.d.html",
+    "importance": "medium"
+  },
+  {
+    "id": "3baebcf53f2d81fabf2c",
+    "time": "2026-12-30T17:31:27.000Z",
+    "source": "sina",
+    "title": "巴西财政部表示，11月联邦公共债务环比增长1.82%。",
+    "content": "巴西财政部表示，11月联邦公共债务环比增长1.82%。",
+    "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfxvxu9223231.d.html",
+    "importance": "medium"
+  },
+  {
+    "id": "f84c70b997e6d592c62d",
+    "time": "2026-12-30T17:30:19.000Z",
+    "source": "eastmoney",
+    "title": "今年港股IPO募资超4100亿港元",
+    "content": "今年港股IPO募资超4100亿港元数据显示，2026年共有138家上市公司在港股IPO上市，同比增长17.95%；合计募资总额4130.85亿港元，同比增长43.98%，创2010年以来新高。",
+    "url": "https://finance.eastmoney.com/a/202612313968487218.html",
+    "importance": "medium"
+  },
+  {
+    "id": "9fbf3ca42f9515e1fb2c",
+    "time": "2026-12-30T17:26:42.000Z",
+    "source": "cls",
+    "title": "古巴常驻联合国代表否认古方与美国存在任何谈判",
+    "content": "【古巴常驻联合国代表否认古方与美国存在任何谈判】财联社12月31日电，古巴常驻联合国代表索韦龙·古斯曼当地时间12月30日明确否认与美国存在任何谈判。索韦龙·古斯曼还表示，古巴不会在压力下谈判。有分析认为，索韦龙·古斯曼的表态直接回应了美国总统特朗普关于美国务卿鲁比奥“正在与古巴官员对话”的说法。 （央视新闻）",
+    "url": "https://www.cls.cn/detail/2577782",
+    "importance": "medium"
+  },
+  {
+    "id": "57a74bf159f2c24048ef",
+    "time": "2026-12-30T17:24:10.000Z",
+    "source": "wallstreetcn",
+    "title": "10年期德债收益率在四季度跌约30个基点",
+    "content": "周三（12月30日）欧市尾盘，德国10年期国债收益率涨0.2个基点，报3.287%，12月份（迄今）累计下跌3.5个基点——整体呈现出V形反转（2-16日从3.358%平缓地持续下跌至3.080%），四季度（迄今）累跌29.9个基点，整体震荡下行、交投于3.645%-3.080%区间，2026年（迄今），从（2月27日底部）2.643%上扬至（9月28日顶部）3.654%。 两年期德债收益率跌2.3个基点，报3.040%，12月份累跌1.2个基点，四季度累跌16.7个基点、整体交投于3.266%-2.894%区间（11月13日出现行情异动——一度拉升至3.379%），2026年从1.998%上扬至（9月28日顶部）3.348%；30年期德债收益率涨0.3个基点，报3.766%，四季度累跌17个基点。 2/10年期德债收益率利差涨2.618个基点，报+24.426个基点，四季度累跌13.225个基点。",
+    "url": "https://wallstreetcn.com/livenews/3223725",
+    "importance": "medium"
+  },
+  {
+    "id": "68f517a0ad5b76304b0a",
+    "time": "2026-12-30T17:23:50.000Z",
+    "source": "sina",
+    "title": "巴哈马航空恢复飞往哈瓦那的客运航班。",
+    "content": "巴哈马航空恢复飞往哈瓦那的客运航班。",
+    "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfxvya1274860.d.html",
+    "importance": "medium"
+  },
+  {
     "id": "116097cd32e7e46099b9",
     "time": "2026-12-30T17:20:09.000Z",
     "source": "jin10",
@@ -713,8 +1424,8 @@
     "id": "3e5b64a4e2c0478d8e24",
     "time": "2026-12-30T16:30:05.000Z",
     "source": "wallstreetcn",
-    "title": "欧洲STOXX 600指数初步收涨0.15%，报663.00",
-    "content": "欧洲STOXX 600指数初步收涨0.15%，报663.00点。成分股中，Talanx SE、Asseco Poland SA、Koninklijke Vopak NV等35只成分股创历史新高，另外31只成分股创52周新高，开云集团创52周新低。 欧元区STOXX 50指数初步收涨0.2%，报6309.28点。 富时泛欧绩优300指数初步收涨0.17%，报2640.31点。",
+    "title": "欧洲STOXX 600指数收涨0.16%，连续第九个交易日上",
+    "content": "欧洲STOXX 600指数收涨0.16%，连续第九个交易日上涨，报663.04点，持续逼近11月13日所创收盘历史最高位664.14点，12月份（迄今）累计上涨2.94%，四季度（迄今）累涨4.43%，2026年（迄今）累涨超11.96%，连续第四年上涨。 欧元区STOXX 50指数收涨0.23%，连涨九天，报6311.32点，连续四天收于100日均线上方，12月份累涨3.6%，四季度累涨0.67%，2026年累涨将近9%，连涨四年。 富时泛欧绩优300指数收涨0.17%，报2640点。",
     "url": "https://wallstreetcn.com/livenews/3223711",
     "importance": "medium"
   },
@@ -1389,7 +2100,7 @@
     "time": "2026-12-30T15:35:05.000Z",
     "source": "eastmoney",
     "title": "2026年土地市场来了新金主：字节百亿买地 互联网大厂们自己建楼变业主",
-    "content": "2026年土地市场来了新金主：字节百亿买地 互联网大厂们自己建楼变业主日前，字节跳动旗下公司以23.32亿元底价拿下上海徐汇滨江西岸传媒港两宗地块。至此，字节今年在北京、上海和武汉已累计拿下5宗土地，成交金额约110.71亿元。",
+    "content": "2026年土地市场来了新金主：字节百亿买地 互联网大厂们自己建楼变业主日前，字节跳动旗下公司以23.32亿元底价拿下上海徐汇滨江西岸传媒港两宗地块。至此，字节今年在北京、上海和武汉已累计拿下5宗土地，成交金额约110.71亿元。与此同时，京东、阿里、拼多多等互联网大厂也在买地、买楼，从租赁办公室转向持有物业，科技企业逐渐成为土地和商办市场中不可忽视的买家。",
     "url": "https://finance.eastmoney.com/a/202612303968437559.html",
     "importance": "medium"
   },
